@@ -32,13 +32,10 @@ Course information, study materials, and exams from my WSU Pullman cybersecurity
 | :--- | :--- | :--- |
 | [CPTS 101](#course-cpts-101) | Introduction to Electrical Engineering and Computer Science | Spring 2025 |
 | [CPTS 111](#course-cpts-111) | Computer Programming | Spring 2025 |
-| [MATH 171](#course-math-171) | Calculus I | Spring 2025; Summer 2026 |
 | [PHIL 201](#course-phil-201) | Introduction to Formal Logic | Spring 2025 |
 | [CPTS 122](#course-cpts-122) | Data Structures in C/C++ | Summer 2025 |
 | [CPTS 223](#course-cpts-223) | Advanced Data Structures | Fall 2025 |
 | [CPTS 260](#course-cpts-260) | Introduction to Computer Architecture | Fall 2025 |
-| [MATH 216](#course-math-216) | Discrete Structures | Fall 2025 |
-| [MATH 220](#course-math-220) | Introductory Linear Algebra | Fall 2025 |
 | [STAT 360](courses/STAT-360/README.md) | Probability and Statistics | Fall 2025 |
 | [CPTS 302](#course-cpts-302) | Professional Skills in Computing and Engineering | Spring 2026 |
 | [CPTS 317](#course-cpts-317) | Automata and Formal Languages | Spring 2026 |
@@ -424,16 +421,6 @@ No public course files in this repository yet.
 
 </details>
 
-<a name="course-math-171"></a>
-
-<details>
-<summary><strong>MATH 171 — Calculus I</strong></summary>
-
-**Semester:** Spring 2025; Summer 2026  
-No public course files in this repository yet.
-
-</details>
-
 <a name="course-phil-201"></a>
 
 <details>
@@ -450,26 +437,6 @@ No public course files in this repository yet.
 <summary><strong>CPTS 122 — Data Structures in C/C++</strong></summary>
 
 **Semester:** Summer 2025  
-No public course files in this repository yet.
-
-</details>
-
-<a name="course-math-216"></a>
-
-<details>
-<summary><strong>MATH 216 — Discrete Structures</strong></summary>
-
-**Semester:** Fall 2025  
-No public course files in this repository yet.
-
-</details>
-
-<a name="course-math-220"></a>
-
-<details>
-<summary><strong>MATH 220 — Introductory Linear Algebra</strong></summary>
-
-**Semester:** Fall 2025  
 No public course files in this repository yet.
 
 </details>
@@ -573,7 +540,7 @@ Cybersecurity research activity listed separately from semester coursework.
 - CPTS 101, 111, and 122 — Computing foundations, programming, and data structures
 - CPTS 223 — Advanced Data Structures
 - CPTS 260 — Introduction to Computer Architecture
-- MATH 171, 216, 220 and STAT 360 — Calculus, discrete mathematics, linear algebra, and statistics
+- STAT 360 — Probability and Statistics
 
 </details>
 
