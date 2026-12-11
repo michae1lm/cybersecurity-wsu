@@ -595,10 +595,3 @@ I’m joining WSU’s CySER program as an undergraduate researcher in Spring 202
 - [**Yelp Database Management System**](https://github.com/michae1lm/Yelp-Database-Management-System) — This course project applied relational database concepts to Yelp data. The project focused on organizing the data into a relational schema and querying it with SQL.
 - [**AWS Cloud Detection and Automated Response**](https://github.com/michae1lm/AWS-Cloud-Detection-Automated-Response) — I built an offline lab that parses synthetic AWS CloudTrail events and flags changes worth investigating. It generates response recommendations without deploying resources or changing a live AWS account.
 
----
-
-<div align="center">
-
-<sub>Layout inspired by <a href="https://github.com/MarkShinozaki/CS-WSU">Mark Shinozaki’s CS-WSU course hub</a>.</sub>
-
-</div>
