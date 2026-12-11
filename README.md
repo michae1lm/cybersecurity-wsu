@@ -545,9 +545,24 @@ I’m joining WSU’s CySER program as an undergraduate researcher in Spring 202
 ## Degree timeline
 
 <details>
-<summary><strong>Earlier foundations</strong></summary>
+<summary><strong>Spring 2025</strong></summary>
 
-- CPTS 101, 111, and 122 — Computing foundations, programming, and data structures
+- CPTS 101 — Introduction to Electrical Engineering and Computer Science
+- CPTS 111 — Computer Programming
+- PHIL 201 — Introduction to Formal Logic
+
+</details>
+
+<details>
+<summary><strong>Summer 2025</strong></summary>
+
+- CPTS 122 — Data Structures in C/C++
+
+</details>
+
+<details>
+<summary><strong>Fall 2025</strong></summary>
+
 - CPTS 223 — Advanced Data Structures
 - CPTS 260 — Introduction to Computer Architecture
 - STAT 360 — Probability and Statistics
