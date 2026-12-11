@@ -30,29 +30,31 @@ Course information, study materials, and exams from my WSU Pullman cybersecurity
 
 | Code | Course | Semester taken |
 | :--- | :--- | :--- |
-| CPTS 223 | Advanced Data Structures | Fall 2025 |
-| CPTS 260 | Introduction to Computer Architecture | Fall 2025 |
-| CPTS 317 | Automata and Formal Languages | Spring 2026 |
-| CPTS 327 | Cybersecurity and Cryptography | Spring 2026 |
-| CPTS 360 | Systems Programming | Spring 2026 |
-| CPTS 322 | Software Engineering I | Fall 2026 |
-| CPTS 350 | Design and Analysis of Algorithms | Fall 2026 |
-| CPTS 355 | Programming Language Design | Fall 2026 |
-| CPTS 427 | Cybersecurity of Wireless and Distributed Systems | Fall 2026 |
-| CPTS 428 | Software Security and Reverse Engineering | Fall 2026 |
-| CPTS 431 | Security Analytics and DevSecOps | Fall 2026 |
-| CPTS 455 | Computer Networks and Security | Fall 2026 |
-| CPTS 451 | Database Management Systems | Summer 2026 |
-| STAT 360 | Probability and Statistics | Fall 2025 |
-| CE 463 | Engineering Administration | Summer 2026 |
-| DTC 101 | Digital Technology and Culture | Summer 2026 |
-| EM 464 | Project Management Foundations | Summer 2026 |
+| [CPTS 223](#course-cpts-223) | Advanced Data Structures | Fall 2025 |
+| [CPTS 260](#course-cpts-260) | Introduction to Computer Architecture | Fall 2025 |
+| [CPTS 317](#course-cpts-317) | Automata and Formal Languages | Spring 2026 |
+| [CPTS 327](#course-cpts-327) | Cybersecurity and Cryptography | Spring 2026 |
+| [CPTS 360](#course-cpts-360) | Systems Programming | Spring 2026 |
+| [CPTS 322](courses/CPTS-322/README.md) | Software Engineering I | Fall 2026 |
+| [CPTS 350](courses/CPTS-350/README.md) | Design and Analysis of Algorithms | Fall 2026 |
+| [CPTS 355](courses/CPTS-355/README.md) | Programming Language Design | Fall 2026 |
+| [CPTS 427](courses/CPTS-427/README.md) | Cybersecurity of Wireless and Distributed Systems | Fall 2026 |
+| [CPTS 428](courses/CPTS-428/README.md) | Software Security and Reverse Engineering | Fall 2026 |
+| [CPTS 431](courses/CPTS-431/README.md) | Security Analytics and DevSecOps | Fall 2026 |
+| [CPTS 455](#course-cpts-455) | Computer Networks and Security | Fall 2026 |
+| [CPTS 451](courses/CPTS-451/README.md) | Database Management Systems | Summer 2026 |
+| [STAT 360](courses/STAT-360/README.md) | Probability and Statistics | Fall 2025 |
+| [CE 463](courses/CE-463/README.md) | Engineering Administration | Summer 2026 |
+| [DTC 101](courses/DTC-101/README.md) | Digital Technology and Culture | Summer 2026 |
+| [EM 464](courses/EM-464/README.md) | Project Management Foundations | Summer 2026 |
 
 ---
 
 ## Materials by course
 
 Browse the [course materials directory](courses/README.md) for course overviews and organized materials. Expand a course below for its topic overview and public project link where available.
+
+<a name="course-cpts-223"></a>
 
 <details>
 <summary><strong>CPTS 223 — Advanced Data Structures</strong></summary>
@@ -72,6 +74,8 @@ No public coursework materials are linked for this class.
 
 </details>
 
+<a name="course-cpts-260"></a>
+
 <details>
 <summary><strong>CPTS 260 — Introduction to Computer Architecture</strong></summary>
 
@@ -89,6 +93,8 @@ No public coursework materials are linked for this class.
 | Final Exams | No public copy in this repository |
 
 </details>
+
+<a name="course-cpts-317"></a>
 
 <details>
 <summary><strong>CPTS 317 — Automata and Formal Languages</strong></summary>
@@ -108,6 +114,8 @@ No public coursework materials are linked for this class.
 
 </details>
 
+<a name="course-cpts-327"></a>
+
 <details>
 <summary><strong>CPTS 327 — Cybersecurity and Cryptography</strong></summary>
 
@@ -125,6 +133,8 @@ No public coursework materials are linked for this class.
 | Final Exams | No public copy in this repository |
 
 </details>
+
+<a name="course-cpts-360"></a>
 
 <details>
 <summary><strong>CPTS 360 — Systems Programming</strong></summary>
@@ -261,6 +271,8 @@ No public coursework materials are linked for this class.
 | Final Exams | [Original final review](courses/CPTS-431/materials/review-guide.md#final-review) |
 
 </details>
+
+<a name="course-cpts-455"></a>
 
 <details>
 <summary><strong>CPTS 455 — Computer Networks and Security</strong></summary>
