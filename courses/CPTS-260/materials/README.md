@@ -18,16 +18,16 @@
 
 ## Assignments
 
-- [Assignments Averaged](assignments/assignments-averaged.md)
+- [Assignments Averaged](assignments/assignments-averaged.md) _(source content unavailable)_
 - [Homework 1](assignments/homework-1.md)
 - [Homework 2](assignments/homework-2.md)
 - [Homework 3](assignments/homework-3.md)
 - [Homework 4](assignments/homework-4.md)
 - [Homework 5](assignments/homework-5.md)
 - [Homework 6](assignments/homework-6.md)
-- [Letter Grade](assignments/letter-grade.md)
-- [Midterm_2_MakeUp](assignments/midterm-2-makeup.md)
-- [Wt Avg (F= 0.45, A= 0.3, M=  0.25)](assignments/wt-avg-f-0-45-a-0-3-m-0-25.md)
+- [Letter Grade](assignments/letter-grade.md) _(source content unavailable)_
+- [Midterm_2_MakeUp](assignments/midterm-2-makeup.md) _(source content unavailable)_
+- [Wt Avg (F= 0.45, A= 0.3, M=  0.25)](assignments/wt-avg-f-0-45-a-0-3-m-0-25.md) _(source content unavailable)_
 
 ## Announcements
 

@@ -3,3 +3,7 @@
 ## **Course Prefix & Number**
 
 ### Title of Course
+
+[Open the syllabus PDF](../files/cpts-431-syllabus.pdf).
+
+[Back to course materials](../README.md).

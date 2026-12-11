@@ -10,7 +10,7 @@ These links open the published files directly on GitHub. Text pages are converte
 
 ## Overview and course info
 
-- [Modules](overview/modules.md)
+- [Modules](overview/modules.md) _(source content unavailable)_
 - [Syllabus](overview/syllabus.md)
 
 ## Assignments

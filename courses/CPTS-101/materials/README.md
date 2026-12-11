@@ -16,25 +16,25 @@
 
 - [Assignment- Career Expo Experience Report](assignments/assignment-career-expo-experience-report.md)
 - [Building Your Resume](assignments/building-your-resume.md)
-- [Feb 4](assignments/feb-4.md)
-- [Feb 6](assignments/feb-6.md)
-- [Feb 11](assignments/feb-11.md)
-- [Feb 13](assignments/feb-13.md)
-- [Feb 18](assignments/feb-18.md)
-- [Feb 20](assignments/feb-20.md)
-- [Feb 25](assignments/feb-25.md)
-- [Feb 27](assignments/feb-27.md)
+- [Feb 4](assignments/feb-4.md) _(source content unavailable)_
+- [Feb 6](assignments/feb-6.md) _(source content unavailable)_
+- [Feb 11](assignments/feb-11.md) _(source content unavailable)_
+- [Feb 13](assignments/feb-13.md) _(source content unavailable)_
+- [Feb 18](assignments/feb-18.md) _(source content unavailable)_
+- [Feb 20](assignments/feb-20.md) _(source content unavailable)_
+- [Feb 25](assignments/feb-25.md) _(source content unavailable)_
+- [Feb 27](assignments/feb-27.md) _(source content unavailable)_
 - [Hands-On Lab with GitHub – Sign Up, Create Repository, Branching, Merging, Forks, Pull Req_c5x7](assignments/hands-on-lab-with-github-sign-up-create-repository-branching-merging-forks-pull-req-c5x7.md)
 - [Introduce Yourself](assignments/introduce-yourself.md)
 - [Introduce Yourself (2)](assignments/introduce-yourself-2.md)
 - [Jan 7 Attendance](assignments/jan-7-attendance.md)
 - [Jan 9](assignments/jan-9.md)
-- [Jan 14](assignments/jan-14.md)
-- [Jan 16](assignments/jan-16.md)
-- [Jan 21](assignments/jan-21.md)
-- [Jan 23](assignments/jan-23.md)
-- [Jan 28](assignments/jan-28.md)
-- [Jan 30](assignments/jan-30.md)
+- [Jan 14](assignments/jan-14.md) _(source content unavailable)_
+- [Jan 16](assignments/jan-16.md) _(source content unavailable)_
+- [Jan 21](assignments/jan-21.md) _(source content unavailable)_
+- [Jan 23](assignments/jan-23.md) _(source content unavailable)_
+- [Jan 28](assignments/jan-28.md) _(source content unavailable)_
+- [Jan 30](assignments/jan-30.md) _(source content unavailable)_
 - [Let's prepare Course Plan!](assignments/let-s-prepare-course-plan.md)
 - [Reflection Paper on Student Clubs](assignments/reflection-paper-on-student-clubs.md)
 - [Research at WSU](assignments/research-at-wsu.md)

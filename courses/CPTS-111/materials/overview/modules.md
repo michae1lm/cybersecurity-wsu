@@ -42,7 +42,7 @@
 
 - zPA2.1 (Assignment)
 - Lecture 3, 1.13.25: Slides (.pdf) (File)
-- Lecture 3, 1.13.25: Jupyter \[Names, type(), Variables & Literals, int(), float(), Whitespace\](.pdf) (File)
+- Lecture 3, 1.13.25: Jupyter \[Names, type(), Variables & Literals, int(), float(), Whitespace\] (.pdf file; not archived)
 - zPA2.2 (Assignment)
 - Lecture 4, 1.15.25: Slides (.pdf) (File)
 - Lecture 4, 1.15.25: Jupyter \[Augmented Assign, Math Precedence, //, %, divmod(), Modules\] (.pdf) (File)

@@ -29,7 +29,7 @@ Summer 2026 · [All course materials](../README.md) · [Portfolio home](../../RE
 | Exam | Blank paper | My answers |
 | --- | --- | --- |
 | Exam 1 | [PDF](exams/exam-1.pdf) | [PDF](exams/exam-1-my-answers.pdf) |
-| Exam 2 | [Word document](exams/exam-2.docx) | [PDF](exams/exam-2-my-answers.pdf) |
+| Exam 2 | [PDF preview](exams/exam-2.pdf) · [Word download](exams/exam-2.docx) | [PDF](exams/exam-2-my-answers.pdf) |
 | Final exam | [PDF](exams/final-exam.pdf) | [PDF](exams/final-exam-my-answers.pdf) |
 
 The papers are the instructor’s blank exams. The answer copies contain my own work; student-ID fields were redacted.

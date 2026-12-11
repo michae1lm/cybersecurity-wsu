@@ -63,13 +63,13 @@
 - [Assesment Activity VI](assignments/assesment-activity-vi.md)
 - [Assesment Activity VII](assignments/assesment-activity-vii.md)
 - [Assesment Activity VIII](assignments/assesment-activity-viii.md)
-- [Assessment 1](assignments/assessment-1.md)
+- [Assessment 1](assignments/assessment-1.md) _(source content unavailable)_
 - [Assessment 2](assignments/assessment-2.md)
 - [Assessment Activity III](assignments/assessment-activity-iii.md)
-- [Assessment Activity IV](assignments/assessment-activity-iv.md)
-- [Assessment Activity V](assignments/assessment-activity-v.md)
-- [Assessment Lab 2](assignments/assessment-lab-2.md)
-- [Assessment Lab 3](assignments/assessment-lab-3.md)
+- [Assessment Activity IV](assignments/assessment-activity-iv.md) _(source content unavailable)_
+- [Assessment Activity V](assignments/assessment-activity-v.md) _(source content unavailable)_
+- [Assessment Lab 2](assignments/assessment-lab-2.md) _(source content unavailable)_
+- [Assessment Lab 3](assignments/assessment-lab-3.md) _(source content unavailable)_
 - [Assessment Lab 7](assignments/assessment-lab-7.md)
 - [Assignment 1](assignments/assignment-1.md)
 - [Assignment 2](assignments/assignment-2.md)
@@ -81,7 +81,7 @@
 - [Lab 8](assignments/lab-8.md)
 - [Lab 9 (classes)](assignments/lab-9-classes.md)
 - [Lab 10  sorting and analisys](assignments/lab-10-sorting-and-analisys.md)
-- [Roll Call Attendance](assignments/roll-call-attendance.md)
+- [Roll Call Attendance](assignments/roll-call-attendance.md) _(source content unavailable)_
 
 ## Announcements
 

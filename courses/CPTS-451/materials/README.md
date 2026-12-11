@@ -31,7 +31,7 @@ These links open the published files directly on GitHub. Text pages are converte
 ## Pages
 
 - [lesson-1-overview](pages/lesson-1-overview.md)
-- [lesson-1-watch](pages/lesson-1-watch.md)
+- [lesson-1-watch](pages/lesson-1-watch.md) _(source content unavailable)_
 - [lesson-1-your-to-do-list](pages/lesson-1-your-to-do-list.md)
 - [lesson-2-overview](pages/lesson-2-overview.md)
 - [lesson-2-watch](pages/lesson-2-watch.md)

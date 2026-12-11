@@ -10,7 +10,7 @@
 
 ## Course information
 
-- [Modules](overview/modules.md)
+- [Modules](overview/modules.md) _(source content unavailable)_
 - [Syllabus](overview/syllabus.md)
 
 ## Homework and assignments

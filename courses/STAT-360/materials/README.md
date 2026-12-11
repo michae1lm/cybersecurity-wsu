@@ -15,7 +15,7 @@ These links open the published files directly on GitHub. Text pages are converte
 
 ## Assignments
 
-- [Final](assignments/final.md)
+- [Final](assignments/final.md) _(source content unavailable)_
 - [HW1](assignments/hw1.md)
 - [HW4](assignments/hw4.md)
 - [HW5](assignments/hw5.md)

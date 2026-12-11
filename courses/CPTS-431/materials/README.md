@@ -10,7 +10,7 @@
 ## Course information
 
 - [Modules](overview/modules.md)
-- [Syllabus](overview/syllabus.md)
+- [Syllabus](files/cpts-431-syllabus.pdf)
 
 ## Homework and assignments
 

@@ -24,10 +24,10 @@
 
 ## Assignments
 
-- [e1](assignments/e1.md)
-- [e2](assignments/e2.md)
-- [e3](assignments/e3.md)
-- [iClicker](assignments/iclicker.md)
+- [e1](assignments/e1.md) _(source content unavailable)_
+- [e2](assignments/e2.md) _(source content unavailable)_
+- [e3](assignments/e3.md) _(source content unavailable)_
+- [iClicker](assignments/iclicker.md) _(source content unavailable)_
 - [L1](assignments/l1.md)
 - [L2](assignments/l2.md)
 - [L3](assignments/l3.md)
@@ -40,8 +40,8 @@
 - [L10](assignments/l10.md)
 - [L11](assignments/l11.md)
 - [L12](assignments/l12.md)
-- [L13](assignments/l13.md)
-- [L14](assignments/l14.md)
+- [L13](assignments/l13.md) _(source content unavailable)_
+- [L14](assignments/l14.md) _(source content unavailable)_
 - [pa1](assignments/pa1.md)
 - [pa2](assignments/pa2.md)
 - [pa3](assignments/pa3.md)

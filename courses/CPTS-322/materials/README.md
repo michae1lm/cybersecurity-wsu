@@ -19,8 +19,8 @@
 - [Assignment- Sprint 1 Planning, Execution, and Review](assignments/assignment-sprint-1-planning-execution-and-review.md)
 - [Assignment- Sprint 2 Planning, Execution, and Review ](assignments/assignment-sprint-2-planning-execution-and-review.md)
 - [Aug 24](assignments/aug-24.md)
-- [Aug 26](assignments/aug-26.md)
-- [Aug 28](assignments/aug-28.md)
+- [Aug 26](assignments/aug-26.md) _(source content unavailable)_
+- [Aug 28](assignments/aug-28.md) _(source content unavailable)_
 - [Aug 31](assignments/aug-31.md)
 - [Building and Deploying Your Software Engineering Project’s Web Application](assignments/building-and-deploying-your-software-engineering-project-s-web-application.md)
 - [Class Activity - GitHub Actions Lab 1](assignments/class-activity-github-actions-lab-1.md)
@@ -34,7 +34,7 @@
 - [Class Activity- User Stories and Gherkin Scenarios for Your Selected Project](assignments/class-activity-user-stories-and-gherkin-scenarios-for-your-selected-project.md)
 - [Compare Software Architecture Styles and Analyze Your Project](assignments/compare-software-architecture-styles-and-analyze-your-project.md)
 - [Crimson Game Jam- Extra Credit Opportunity](assignments/crimson-game-jam-extra-credit-opportunity.md)
-- [Dec 2](assignments/dec-2.md)
+- [Dec 2](assignments/dec-2.md) _(source content unavailable)_
 - [Develop the Use Case Diagram Lucidchart](assignments/develop-the-use-case-diagram-lucidchart.md)
 - [Docker Lab Manual Report Part-2](assignments/docker-lab-manual-report-part-2.md)
 - [Docker Lab Report Part-1](assignments/docker-lab-report-part-1.md)
@@ -48,11 +48,11 @@
 - [Hands-On Lab with GitHub- Sign Up, Create Repository, Branching, Merging, Forks, and Pull_l5pm](assignments/hands-on-lab-with-github-sign-up-create-repository-branching-merging-forks-and-pull-l5pm.md)
 - [Nov 2](assignments/nov-2.md)
 - [Nov 4](assignments/nov-4.md)
-- [Nov 9](assignments/nov-9.md)
-- [Nov 13](assignments/nov-13.md)
-- [Nov 16](assignments/nov-16.md)
-- [Nov 21](assignments/nov-21.md)
-- [Nov 30](assignments/nov-30.md)
+- [Nov 9](assignments/nov-9.md) _(source content unavailable)_
+- [Nov 13](assignments/nov-13.md) _(source content unavailable)_
+- [Nov 16](assignments/nov-16.md) _(source content unavailable)_
+- [Nov 21](assignments/nov-21.md) _(source content unavailable)_
+- [Nov 30](assignments/nov-30.md) _(source content unavailable)_
 - [Oct 2](assignments/oct-2.md)
 - [Oct 7](assignments/oct-7.md)
 - [Oct 9](assignments/oct-9.md)
@@ -69,7 +69,7 @@
 - [Selection of Project and Team Formation](assignments/selection-of-project-and-team-formation.md)
 - [Sept 2](assignments/sept-2.md)
 - [Sept 4](assignments/sept-4.md)
-- [Sept 11](assignments/sept-11.md)
+- [Sept 11](assignments/sept-11.md) _(source content unavailable)_
 - [Sept 14](assignments/sept-14.md)
 - [Sept 16](assignments/sept-16.md)
 - [Sept 18](assignments/sept-18.md)
