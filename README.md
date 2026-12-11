@@ -67,6 +67,66 @@ Course information, study materials, and exams from my WSU Pullman cybersecurity
 
 Browse the [course materials directory](courses/README.md) for course overviews and organized materials. Expand a course below for its topic overview and public project link where available.
 
+<a name="course-cpts-101"></a>
+
+<details>
+<summary><strong>CPTS 101 — Introduction to Electrical Engineering and Computer Science</strong></summary>
+
+**Semester:** Spring 2025  
+No public course files in this repository yet.
+
+</details>
+
+<details>
+<summary><strong>DTC 101 — Digital Technology and Culture</strong></summary>
+
+[Full course page](courses/DTC-101/README.md)
+
+| Material | Link |
+| --- | --- |
+| Course Information | [GitHub materials](courses/DTC-101/materials/README.md#overview-and-course-info) |
+| Lectures & Slides | [GitHub materials](courses/DTC-101/materials/README.md#lecture-files-and-handouts) |
+| Homeworks | [GitHub materials](courses/DTC-101/materials/README.md#assignments) |
+| Quizzes | Not in public archive |
+| Midterms | Not posted |
+| Final Exams | Not posted |
+| Pages | [GitHub materials](courses/DTC-101/materials/README.md#pages) |
+| Discussion prompts | [GitHub materials](courses/DTC-101/materials/README.md#discussion-prompts) |
+| Announcements | [GitHub materials](courses/DTC-101/materials/README.md#announcements) |
+| Selected submissions | [GitHub materials](courses/DTC-101/materials/README.md#selected-submissions) |
+
+</details>
+
+<a name="course-cpts-111"></a>
+
+<details>
+<summary><strong>CPTS 111 — Computer Programming</strong></summary>
+
+**Semester:** Spring 2025  
+No public course files in this repository yet.
+
+</details>
+
+<a name="course-cpts-122"></a>
+
+<details>
+<summary><strong>CPTS 122 — Data Structures in C/C++</strong></summary>
+
+**Semester:** Summer 2025  
+No public course files in this repository yet.
+
+</details>
+
+<a name="course-phil-201"></a>
+
+<details>
+<summary><strong>PHIL 201 — Introduction to Formal Logic</strong></summary>
+
+**Semester:** Spring 2025  
+No public course files in this repository yet.
+
+</details>
+
 <a name="course-cpts-223"></a>
 
 <details>
@@ -107,6 +167,16 @@ No public coursework materials are linked for this class.
 
 </details>
 
+<a name="course-cpts-302"></a>
+
+<details>
+<summary><strong>CPTS 302 — Professional Skills in Computing and Engineering</strong></summary>
+
+**Semester:** Spring 2026  
+No public course files in this repository yet.
+
+</details>
+
 <a name="course-cpts-317"></a>
 
 <details>
@@ -115,46 +185,6 @@ No public coursework materials are linked for this class.
 **Topics:** Finite automata, regular languages, and grammars.
 
 No public coursework materials are linked for this class.
-
-| Material | Link |
-| --- | --- |
-| Course Information | No public copy in this repository |
-| Lectures & Slides | No public copy in this repository |
-| Homeworks | No public copy in this repository |
-| Quizzes | No public copy in this repository |
-| Midterms | No public copy in this repository |
-| Final Exams | No public copy in this repository |
-
-</details>
-
-<a name="course-cpts-327"></a>
-
-<details>
-<summary><strong>CPTS 327 — Cybersecurity and Cryptography</strong></summary>
-
-**Topics:** Cryptographic primitives, authentication, and the difference between confidentiality and integrity.
-
-No public coursework materials are linked for this class.
-
-| Material | Link |
-| --- | --- |
-| Course Information | No public copy in this repository |
-| Lectures & Slides | No public copy in this repository |
-| Homeworks | No public copy in this repository |
-| Quizzes | No public copy in this repository |
-| Midterms | No public copy in this repository |
-| Final Exams | No public copy in this repository |
-
-</details>
-
-<a name="course-cpts-360"></a>
-
-<details>
-<summary><strong>CPTS 360 — Systems Programming</strong></summary>
-
-**Topics:** Unix/Linux processes, file I/O, and interprocess communication.
-
-
 
 | Material | Link |
 | --- | --- |
@@ -185,6 +215,26 @@ No public coursework materials are linked for this class.
 | Final Exams | [Original final review](courses/CPTS-322/materials/review-guide.md#final-review) |
 | Announcements | [Announcements](courses/CPTS-322/materials/README.md#announcements) |
 | Discussion prompts | [Discussion prompts](courses/CPTS-322/materials/README.md#discussion-prompts) |
+
+</details>
+
+<a name="course-cpts-327"></a>
+
+<details>
+<summary><strong>CPTS 327 — Cybersecurity and Cryptography</strong></summary>
+
+**Topics:** Cryptographic primitives, authentication, and the difference between confidentiality and integrity.
+
+No public coursework materials are linked for this class.
+
+| Material | Link |
+| --- | --- |
+| Course Information | No public copy in this repository |
+| Lectures & Slides | No public copy in this repository |
+| Homeworks | No public copy in this repository |
+| Quizzes | No public copy in this repository |
+| Midterms | No public copy in this repository |
+| Final Exams | No public copy in this repository |
 
 </details>
 
@@ -228,6 +278,63 @@ No public coursework materials are linked for this class.
 
 </details>
 
+<a name="course-cpts-360"></a>
+
+<details>
+<summary><strong>CPTS 360 — Systems Programming</strong></summary>
+
+**Topics:** Unix/Linux processes, file I/O, and interprocess communication.
+
+
+
+| Material | Link |
+| --- | --- |
+| Course Information | No public copy in this repository |
+| Lectures & Slides | No public copy in this repository |
+| Homeworks | No public copy in this repository |
+| Quizzes | No public copy in this repository |
+| Midterms | No public copy in this repository |
+| Final Exams | No public copy in this repository |
+
+</details>
+
+<details>
+<summary><strong>STAT 360 — Probability and Statistics</strong></summary>
+
+[Full course page](courses/STAT-360/README.md)
+
+| Material | Link |
+| --- | --- |
+| Course Information | [GitHub materials](courses/STAT-360/materials/README.md#overview-and-course-info) |
+| Lectures & Slides | Not in public archive |
+| Homeworks | [GitHub materials](courses/STAT-360/materials/README.md#assignments) |
+| Quizzes | Not in public archive |
+| Midterms | [Practice Questions 1](courses/STAT-360/exams/practicequestion1.pdf) · [Practice Exam 1 Solutions](courses/STAT-360/exams/pracexam1-solution.pdf) · [Practice Exam 2](courses/STAT-360/exams/practiceexam2.pdf) · [Practice Exam 2 Answer Key](courses/STAT-360/exams/practiceexam2-key.pdf) |
+| Final Exams | [Practice Final Exam](courses/STAT-360/exams/practice-exam-final.pdf) · [Practice Final Solutions](courses/STAT-360/exams/pracfinalsolution.pdf) |
+| Announcements | [GitHub materials](courses/STAT-360/materials/README.md#announcements) |
+
+</details>
+
+<a name="course-cpts-425"></a>
+
+<details>
+<summary><strong>CPTS 425 — Cyber Forensics and Anti-Forensics</strong></summary>
+
+**Semester:** Spring 2027 (upcoming)  
+Upcoming course. No public course files yet.
+
+</details>
+
+<a name="course-cpts-426"></a>
+
+<details>
+<summary><strong>CPTS 426 — Hardware, Security, and Reverse Engineering</strong></summary>
+
+**Semester:** Spring 2027 (upcoming)  
+Upcoming course. No public course files yet.
+
+</details>
+
 <details>
 <summary><strong>CPTS 427 — Cybersecurity of Wireless and Distributed Systems</strong></summary>
 
@@ -266,6 +373,16 @@ No public coursework materials are linked for this class.
 
 </details>
 
+<a name="course-cpts-429"></a>
+
+<details>
+<summary><strong>CPTS 429 — Virtualization and Cyber Operations</strong></summary>
+
+**Semester:** Spring 2027 (upcoming)  
+Upcoming course. No public course files yet.
+
+</details>
+
 <details>
 <summary><strong>CPTS 431 — Security Analytics and DevSecOps</strong></summary>
 
@@ -285,23 +402,33 @@ No public coursework materials are linked for this class.
 
 </details>
 
-<a name="course-cpts-455"></a>
+<a name="course-cpts-434"></a>
 
 <details>
-<summary><strong>CPTS 455 — Computer Networks and Security</strong></summary>
+<summary><strong>CPTS 434 — Neural Network Design and Applications</strong></summary>
 
-**Topics:** Network telemetry, traffic baselines, alert evaluation, and reproducible testing.
+**Semester:** Spring 2027 (upcoming)  
+Upcoming course. No public course files yet.
 
+</details>
 
+<a name="course-e-e-439"></a>
 
-| Material | Link |
-| --- | --- |
-| Course Information | No public copy in this repository |
-| Lectures & Slides | No public copy in this repository |
-| Homeworks | No public copy in this repository |
-| Quizzes | No public copy in this repository |
-| Midterms | No public copy in this repository |
-| Final Exams | No public copy in this repository |
+<details>
+<summary><strong>E E 439 — Cybersecurity of Critical Systems</strong></summary>
+
+**Semester:** Spring 2027 (upcoming)  
+Upcoming course. No public course files yet.
+
+</details>
+
+<a name="course-cpts-440"></a>
+
+<details>
+<summary><strong>CPTS 440 — Artificial Intelligence</strong></summary>
+
+**Semester:** Spring 2027 (upcoming)  
+Upcoming course. No public course files yet.
 
 </details>
 
@@ -328,20 +455,23 @@ No public coursework materials are linked for this class.
 
 </details>
 
-<details>
-<summary><strong>STAT 360 — Probability and Statistics</strong></summary>
+<a name="course-cpts-455"></a>
 
-[Full course page](courses/STAT-360/README.md)
+<details>
+<summary><strong>CPTS 455 — Computer Networks and Security</strong></summary>
+
+**Topics:** Network telemetry, traffic baselines, alert evaluation, and reproducible testing.
+
+
 
 | Material | Link |
 | --- | --- |
-| Course Information | [GitHub materials](courses/STAT-360/materials/README.md#overview-and-course-info) |
-| Lectures & Slides | Not in public archive |
-| Homeworks | [GitHub materials](courses/STAT-360/materials/README.md#assignments) |
-| Quizzes | Not in public archive |
-| Midterms | [Practice Questions 1](courses/STAT-360/exams/practicequestion1.pdf) · [Practice Exam 1 Solutions](courses/STAT-360/exams/pracexam1-solution.pdf) · [Practice Exam 2](courses/STAT-360/exams/practiceexam2.pdf) · [Practice Exam 2 Answer Key](courses/STAT-360/exams/practiceexam2-key.pdf) |
-| Final Exams | [Practice Final Exam](courses/STAT-360/exams/practice-exam-final.pdf) · [Practice Final Solutions](courses/STAT-360/exams/pracfinalsolution.pdf) |
-| Announcements | [GitHub materials](courses/STAT-360/materials/README.md#announcements) |
+| Course Information | No public copy in this repository |
+| Lectures & Slides | No public copy in this repository |
+| Homeworks | No public copy in this repository |
+| Quizzes | No public copy in this repository |
+| Midterms | No public copy in this repository |
+| Final Exams | No public copy in this repository |
 
 </details>
 
@@ -363,26 +493,6 @@ No public coursework materials are linked for this class.
 </details>
 
 <details>
-<summary><strong>DTC 101 — Digital Technology and Culture</strong></summary>
-
-[Full course page](courses/DTC-101/README.md)
-
-| Material | Link |
-| --- | --- |
-| Course Information | [GitHub materials](courses/DTC-101/materials/README.md#overview-and-course-info) |
-| Lectures & Slides | [GitHub materials](courses/DTC-101/materials/README.md#lecture-files-and-handouts) |
-| Homeworks | [GitHub materials](courses/DTC-101/materials/README.md#assignments) |
-| Quizzes | Not in public archive |
-| Midterms | Not posted |
-| Final Exams | Not posted |
-| Pages | [GitHub materials](courses/DTC-101/materials/README.md#pages) |
-| Discussion prompts | [GitHub materials](courses/DTC-101/materials/README.md#discussion-prompts) |
-| Announcements | [GitHub materials](courses/DTC-101/materials/README.md#announcements) |
-| Selected submissions | [GitHub materials](courses/DTC-101/materials/README.md#selected-submissions) |
-
-</details>
-
-<details>
 <summary><strong>EM 464 — Project Management Foundations</strong></summary>
 
 [Full course page](courses/EM-464/README.md)
@@ -397,116 +507,6 @@ No public coursework materials are linked for this class.
 | Final Exams | Not posted |
 | Pages | [GitHub materials](courses/EM-464/materials/README.md#pages) |
 | Discussion prompts | [GitHub materials](courses/EM-464/materials/README.md#discussion-prompts) |
-
-</details>
-
-<a name="course-cpts-101"></a>
-
-<details>
-<summary><strong>CPTS 101 — Introduction to Electrical Engineering and Computer Science</strong></summary>
-
-**Semester:** Spring 2025  
-No public course files in this repository yet.
-
-</details>
-
-<a name="course-cpts-111"></a>
-
-<details>
-<summary><strong>CPTS 111 — Computer Programming</strong></summary>
-
-**Semester:** Spring 2025  
-No public course files in this repository yet.
-
-</details>
-
-<a name="course-phil-201"></a>
-
-<details>
-<summary><strong>PHIL 201 — Introduction to Formal Logic</strong></summary>
-
-**Semester:** Spring 2025  
-No public course files in this repository yet.
-
-</details>
-
-<a name="course-cpts-122"></a>
-
-<details>
-<summary><strong>CPTS 122 — Data Structures in C/C++</strong></summary>
-
-**Semester:** Summer 2025  
-No public course files in this repository yet.
-
-</details>
-
-<a name="course-cpts-302"></a>
-
-<details>
-<summary><strong>CPTS 302 — Professional Skills in Computing and Engineering</strong></summary>
-
-**Semester:** Spring 2026  
-No public course files in this repository yet.
-
-</details>
-
-<a name="course-cpts-425"></a>
-
-<details>
-<summary><strong>CPTS 425 — Cyber Forensics and Anti-Forensics</strong></summary>
-
-**Semester:** Spring 2027 (upcoming)  
-Upcoming course. No public course files yet.
-
-</details>
-
-<a name="course-cpts-426"></a>
-
-<details>
-<summary><strong>CPTS 426 — Hardware, Security, and Reverse Engineering</strong></summary>
-
-**Semester:** Spring 2027 (upcoming)  
-Upcoming course. No public course files yet.
-
-</details>
-
-<a name="course-cpts-429"></a>
-
-<details>
-<summary><strong>CPTS 429 — Virtualization and Cyber Operations</strong></summary>
-
-**Semester:** Spring 2027 (upcoming)  
-Upcoming course. No public course files yet.
-
-</details>
-
-<a name="course-cpts-434"></a>
-
-<details>
-<summary><strong>CPTS 434 — Neural Network Design and Applications</strong></summary>
-
-**Semester:** Spring 2027 (upcoming)  
-Upcoming course. No public course files yet.
-
-</details>
-
-<a name="course-cpts-440"></a>
-
-<details>
-<summary><strong>CPTS 440 — Artificial Intelligence</strong></summary>
-
-**Semester:** Spring 2027 (upcoming)  
-Upcoming course. No public course files yet.
-
-</details>
-
-<a name="course-e-e-439"></a>
-
-<details>
-<summary><strong>E E 439 — Cybersecurity of Critical Systems</strong></summary>
-
-**Semester:** Spring 2027 (upcoming)  
-Upcoming course. No public course files yet.
 
 </details>
 
