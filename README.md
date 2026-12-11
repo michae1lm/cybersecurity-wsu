@@ -28,13 +28,26 @@ Course information, study materials, and exams from my WSU Pullman cybersecurity
 
 ## Course catalog
 
-| Code | Course | Semester taken |
+| Code | Course | Semester |
 | :--- | :--- | :--- |
+| [CPTS 101](#course-cpts-101) | Introduction to Electrical Engineering and Computer Science | Spring 2025 |
+| [CPTS 111](#course-cpts-111) | Computer Programming | Spring 2025 |
+| [MATH 171](#course-math-171) | Calculus I | Spring 2025; Summer 2026 |
+| [PHIL 201](#course-phil-201) | Introduction to Formal Logic | Spring 2025 |
+| [CPTS 122](#course-cpts-122) | Data Structures in C/C++ | Summer 2025 |
 | [CPTS 223](#course-cpts-223) | Advanced Data Structures | Fall 2025 |
 | [CPTS 260](#course-cpts-260) | Introduction to Computer Architecture | Fall 2025 |
+| [MATH 216](#course-math-216) | Discrete Structures | Fall 2025 |
+| [MATH 220](#course-math-220) | Introductory Linear Algebra | Fall 2025 |
+| [STAT 360](courses/STAT-360/README.md) | Probability and Statistics | Fall 2025 |
+| [CPTS 302](#course-cpts-302) | Professional Skills in Computing and Engineering | Spring 2026 |
 | [CPTS 317](#course-cpts-317) | Automata and Formal Languages | Spring 2026 |
 | [CPTS 327](#course-cpts-327) | Cybersecurity and Cryptography | Spring 2026 |
 | [CPTS 360](#course-cpts-360) | Systems Programming | Spring 2026 |
+| [CE 463](courses/CE-463/README.md) | Engineering Administration | Summer 2026 |
+| [CPTS 451](courses/CPTS-451/README.md) | Database Management Systems | Summer 2026 |
+| [DTC 101](courses/DTC-101/README.md) | Digital Technology and Culture | Summer 2026 |
+| [EM 464](courses/EM-464/README.md) | Project Management Foundations | Summer 2026 |
 | [CPTS 322](courses/CPTS-322/README.md) | Software Engineering I | Fall 2026 |
 | [CPTS 350](courses/CPTS-350/README.md) | Design and Analysis of Algorithms | Fall 2026 |
 | [CPTS 355](courses/CPTS-355/README.md) | Programming Language Design | Fall 2026 |
@@ -42,11 +55,15 @@ Course information, study materials, and exams from my WSU Pullman cybersecurity
 | [CPTS 428](courses/CPTS-428/README.md) | Software Security and Reverse Engineering | Fall 2026 |
 | [CPTS 431](courses/CPTS-431/README.md) | Security Analytics and DevSecOps | Fall 2026 |
 | [CPTS 455](#course-cpts-455) | Computer Networks and Security | Fall 2026 |
-| [CPTS 451](courses/CPTS-451/README.md) | Database Management Systems | Summer 2026 |
-| [STAT 360](courses/STAT-360/README.md) | Probability and Statistics | Fall 2025 |
-| [CE 463](courses/CE-463/README.md) | Engineering Administration | Summer 2026 |
-| [DTC 101](courses/DTC-101/README.md) | Digital Technology and Culture | Summer 2026 |
-| [EM 464](courses/EM-464/README.md) | Project Management Foundations | Summer 2026 |
+| [ENGLISH 402](#course-english-402) | Technical and Professional Writing | Fall 2026 |
+| [CPTS 425](#course-cpts-425) | Cyber Forensics and Anti-Forensics | Spring 2027 (upcoming) |
+| [CPTS 426](#course-cpts-426) | Hardware, Security, and Reverse Engineering | Spring 2027 (upcoming) |
+| [CPTS 429](#course-cpts-429) | Virtualization and Cyber Operations | Spring 2027 (upcoming) |
+| [CPTS 434](#course-cpts-434) | Neural Network Design and Applications | Spring 2027 (upcoming) |
+| [CPTS 440](#course-cpts-440) | Artificial Intelligence | Spring 2027 (upcoming) |
+| [E E 439](#course-e-e-439) | Cybersecurity of Critical Systems | Spring 2027 (upcoming) |
+
+[CySER Activities](#cyser-activities) is listed separately as a non-credit cybersecurity activity.
 
 ---
 
@@ -387,6 +404,165 @@ No public coursework materials are linked for this class.
 
 </details>
 
+<a name="course-cpts-101"></a>
+
+<details>
+<summary><strong>CPTS 101 — Introduction to Electrical Engineering and Computer Science</strong></summary>
+
+**Semester:** Spring 2025  
+No public course files in this repository yet.
+
+</details>
+
+<a name="course-cpts-111"></a>
+
+<details>
+<summary><strong>CPTS 111 — Computer Programming</strong></summary>
+
+**Semester:** Spring 2025  
+No public course files in this repository yet.
+
+</details>
+
+<a name="course-math-171"></a>
+
+<details>
+<summary><strong>MATH 171 — Calculus I</strong></summary>
+
+**Semester:** Spring 2025; Summer 2026  
+No public course files in this repository yet.
+
+</details>
+
+<a name="course-phil-201"></a>
+
+<details>
+<summary><strong>PHIL 201 — Introduction to Formal Logic</strong></summary>
+
+**Semester:** Spring 2025  
+No public course files in this repository yet.
+
+</details>
+
+<a name="course-cpts-122"></a>
+
+<details>
+<summary><strong>CPTS 122 — Data Structures in C/C++</strong></summary>
+
+**Semester:** Summer 2025  
+No public course files in this repository yet.
+
+</details>
+
+<a name="course-math-216"></a>
+
+<details>
+<summary><strong>MATH 216 — Discrete Structures</strong></summary>
+
+**Semester:** Fall 2025  
+No public course files in this repository yet.
+
+</details>
+
+<a name="course-math-220"></a>
+
+<details>
+<summary><strong>MATH 220 — Introductory Linear Algebra</strong></summary>
+
+**Semester:** Fall 2025  
+No public course files in this repository yet.
+
+</details>
+
+<a name="course-cpts-302"></a>
+
+<details>
+<summary><strong>CPTS 302 — Professional Skills in Computing and Engineering</strong></summary>
+
+**Semester:** Spring 2026  
+No public course files in this repository yet.
+
+</details>
+
+<a name="course-english-402"></a>
+
+<details>
+<summary><strong>ENGLISH 402 — Technical and Professional Writing</strong></summary>
+
+**Semester:** Fall 2026  
+No public course files in this repository yet.
+
+</details>
+
+<a name="course-cpts-425"></a>
+
+<details>
+<summary><strong>CPTS 425 — Cyber Forensics and Anti-Forensics</strong></summary>
+
+**Semester:** Spring 2027 (upcoming)  
+Upcoming course. No public course files yet.
+
+</details>
+
+<a name="course-cpts-426"></a>
+
+<details>
+<summary><strong>CPTS 426 — Hardware, Security, and Reverse Engineering</strong></summary>
+
+**Semester:** Spring 2027 (upcoming)  
+Upcoming course. No public course files yet.
+
+</details>
+
+<a name="course-cpts-429"></a>
+
+<details>
+<summary><strong>CPTS 429 — Virtualization and Cyber Operations</strong></summary>
+
+**Semester:** Spring 2027 (upcoming)  
+Upcoming course. No public course files yet.
+
+</details>
+
+<a name="course-cpts-434"></a>
+
+<details>
+<summary><strong>CPTS 434 — Neural Network Design and Applications</strong></summary>
+
+**Semester:** Spring 2027 (upcoming)  
+Upcoming course. No public course files yet.
+
+</details>
+
+<a name="course-cpts-440"></a>
+
+<details>
+<summary><strong>CPTS 440 — Artificial Intelligence</strong></summary>
+
+**Semester:** Spring 2027 (upcoming)  
+Upcoming course. No public course files yet.
+
+</details>
+
+<a name="course-e-e-439"></a>
+
+<details>
+<summary><strong>E E 439 — Cybersecurity of Critical Systems</strong></summary>
+
+**Semester:** Spring 2027 (upcoming)  
+Upcoming course. No public course files yet.
+
+</details>
+
+<a name="cyser-activities"></a>
+
+<details>
+<summary><strong>CySER Activities — non-credit</strong></summary>
+
+Cybersecurity research activity listed separately from semester coursework.
+
+</details>
+
 ---
 
 ## Degree timeline
@@ -394,6 +570,7 @@ No public coursework materials are linked for this class.
 <details>
 <summary><strong>Earlier foundations</strong></summary>
 
+- CPTS 101, 111, and 122 — Computing foundations, programming, and data structures
 - CPTS 223 — Advanced Data Structures
 - CPTS 260 — Introduction to Computer Architecture
 - MATH 171, 216, 220 and STAT 360 — Calculus, discrete mathematics, linear algebra, and statistics
@@ -403,8 +580,8 @@ No public coursework materials are linked for this class.
 <details>
 <summary><strong>Spring 2026</strong></summary>
 
-- CPTS 317, 327, 360 — Automata, cryptography, and systems programming
-- ENGL 402 and BIO 107
+- CPTS 302, 317, 327, 360 — Professional skills, automata, cryptography, and systems programming
+- BIO 107
 
 </details>
 
@@ -413,14 +590,16 @@ No public coursework materials are linked for this class.
 
 - CPTS 322, 350, 355 — Software engineering, algorithms, and programming language design
 - CPTS 427, 428, 431, 455 — Wireless and distributed security, software security, security analytics and DevSecOps, and network security
+- ENGLISH 402 — Technical and Professional Writing
 
 </details>
 
 <details>
 <summary><strong>Spring 2027 — planned</strong></summary>
 
-- CPTS 432 — Cybersecurity Capstone
-- Additional degree coursework
+- CPTS 425, 426, and 429 — Cyber forensics, hardware security, and virtualization
+- CPTS 434 and 440 — Neural networks and artificial intelligence
+- E E 439 — Cybersecurity of Critical Systems
 - Expected graduation: May 2027
 
 </details>
