@@ -14,7 +14,7 @@
 ### Instructor
 
 **Xu Lin**  
-Office: EME B45 · Zoom: https://wsu.zoom.us/my/xlinwsu (ID [phone omitted])  
+Office: EME B45 · Zoom: [Class-only Zoom link omitted] (ID [phone omitted])  
 Email: [email omitted]  
 Office hours: Monday & Wednesday, 4:00–5:30 pm (immediately after class), in person and on Zoom, or by appointment
 
@@ -24,7 +24,7 @@ Office hours: Monday & Wednesday, 4:00–5:30 pm (immediately after class), in p
 Office: EME B26  
 Zoom:   
 Email: [email omitted]  
-Office hours: Friday, 4:00–6:00 pm, in person and on Zoom: https://wsu.zoom.us/j/89819324815?pwd=RYaZgNVaqZuB8j9I3r7JWbaPBseVwO.1
+Office hours: Friday, 4:00–6:00 pm, in person and on Zoom: [Class-only Zoom link omitted]
 
 ------------------------------------------------------------------------
 

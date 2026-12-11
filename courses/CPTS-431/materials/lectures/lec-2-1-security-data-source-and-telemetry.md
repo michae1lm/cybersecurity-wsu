@@ -20,7 +20,7 @@ Friday 9-10AM
 
 EMEB206
 
-https://wsu.zoom.us/j/5603913502?pwd=HIdrQbqlumvkD5ubjXOZUCqXrUbRYh.1
+[Class-only Zoom link omitted]
 
  
 

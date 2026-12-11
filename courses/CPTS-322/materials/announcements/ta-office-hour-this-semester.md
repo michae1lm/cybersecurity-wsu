@@ -10,7 +10,7 @@ TA Office Hours are now open for booking:
 
 - Time: Friday, 3:30–4:30 PM (Pacific Time)  
 - Platform: Teams (online) (Note: If you want to meet offline, please let me know because I need to book an available room in advance.)
-- Book here: https://bookings.cloud.microsoft/book/[email omitted]/?ismsaljsauthenabled
+- Book here: [Class scheduling link omitted]
 
 Requirements:
 

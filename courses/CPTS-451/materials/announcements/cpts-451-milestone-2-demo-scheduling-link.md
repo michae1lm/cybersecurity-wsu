@@ -6,9 +6,9 @@
 
 Hi,  
   
-For all of the students doing their milestone 2 demos with me (your last name starts with A-G), you can use this outlook calendar booking link to schedule your demo time: https://outlook.office.com/bookwithme/user/[email omitted]/meetingtype/TPeddR56DEyq98rbuy7_4w2?anonymous&ismsaljsauthenabled&ep=mCardFromTile  
+For all of the students doing their milestone 2 demos with me (your last name starts with A-G), you can use this outlook calendar booking link to schedule your demo time: [Class scheduling link omitted]  
   
-The demos themselves will take place in the following zoom meeting: https://wsu.zoom.us/j/89923159673  
+The demos themselves will take place in the following zoom meeting: [Class-only Zoom link omitted]  
   
 Thanks, Donovan
 

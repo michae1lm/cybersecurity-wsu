@@ -8,4 +8,4 @@ Title: Dang, Zhe's Personal Meeting Room
 Date: Dec 7, 2026 12:59 PM Pacific Time (US and Canada)
 
 Recording-1(479 MB)  
-https://wsu.zoom.us/rec/play/YBZfkbbcbBmFM8y-YLJAAd6VRV2Mb0yurYSYczVqoLxM0JIWGTfiqXjLVzdOo8FSePEpyk3rHPhtokK-.YK7iS8pldJluadqY
+[Class-only Zoom link omitted]

@@ -10,11 +10,11 @@
 
 **Email: **[email omitted] 
 
-**Office hours:** M Tu 12-1pm via Zoom - https://wsu.zoom.us/j/89517449427?pwd=LWmj14twJ6spk41qIvFrEWW7CaoKwL.1 (starting 05/18) 
+**Office hours:** M Tu 12-1pm via Zoom - [Class-only Zoom link omitted] (starting 05/18) 
 
 TA: Donovan Burger, [email omitted] 
 
-TA office hours: W 1-2:30pm via Zoom - https://wsu.zoom.us/j/89720871937  (starting 05/20)
+TA office hours: W 1-2:30pm via Zoom - [Class-only Zoom link omitted]  (starting 05/20)
 
 **Course created by:** Sakire Arslan Ay, PhD
 
@@ -85,7 +85,7 @@ All graded course tasks and their respective grade weights are available in the 
 
 The course is designed with PostgreSQL database platform for the course project and HWs. I encourage you to use PostgreSQL. However, I don't care what platform you use, as long as you submit the expected course deliverables.
 
-You can download PostgreSQL for free at the link https://www.postgresql.org/download/.  
+You can download PostgreSQL for free at the link https://www.postgresql.org/download/  
 
 #### **Letter Grades:**
 

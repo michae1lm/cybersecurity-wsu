@@ -20,7 +20,7 @@ Video Material
 
 #### Trees - ***Helpful Video - Trees ***Binary and Binary Search Trees
 
-https://course.khoury.northeastern.edu/cs2510h/lecture28.html 
+(Archived lecture link no longer resolves.) 
 
 </div>
 

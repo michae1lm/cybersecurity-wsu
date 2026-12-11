@@ -45,7 +45,7 @@ In the same PowerShell window, run:
 
     python selenium_activity_runner.py
 
-Leave PowerShell open. Use the tutorial tab that opens, or visit http://127.0.0.1:8765/.
+Leave PowerShell open. Use the tutorial tab that opens, or visit `http://127.0.0.1:8765/`.
 
 1.  In the tutorial, go to **First test** and click **Run Python Selenium**.
 2.  Inspect the separate Chrome demo window. It stays open until you close it.

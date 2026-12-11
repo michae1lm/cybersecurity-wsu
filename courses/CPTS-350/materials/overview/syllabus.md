@@ -291,7 +291,7 @@ Classroom and campus safety are of paramount importance at Washington State Univ
 
 Please sign up for emergency alerts on your account at MyWSU. For more information on this subject, campus safety, and related topics, please view the FBI’s Run, Hide, Fight video (Links to an external site.)Links to an external site. and visit the WSU safety portal (Links to an external site.)Links to an external site..
 
-Full details can be found at https://provost.wsu.edu/classroom-safety/Links to an external site.
+Full details can be found at https://provost.wsu.edu/classroom-safety/ Links to an external site.
 
 </div>
 
@@ -318,7 +318,7 @@ Full details can be found at https://provost.wsu.edu/classroom-safety/Links to 
 
 Students are responsible for reading and understanding all university-wide policies and resources pertaining to all courses (for instance: accommodations, crisis resources, policies on discrimination or harassment), which can be found in the university syllabus:
 
-https://syllabus.wsu.edu/university-syllabusLinks to an external site.
+https://syllabus.wsu.edu/university-syllabus Links to an external site.
 
 </div>
 

@@ -8,7 +8,7 @@ a\. install pyeda (see my announcement),
 
 b\. pls modify the following python code and make sure it goes through: 
 
-(you may want to read the docs at https://pyeda.readthedocs.io/en/latest/bdd.html#satisfiabilityLinks to an external site.)
+(you may want to read the docs at https://pyeda.readthedocs.io/en/latest/bdd.html#satisfiability Links to an external site.)
 
 <div>
 

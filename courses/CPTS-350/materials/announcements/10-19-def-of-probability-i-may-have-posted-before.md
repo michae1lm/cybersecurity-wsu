@@ -10,7 +10,7 @@ A common mistake in reading math is to imagine or guess what a formula means. Do
 
 Take the word “probability” as an example. When we say “probability” in this course, please do not interpret it with the everyday English meaning of the word. Look instead for its mathematical source: the original definition through measure theory. These PhD level  lecture notes on probability give that definition:
 
-https://web.stanford.edu/class/stats310a/lnotes.pdfLinks to an external site.
+https://web.stanford.edu/class/stats310a/lnotes.pdf to an external site.
 
 The same habit applies to every other term we use: when in doubt, read the definition rather than guessing.
 

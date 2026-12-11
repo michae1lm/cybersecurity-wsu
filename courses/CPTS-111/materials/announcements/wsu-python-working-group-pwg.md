@@ -16,7 +16,7 @@ Lastly, I want to say how super excited I am for another great semester of learn
 
 Zoom meeting information:
 
-Invite link:https://wsu.zoom.us/j/99918723277?pwd=EUfnj1cO5kIzCoNmAiNMjmufrPmjH9.1  
+Invite link:[Class-only Zoom link omitted]  
   
 Meeting ID: 999 1872 3277  
 Passcode: 816160
