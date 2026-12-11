@@ -519,7 +519,7 @@ Upcoming course. No public course files yet.
 
 [A Sound Cryptographic Constant-Time Security Type System for Rust — Research Proposal (PDF)](research/cyser/constant-time-rust-research-proposal.pdf)
 
-My planned contribution is to model a small Rust-like language in Rocq and define rules for checking that secret values do not affect observable behavior under the project's model. The advisor leads the soundness proof.
+My planned research uses Rocq to help prevent timing leaks in a small subset of Rust.
 
 </details>
 
