@@ -6,6 +6,6 @@
 
 Please see the questions in the link below. 
 
-Homework 5.pdf
+[Homework 5.pdf](../attachments/homework-5.pdf) · [Download PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CE-463/materials/attachments/homework-5.pdf)
 
 </div>

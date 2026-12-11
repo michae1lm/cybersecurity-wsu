@@ -6,6 +6,6 @@
 
 Please finish question 9 after next Monday's class. 
 
-HW3.pdf
+[HW3.pdf](../attachments/hw3.pdf) · [Download PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CE-463/materials/attachments/hw3.pdf)
 
 </div>

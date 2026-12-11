@@ -41,3 +41,14 @@ These links open the published files directly on GitHub. Text pages are converte
 - [Class room change](announcements/class-room-change.md)
 
 For anything not listed, use your original export or Canvas. Private records, classmates’ work, assessment materials, and unreviewed attachments are not copied here.
+
+## Homework PDFs
+
+- [HW1.pdf](attachments/hw1.pdf) · [Download PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CE-463/materials/attachments/hw1.pdf)
+- [CE463 HW2.pdf](attachments/ce463-hw2.pdf) · [Download PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CE-463/materials/attachments/ce463-hw2.pdf)
+- [HW3.pdf](attachments/hw3.pdf) · [Download PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CE-463/materials/attachments/hw3.pdf)
+- [Homework 4.pdf](attachments/homework-4.pdf) · [Download PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CE-463/materials/attachments/homework-4.pdf)
+- [Homework 5.pdf](attachments/homework-5.pdf) · [Download PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CE-463/materials/attachments/homework-5.pdf)
+- [HW 6.pdf](attachments/hw-6.pdf) · [Download PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CE-463/materials/attachments/hw-6.pdf)
+- [HW 7.pdf](attachments/hw-7.pdf) · [Download PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CE-463/materials/attachments/hw-7.pdf)
+- [HW8.pdf](attachments/hw8.pdf) · [Download PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CE-463/materials/attachments/hw8.pdf)
