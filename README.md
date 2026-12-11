@@ -21,7 +21,7 @@ A course and project hub for my cybersecurity degree at WSU Pullman.
 
 - [Course catalog](#course-catalog)
 - [Materials by course](#materials-by-course)
-- [Fall 2026 course materials indexes](courses/README.md)
+- [Course materials by term](courses/README.md)
 - [Featured projects](#featured-projects)
 - [Degree timeline](#degree-timeline)
 
@@ -49,7 +49,7 @@ A course and project hub for my cybersecurity degree at WSU Pullman.
 
 ## Materials by course
 
-Browse the [six Fall 2026 course indexes](courses/README.md) for syllabus, module, lecture, assignment, quiz, and exam locations. Expand a course below for its topic overview and public project link where available.
+Browse the [course materials directory](courses/README.md) for course overviews and organized materials. Expand a course below for its topic overview and public project link where available.
 
 <details>
 <summary><strong>CPTS 223 — Advanced Data Structures</strong></summary>
