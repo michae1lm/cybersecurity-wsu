@@ -2,6 +2,15 @@
 
 [Portfolio home](../README.md)
 
+## 2025 computing foundations
+
+| Term | Course | Public materials |
+| --- | --- | --- |
+| Spring 2025 | CPTS 101 | [Introduction to Electrical Engineering and Computer Science](CPTS-101/README.md) |
+| Spring 2025 | CPTS 111 | [Computer Programming](CPTS-111/README.md) |
+| Summer 2025 | CPTS 122 | [Data Structures in C/C++](CPTS-122/README.md) |
+| Fall 2025 | CPTS 260 | [Introduction to Computer Architecture](CPTS-260/README.md) |
+
 ## Fall 2026
 
 | Course | Public index |

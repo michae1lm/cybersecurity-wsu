@@ -1,0 +1,56 @@
+# CPTS 260 materials
+
+[Course home](../README.md) · [All courses](../../README.md)
+
+- [Course information (2)](#course-information)
+- [Lectures and handouts (1)](#lectures-and-handouts)
+- [Assignments (10)](#assignments)
+- [Announcements (23)](#announcements)
+
+## Course information
+
+- [Modules](overview/modules.md)
+- [Syllabus](overview/syllabus.md)
+
+## Lectures and handouts
+
+- [Lecture_18_QTSPIM](files/lecture-18-qtspim.pdf)
+
+## Assignments
+
+- [Assignments Averaged](assignments/assignments-averaged.md)
+- [Homework 1](assignments/homework-1.md)
+- [Homework 2](assignments/homework-2.md)
+- [Homework 3](assignments/homework-3.md)
+- [Homework 4](assignments/homework-4.md)
+- [Homework 5](assignments/homework-5.md)
+- [Homework 6](assignments/homework-6.md)
+- [Letter Grade](assignments/letter-grade.md)
+- [Midterm_2_MakeUp](assignments/midterm-2-makeup.md)
+- [Wt Avg (F= 0.45, A= 0.3, M=  0.25)](assignments/wt-avg-f-0-45-a-0-3-m-0-25.md)
+
+## Announcements
+
+- [Assignment 1 Posted. Due date Aug 29 11-59 PM.](announcements/assignment-1-posted-due-date-aug-29-11-59-pm.md)
+- [Digital Design Starting Tomorrow](announcements/digital-design-starting-tomorrow.md)
+- [Faculty and TA Office Hours](announcements/faculty-and-ta-office-hours.md)
+- [Grading in CPTS 260](announcements/grading-in-cpts-260.md)
+- [Grading Scale for CPTS 260 ](announcements/grading-scale-for-cpts-260.md)
+- [Homework 6](announcements/homework-6.md)
+- [How understanding floating point representation makes games run faster](announcements/how-understanding-floating-point-representation-makes-games-run-faster.md)
+- [HW3 Submission Pushed to Sept 23rd EOD](announcements/hw3-submission-pushed-to-sept-23rd-eod.md)
+- [In-person Lecture by Prof. Ganapati Bhat](announcements/in-person-lecture-by-prof-ganapati-bhat.md)
+- [Lecture 1 Slides](announcements/lecture-1-slides.md)
+- [Memory Addressing and Understanding Offsets](announcements/memory-addressing-and-understanding-offsets.md)
+- [MIPS to C Conversion in Homework 4](announcements/mips-to-c-conversion-in-homework-4.md)
+- [Office Hour Availability this week](announcements/office-hour-availability-this-week.md)
+- [Online Modules and Meeting Availability](announcements/online-modules-and-meeting-availability.md)
+- [Pending homeworks](announcements/pending-homeworks.md)
+- [Recorded Lectures till Wednesday Nov 12th. In-person Classes from Nov 14th.  ](announcements/recorded-lectures-till-wednesday-nov-12th-in-person-classes-from-nov-14th.md)
+- [Recorded Modules for Pipelined MIPS Processor Posted](announcements/recorded-modules-for-pipelined-mips-processor-posted.md)
+- [Sequential Logic Design Example from Today's class](announcements/sequential-logic-design-example-from-today-s-class.md)
+- [Single Cycle MIPS Problem Set Uploaded](announcements/single-cycle-mips-problem-set-uploaded.md)
+- [Slides for Pipelined MIPS uploaded](announcements/slides-for-pipelined-mips-uploaded.md)
+- [Starting Assembly Language Programming from 09-12](announcements/starting-assembly-language-programming-from-09-12.md)
+- [Starting with QTSPIM for MIPS Programming](announcements/starting-with-qtspim-for-mips-programming.md)
+- [Your Support Resources for Lectures and Exams](announcements/your-support-resources-for-lectures-and-exams.md)

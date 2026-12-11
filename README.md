@@ -2,13 +2,16 @@
 
 # Cybersecurity @ Washington State University
 
+![Dark purple cybersecurity portfolio banner](assets/cybersecurity-banner.svg)
+
 **Michael Morris · Cybersecurity Senior · B.S. Candidate, May 2027**
 
 Course information, study materials, and exams from my WSU Pullman cybersecurity degree.
 
-[![Washington State University](https://img.shields.io/badge/WSU-Washington%20State%20University-981e32?style=for-the-badge)](https://wsu.edu/)
-[![Degree](https://img.shields.io/badge/Degree-B.S.%20Cybersecurity-252525?style=for-the-badge)](#degree-timeline)
-[![GitHub](https://img.shields.io/badge/GitHub-michae1lm-181717?style=for-the-badge&logo=github)](https://github.com/michae1lm)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-LinkedIn-6237A0?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-m-878503269/)
+[![Instagram](https://img.shields.io/badge/Instagram-mmich.04-6237A0?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mmich.04/)
+[![GitHub](https://img.shields.io/badge/GitHub-michae1lm-6237A0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/michae1lm)
+[![Portfolio](https://img.shields.io/badge/Portfolio-michae1m.dev-6237A0?style=for-the-badge&logo=netlify&logoColor=white)](https://michae1m.dev/)
 
 </div>
 
@@ -30,12 +33,12 @@ Course information, study materials, and exams from my WSU Pullman cybersecurity
 
 | Code | Course | Semester |
 | :--- | :--- | :--- |
-| [CPTS 101](#course-cpts-101) | Introduction to Electrical Engineering and Computer Science | Spring 2025 |
-| [CPTS 111](#course-cpts-111) | Computer Programming | Spring 2025 |
+| [CPTS 101](courses/CPTS-101/README.md) | Introduction to Electrical Engineering and Computer Science | Spring 2025 |
+| [CPTS 111](courses/CPTS-111/README.md) | Computer Programming | Spring 2025 |
 | [PHIL 201](#course-phil-201) | Introduction to Formal Logic | Spring 2025 |
-| [CPTS 122](#course-cpts-122) | Data Structures in C/C++ | Summer 2025 |
+| [CPTS 122](courses/CPTS-122/README.md) | Data Structures in C/C++ | Summer 2025 |
 | [CPTS 223](#course-cpts-223) | Advanced Data Structures | Fall 2025 |
-| [CPTS 260](#course-cpts-260) | Introduction to Computer Architecture | Fall 2025 |
+| [CPTS 260](courses/CPTS-260/README.md) | Introduction to Computer Architecture | Fall 2025 |
 | [STAT 360](courses/STAT-360/README.md) | Probability and Statistics | Fall 2025 |
 | [CPTS 302](#course-cpts-302) | Professional Skills in Computing and Engineering | Spring 2026 |
 | [CPTS 317](#course-cpts-317) | Automata and Formal Languages | Spring 2026 |
@@ -72,8 +75,14 @@ Browse the [course materials directory](courses/README.md) for course overviews 
 <details>
 <summary><strong>CPTS 101 — Introduction to Electrical Engineering and Computer Science</strong></summary>
 
-**Semester:** Spring 2025  
-No public course files in this repository yet.
+**Semester:** Spring 2025 · [All 45 public files](courses/CPTS-101/materials/README.md)
+
+| Material | Link |
+| --- | --- |
+| Course information | [Open 2 files](courses/CPTS-101/materials/README.md#course-information) |
+| Assignments | [Open 25 files](courses/CPTS-101/materials/README.md#assignments) |
+| Announcements | [Open 15 files](courses/CPTS-101/materials/README.md#announcements) |
+| Discussion prompts | [Open 3 files](courses/CPTS-101/materials/README.md#discussion-prompts) |
 
 </details>
 
@@ -102,8 +111,14 @@ No public course files in this repository yet.
 <details>
 <summary><strong>CPTS 111 — Computer Programming</strong></summary>
 
-**Semester:** Spring 2025  
-No public course files in this repository yet.
+**Semester:** Spring 2025 · [All 83 public files](courses/CPTS-111/materials/README.md)
+
+| Material | Link |
+| --- | --- |
+| Course information | [Open 1 file](courses/CPTS-111/materials/README.md#course-information) |
+| Lectures and handouts | [Open 8 files](courses/CPTS-111/materials/README.md#lectures-and-handouts) |
+| Assignments | [Open 52 files](courses/CPTS-111/materials/README.md#assignments) |
+| Announcements | [Open 22 files](courses/CPTS-111/materials/README.md#announcements) |
 
 </details>
 
@@ -112,8 +127,14 @@ No public course files in this repository yet.
 <details>
 <summary><strong>CPTS 122 — Data Structures in C/C++</strong></summary>
 
-**Semester:** Summer 2025  
-No public course files in this repository yet.
+**Semester:** Summer 2025 · [All 70 public files](courses/CPTS-122/materials/README.md)
+
+| Material | Link |
+| --- | --- |
+| Course information | [Open 2 files](courses/CPTS-122/materials/README.md#course-information) |
+| Course pages | [Open 41 files](courses/CPTS-122/materials/README.md#course-pages) |
+| Assignments | [Open 24 files](courses/CPTS-122/materials/README.md#assignments) |
+| Announcements | [Open 3 files](courses/CPTS-122/materials/README.md#announcements) |
 
 </details>
 
@@ -152,18 +173,14 @@ No public coursework materials are linked for this class.
 <details>
 <summary><strong>CPTS 260 — Introduction to Computer Architecture</strong></summary>
 
-**Topics:** Instruction execution, memory hierarchy, and the hardware/software interface.
-
-No public coursework materials are linked for this class.
+**Semester:** Fall 2025 · [All 36 public files](courses/CPTS-260/materials/README.md)
 
 | Material | Link |
 | --- | --- |
-| Course Information | No public copy in this repository |
-| Lectures & Slides | No public copy in this repository |
-| Homeworks | No public copy in this repository |
-| Quizzes | No public copy in this repository |
-| Midterms | No public copy in this repository |
-| Final Exams | No public copy in this repository |
+| Course information | [Open 2 files](courses/CPTS-260/materials/README.md#course-information) |
+| Lectures and handouts | [Open 1 file](courses/CPTS-260/materials/README.md#lectures-and-handouts) |
+| Assignments | [Open 10 files](courses/CPTS-260/materials/README.md#assignments) |
+| Announcements | [Open 23 files](courses/CPTS-260/materials/README.md#announcements) |
 
 </details>
 
@@ -519,7 +536,7 @@ Upcoming course. No public course files yet.
 
 [A Sound Cryptographic Constant-Time Security Type System for Rust — Research Proposal (PDF)](research/cyser/constant-time-rust-research-proposal.pdf)
 
-My planned research uses Rocq to help prevent timing leaks in a small subset of Rust.
+I’m joining WSU’s CySER program as an undergraduate researcher in Spring 2027, working with Dr. Swarn Priya on how to keep cryptographic software in Rust from leaking secrets through timing. My role is to use Rocq (formerly Coq) to describe how a small Rust-like language runs, model what an observer can learn from branches and memory accesses, and define typing rules that reject operations whose observable behavior depends on secrets. I’ll check the rules with small examples and document the model’s scope and assumptions. Dr. Priya will lead the proof that the rules enforce the intended guarantee.
 
 </details>
 
@@ -567,16 +584,16 @@ My planned research uses Rocq to help prevent timing leaks in a small subset of 
 
 ## Featured projects
 
-- [ReleaseGuard](https://github.com/michae1lm/ReleaseGuard) — Team software engineering project. My work included authentication, persistence, diagrams, and testing. |
-- [Palouse Plunders](https://github.com/travoloney/Palouse_Plunders) — Team Rust game. My contributions included enemy behavior, collision, spawning, and gameplay tests. |
-- [Ticket-Trap](https://github.com/amanverma-wsu/ticket-trap) — Team software security project. My contributions included README documentation and the presentation. |
-- [Intrusion Detector](https://github.com/Tillbohr/intrusion-detector) — Team network security project. My contributions included architecture, test environment, and documentation. |
-- [AWS Security Configuration Auditor](https://github.com/michae1lm/AWS-Security-Configuration-Auditor) — Python project for checking AWS configuration against security expectations. |
-- [Terraform Secure AWS DevSecOps](https://github.com/michae1lm/Terraform-Secure-AWS-DevSecOps-Project) — Infrastructure-as-code project focused on AWS security controls. |
-- [Detection-as-Code](https://github.com/michae1lm/Detection-as-Code) — Sigma rules with Python validation and tests against synthetic events. |
-- [Systems Programming Group Project](https://github.com/michae1lm/CS_360-group-project) — Unix/Linux systems programming coursework.
-- [Yelp Database Management System](https://github.com/michae1lm/Yelp-Database-Management-System) — Database course project.
-- [AWS Cloud Detection and Automated Response](https://github.com/michae1lm/AWS-Cloud-Detection-Automated-Response) — Cloud detection and response project.
+- [**ReleaseGuard**](https://github.com/michae1lm/ReleaseGuard) — ReleaseGuard was a team software engineering project built around authenticated access and persistent data. I worked on login and registration, file persistence, and testing, and used UML diagrams to document how those pieces fit together.
+- [**Palouse Plunders**](https://github.com/travoloney/Palouse_Plunders) — Palouse Plunders is a team-built Rust survival game inspired by WSU’s Pullman campus. I worked on enemy spawning and movement, player collisions, and gameplay tests for cases such as pausing and starting a new run.
+- [**Ticket-Trap**](https://github.com/amanverma-wsu/ticket-trap) — This team software security project evaluated whether server-side permission checks can protect a help-desk AI agent’s synthetic customer records. I contributed README documentation and helped present the experiment and its findings.
+- [**Intrusion Detector**](https://github.com/Tillbohr/intrusion-detector) — Our team built a Python tool that analyzes packet captures and flags unusual network behavior. I contributed to the architecture, test environment, and documentation for evaluating alerts against baseline and lab traffic.
+- [**AWS Security Configuration Auditor**](https://github.com/michae1lm/AWS-Security-Configuration-Auditor) — I built a Python auditor that checks AWS configurations and reports findings for review. Its automated tests cover the rules and report output so I can update the checks with less risk of regressions.
+- [**Terraform Secure AWS DevSecOps**](https://github.com/michae1lm/Terraform-Secure-AWS-DevSecOps-Project) — I wrote Terraform modules for an AWS security baseline with private networking and centralized audit logs. I added GitHub Actions checks to review infrastructure changes before deployment; the project has not been validated in a live AWS account.
+- [**Detection-as-Code**](https://github.com/michae1lm/Detection-as-Code) — I wrote Sigma rules for Windows events and built a Python workflow to validate them. Synthetic events and automated tests check which cases should alert and which should not.
+- [**Systems Programming Group Project**](https://github.com/michae1lm/CS_360-group-project) — My team built a C++ utility that reads Ubuntu system logs in batch or monitors them live. The project uses file I/O, child processes, signals, and pipes to detect error spikes and produce reports.
+- [**Yelp Database Management System**](https://github.com/michae1lm/Yelp-Database-Management-System) — This course project applied relational database concepts to Yelp data. The project focused on organizing the data into a relational schema and querying it with SQL.
+- [**AWS Cloud Detection and Automated Response**](https://github.com/michae1lm/AWS-Cloud-Detection-Automated-Response) — I built an offline lab that parses synthetic AWS CloudTrail events and flags changes worth investigating. It generates response recommendations without deploying resources or changing a live AWS account.
 
 ---
 

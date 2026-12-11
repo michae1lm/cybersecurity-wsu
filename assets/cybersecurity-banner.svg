@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="238" viewBox="0 0 960 238" role="img" aria-labelledby="title desc">
+<title id="title">Michael Morris | WSU Cybersecurity</title><desc id="desc">Dark purple portfolio banner with circuit traces and a shield.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#140e24"/><stop offset="1" stop-color="#281547"/></linearGradient><pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a78bfa" opacity=".24"/></pattern></defs>
+<rect x="1" y="1" width="958" height="236" rx="24" fill="url(#bg)" stroke="#7c3aed" stroke-width="2"/><rect x="622" y="12" width="320" height="212" rx="14" fill="url(#dot)"/>
+<g fill="none" stroke="#a78bfa" opacity=".62" stroke-width="2"><path d="M650 62h48l32 29h87l35-27h50M659 171h61l42-30h55l34 27h48M742 43v29l25 27m-24 97v-23l23-25"/><circle cx="650" cy="62" r="4"/><circle cx="902" cy="64" r="4"/><circle cx="659" cy="171" r="4"/><circle cx="899" cy="168" r="4"/></g>
+<path d="M784 48l50 20v38c0 34-21 60-50 78-29-18-50-44-50-78V68z" fill="#211335" stroke="#c4b5fd" stroke-width="3"/>
+<path d="M766 111l13 13 23-28" fill="none" stroke="#ddd6fe" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Arial, sans-serif"><text x="48" y="65" fill="#c4b5fd" font-size="20" letter-spacing="2">WASHINGTON STATE UNIVERSITY</text><text x="46" y="128" fill="#f8f5ff" font-weight="700" font-size="55">CYBERSECURITY</text><text x="49" y="172" fill="#e9d5ff" font-size="23">Michael Morris · Coursework &amp; Research</text></g>
+</svg>
