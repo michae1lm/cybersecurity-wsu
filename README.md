@@ -4,7 +4,7 @@
 
 **Michael Morris · Cybersecurity Senior · B.S. Candidate, May 2027**
 
-A course and project hub for my cybersecurity degree at WSU Pullman.
+Course information, study materials, and exams from my WSU Pullman cybersecurity degree.
 
 [![Washington State University](https://img.shields.io/badge/WSU-Washington%20State%20University-981e32?style=for-the-badge)](https://wsu.edu/)
 [![Degree](https://img.shields.io/badge/Degree-B.S.%20Cybersecurity-252525?style=for-the-badge)](#degree-timeline)
@@ -17,33 +17,50 @@ A course and project hub for my cybersecurity degree at WSU Pullman.
 > [!NOTE]
 > This is my personal portfolio, not an official WSU resource. It features selected coursework, public projects, and my contributions to team repositories.
 
+## Coursework dashboard
+
+[Browse all course materials by term](courses/README.md), including syllabi, modules, homework, and published study materials.
+
+### CE 463 exams and my answers
+
+| Exam | Blank paper | My answers |
+| --- | --- | --- |
+| Exam 1 | [PDF](courses/CE-463/exams/exam-1.pdf) | [PDF](courses/CE-463/exams/exam-1-my-answers.pdf) |
+| Exam 2 | [Word document](courses/CE-463/exams/exam-2.docx) | [PDF](courses/CE-463/exams/exam-2-my-answers.pdf) |
+| Final exam | [PDF](courses/CE-463/exams/final-exam.pdf) | [PDF](courses/CE-463/exams/final-exam-my-answers.pdf) |
+
+[Open the full CE 463 materials table](courses/CE-463/README.md). For practice exams and answer keys, see [STAT 360](courses/STAT-360/README.md#materials), [CPTS 322](courses/CPTS-322/README.md#materials), and [CPTS 431](courses/CPTS-431/README.md#materials).
+
 ## Table of contents
 
 - [Course catalog](#course-catalog)
 - [Materials by course](#materials-by-course)
 - [Course materials by term](courses/README.md)
-- [Featured projects](#featured-projects)
 - [Degree timeline](#degree-timeline)
 
 ---
 
 ## Course catalog
 
-| Code | Course | Term or status | Public project |
-| :--- | :--- | :--- | :--- |
-| CPTS 223 | Advanced Data Structures | Earlier coursework | — |
-| CPTS 260 | Introduction to Computer Architecture | Earlier coursework | — |
-| CPTS 317 | Automata and Formal Languages | Spring 2026 | — |
-| CPTS 327 | Cybersecurity and Cryptography | Spring 2026 | — |
-| CPTS 360 | Systems Programming | Spring 2026 | [Systems Programming Group Project](https://github.com/michae1lm/CS_360-group-project) |
-| CPTS 322 | Software Engineering I | Fall 2026 | [ReleaseGuard](https://github.com/michae1lm/ReleaseGuard) |
-| CPTS 350 | Design and Analysis of Algorithms | Fall 2026 | — |
-| CPTS 355 | Programming Language Design | Fall 2026 | [Palouse Plunders](https://github.com/travoloney/Palouse_Plunders) |
-| CPTS 427 | Cybersecurity of Wireless and Distributed Systems | Fall 2026 | — |
-| CPTS 428 | Software Security and Reverse Engineering | Fall 2026 | [Ticket-Trap](https://github.com/amanverma-wsu/ticket-trap) |
-| CPTS 431 | Security Analytics and DevSecOps | Fall 2026 | — |
-| CPTS 455 | Computer Networks and Security | Fall 2026 | [Intrusion Detector](https://github.com/Tillbohr/intrusion-detector) |
-| CPTS 451 | Database Management Systems | Project showcase | [Yelp Database Management System](https://github.com/michae1lm/Yelp-Database-Management-System) |
+| Code | Course | Semester taken |
+| :--- | :--- | :--- |
+| CPTS 223 | Advanced Data Structures | Fall 2025 |
+| CPTS 260 | Introduction to Computer Architecture | Fall 2025 |
+| CPTS 317 | Automata and Formal Languages | Spring 2026 |
+| CPTS 327 | Cybersecurity and Cryptography | Spring 2026 |
+| CPTS 360 | Systems Programming | Spring 2026 |
+| CPTS 322 | Software Engineering I | Fall 2026 |
+| CPTS 350 | Design and Analysis of Algorithms | Fall 2026 |
+| CPTS 355 | Programming Language Design | Fall 2026 |
+| CPTS 427 | Cybersecurity of Wireless and Distributed Systems | Fall 2026 |
+| CPTS 428 | Software Security and Reverse Engineering | Fall 2026 |
+| CPTS 431 | Security Analytics and DevSecOps | Fall 2026 |
+| CPTS 455 | Computer Networks and Security | Fall 2026 |
+| CPTS 451 | Database Management Systems | Summer 2026 |
+| STAT 360 | Probability and Statistics | Fall 2025 |
+| CE 463 | Engineering Administration | Summer 2026 |
+| DTC 101 | Digital Technology and Culture | Summer 2026 |
+| EM 464 | Project Management Foundations | Summer 2026 |
 
 ---
 
@@ -128,7 +145,7 @@ No public coursework materials are linked for this class.
 
 **Topics:** Unix/Linux processes, file I/O, and interprocess communication.
 
-**Public project:** [Systems Programming Group Project](https://github.com/michae1lm/CS_360-group-project)
+
 
 | Material | Link |
 | --- | --- |
@@ -146,7 +163,7 @@ No public coursework materials are linked for this class.
 
 **Topics:** Requirements, UML diagrams, sprint planning, automated testing, and containerized development.
 
-**Public project:** [ReleaseGuard](https://github.com/michae1lm/ReleaseGuard)
+
 
 | Material | Link |
 | --- | --- |
@@ -182,7 +199,7 @@ No public coursework materials are linked for this class.
 
 **Topics:** Language semantics, interpreters, functional programming, and ownership in Rust.
 
-**Public project:** [Palouse Plunders](https://github.com/travoloney/Palouse_Plunders)
+
 
 | Material | Link |
 | --- | --- |
@@ -218,7 +235,7 @@ No public coursework materials are linked for this class.
 
 **Topics:** Secure code review, static analysis, and defensive software assurance.
 
-**Public project:** [Ticket-Trap](https://github.com/amanverma-wsu/ticket-trap)
+
 
 | Material | Link |
 | --- | --- |
@@ -254,7 +271,7 @@ No public coursework materials are linked for this class.
 
 **Topics:** Network telemetry, traffic baselines, alert evaluation, and reproducible testing.
 
-**Public project:** [Intrusion Detector](https://github.com/Tillbohr/intrusion-detector)
+
 
 | Material | Link |
 | --- | --- |
@@ -272,7 +289,7 @@ No public coursework materials are linked for this class.
 
 **Topics:** Relational modeling, SQL queries, and database-backed applications.
 
-**Public project:** [Yelp Database Management System](https://github.com/michae1lm/Yelp-Database-Management-System)
+
 
 | Material | Link |
 | --- | --- |
@@ -288,20 +305,6 @@ No public coursework materials are linked for this class.
 | Selected submissions | [GitHub materials](courses/CPTS-451/materials/README.md#selected-submissions) |
 
 </details>
-
----
-
-## Featured projects
-
-| Project | What I built or contributed |
-| :--- | :--- |
-| [ReleaseGuard](https://github.com/michae1lm/ReleaseGuard) | Team software engineering project. My work included authentication, persistence, diagrams, and testing. |
-| [Palouse Plunders](https://github.com/travoloney/Palouse_Plunders) | Team Rust game. My contributions included enemy behavior, collision, spawning, and gameplay tests. |
-| [Ticket-Trap](https://github.com/amanverma-wsu/ticket-trap) | Team software security project. My contributions included README documentation and the presentation. |
-| [Intrusion Detector](https://github.com/Tillbohr/intrusion-detector) | Team network security project. My contributions included architecture, test environment, and documentation. |
-| [AWS Security Configuration Auditor](https://github.com/michae1lm/AWS-Security-Configuration-Auditor) | Python project for checking AWS configuration against security expectations. |
-| [Terraform Secure AWS DevSecOps](https://github.com/michae1lm/Terraform-Secure-AWS-DevSecOps-Project) | Infrastructure-as-code project focused on AWS security controls. |
-| [Detection-as-Code](https://github.com/michae1lm/Detection-as-Code) | Sigma rules with Python validation and tests against synthetic events. |
 
 ---
 
@@ -340,6 +343,21 @@ No public coursework materials are linked for this class.
 - Expected graduation: May 2027
 
 </details>
+
+---
+
+## Featured projects
+
+- [ReleaseGuard](https://github.com/michae1lm/ReleaseGuard) — Team software engineering project. My work included authentication, persistence, diagrams, and testing. |
+- [Palouse Plunders](https://github.com/travoloney/Palouse_Plunders) — Team Rust game. My contributions included enemy behavior, collision, spawning, and gameplay tests. |
+- [Ticket-Trap](https://github.com/amanverma-wsu/ticket-trap) — Team software security project. My contributions included README documentation and the presentation. |
+- [Intrusion Detector](https://github.com/Tillbohr/intrusion-detector) — Team network security project. My contributions included architecture, test environment, and documentation. |
+- [AWS Security Configuration Auditor](https://github.com/michae1lm/AWS-Security-Configuration-Auditor) — Python project for checking AWS configuration against security expectations. |
+- [Terraform Secure AWS DevSecOps](https://github.com/michae1lm/Terraform-Secure-AWS-DevSecOps-Project) — Infrastructure-as-code project focused on AWS security controls. |
+- [Detection-as-Code](https://github.com/michae1lm/Detection-as-Code) — Sigma rules with Python validation and tests against synthetic events. |
+- [Systems Programming Group Project](https://github.com/michae1lm/CS_360-group-project) — Unix/Linux systems programming coursework.
+- [Yelp Database Management System](https://github.com/michae1lm/Yelp-Database-Management-System) — Database course project.
+- [AWS Cloud Detection and Automated Response](https://github.com/michae1lm/AWS-Cloud-Detection-Automated-Response) — Cloud detection and response project.
 
 ---
 

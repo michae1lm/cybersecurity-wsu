@@ -20,11 +20,19 @@ Summer 2026 · [All course materials](../README.md) · [Portfolio home](../../RE
 | Lectures & Slides | [Canvas](https://wsu.instructure.com/courses/1882445/modules) |
 | Homeworks | [GitHub materials](materials/README.md#assignments) |
 | Quizzes | [Canvas](https://wsu.instructure.com/courses/1882445/quizzes) |
-| Midterms | [Canvas](https://wsu.instructure.com/courses/1882445/assignments) (course access required) |
-| Final Exams | [Canvas](https://wsu.instructure.com/courses/1882445/assignments) (course access required) |
+| Midterms | [Exam 1 and Exam 2 papers and answers](#exams-and-my-answers) |
+| Final Exams | [Final exam paper and answers](#exams-and-my-answers) |
 | Announcements | [GitHub materials](materials/README.md#announcements) |
 
-CE 463 exam papers and examples are marked for use within the class and remain in Canvas.
+## Exams and my answers
+
+| Exam | Blank paper | My answers |
+| --- | --- | --- |
+| Exam 1 | [PDF](exams/exam-1.pdf) | [PDF](exams/exam-1-my-answers.pdf) |
+| Exam 2 | [Word document](exams/exam-2.docx) | [PDF](exams/exam-2-my-answers.pdf) |
+| Final exam | [PDF](exams/final-exam.pdf) | [PDF](exams/final-exam-my-answers.pdf) |
+
+The papers are the instructor’s blank exams. The answer copies contain my own work; student-ID fields were redacted.
 
 ## Canvas and original export
 
