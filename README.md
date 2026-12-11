@@ -58,6 +58,15 @@ Browse the [course materials directory](courses/README.md) for course overviews 
 
 No public coursework materials are linked for this class.
 
+| Material | Link |
+| --- | --- |
+| Course Information | Not posted |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | Not posted |
+| Midterms | Not posted |
+| Final Exams | Not posted |
+
 </details>
 
 <details>
@@ -66,6 +75,15 @@ No public coursework materials are linked for this class.
 **Topics:** Instruction execution, memory hierarchy, and the hardware/software interface.
 
 No public coursework materials are linked for this class.
+
+| Material | Link |
+| --- | --- |
+| Course Information | Not posted |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | Not posted |
+| Midterms | Not posted |
+| Final Exams | Not posted |
 
 </details>
 
@@ -76,6 +94,15 @@ No public coursework materials are linked for this class.
 
 No public coursework materials are linked for this class.
 
+| Material | Link |
+| --- | --- |
+| Course Information | Not posted |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | Not posted |
+| Midterms | Not posted |
+| Final Exams | Not posted |
+
 </details>
 
 <details>
@@ -84,6 +111,15 @@ No public coursework materials are linked for this class.
 **Topics:** Cryptographic primitives, authentication, and the difference between confidentiality and integrity.
 
 No public coursework materials are linked for this class.
+
+| Material | Link |
+| --- | --- |
+| Course Information | Not posted |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | Not posted |
+| Midterms | Not posted |
+| Final Exams | Not posted |
 
 </details>
 
@@ -94,6 +130,15 @@ No public coursework materials are linked for this class.
 
 **Public project:** [Systems Programming Group Project](https://github.com/michae1lm/CS_360-group-project)
 
+| Material | Link |
+| --- | --- |
+| Course Information | Not posted |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | Not posted |
+| Midterms | Not posted |
+| Final Exams | Not posted |
+
 </details>
 
 <details>
@@ -102,6 +147,15 @@ No public coursework materials are linked for this class.
 **Topics:** Requirements, UML diagrams, sprint planning, automated testing, and containerized development.
 
 **Public project:** [ReleaseGuard](https://github.com/michae1lm/ReleaseGuard)
+
+| Material | Link |
+| --- | --- |
+| Course Information | [Course index](courses/CPTS-322/README.md) |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | [Practice Class Quiz 2](courses/CPTS-322/exams/practice-class-quiz-2.pdf) |
+| Midterms | Not posted |
+| Final Exams | Not posted |
 
 </details>
 
@@ -112,6 +166,15 @@ No public coursework materials are linked for this class.
 
 No public coursework materials are linked for this class.
 
+| Material | Link |
+| --- | --- |
+| Course Information | [Course index](courses/CPTS-350/README.md) |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | Not posted |
+| Midterms | Not posted |
+| Final Exams | Not posted |
+
 </details>
 
 <details>
@@ -120,6 +183,15 @@ No public coursework materials are linked for this class.
 **Topics:** Language semantics, interpreters, functional programming, and ownership in Rust.
 
 **Public project:** [Palouse Plunders](https://github.com/travoloney/Palouse_Plunders)
+
+| Material | Link |
+| --- | --- |
+| Course Information | [Course index](courses/CPTS-355/README.md) |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | Not posted |
+| Midterms | Not posted |
+| Final Exams | Not posted |
 
 </details>
 
@@ -130,6 +202,15 @@ No public coursework materials are linked for this class.
 
 No public coursework materials are linked for this class.
 
+| Material | Link |
+| --- | --- |
+| Course Information | [Course index](courses/CPTS-427/README.md) |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | Not posted |
+| Midterms | Not posted |
+| Final Exams | Not posted |
+
 </details>
 
 <details>
@@ -138,6 +219,15 @@ No public coursework materials are linked for this class.
 **Topics:** Secure code review, static analysis, and defensive software assurance.
 
 **Public project:** [Ticket-Trap](https://github.com/amanverma-wsu/ticket-trap)
+
+| Material | Link |
+| --- | --- |
+| Course Information | [Course index](courses/CPTS-428/README.md) |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | Not posted |
+| Midterms | Not posted |
+| Final Exams | Not posted |
 
 </details>
 
@@ -148,6 +238,15 @@ No public coursework materials are linked for this class.
 
 No public coursework materials are linked for this class.
 
+| Material | Link |
+| --- | --- |
+| Course Information | [Course index](courses/CPTS-431/README.md) |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | Not posted |
+| Midterms | [Practice Midterm Exam](courses/CPTS-431/exams/cpts-431-practice-midterm-exam.pdf) |
+| Final Exams | Not posted |
+
 </details>
 
 <details>
@@ -157,6 +256,15 @@ No public coursework materials are linked for this class.
 
 **Public project:** [Intrusion Detector](https://github.com/Tillbohr/intrusion-detector)
 
+| Material | Link |
+| --- | --- |
+| Course Information | Not posted |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | Not posted |
+| Midterms | Not posted |
+| Final Exams | Not posted |
+
 </details>
 
 <details>
@@ -165,6 +273,19 @@ No public coursework materials are linked for this class.
 **Topics:** Relational modeling, SQL queries, and database-backed applications.
 
 **Public project:** [Yelp Database Management System](https://github.com/michae1lm/Yelp-Database-Management-System)
+
+| Material | Link |
+| --- | --- |
+| Course Information | [GitHub materials](courses/CPTS-451/materials/README.md#overview-and-course-info) |
+| Lectures & Slides | [GitHub materials](courses/CPTS-451/materials/README.md#lecture-files-and-handouts) |
+| Homeworks | [GitHub materials](courses/CPTS-451/materials/README.md#assignments) |
+| Quizzes | [Canvas](https://wsu.instructure.com/courses/1912732/quizzes) |
+| Midterms | Not posted |
+| Final Exams | Not posted |
+| Pages | [GitHub materials](courses/CPTS-451/materials/README.md#pages) |
+| Discussion prompts | [GitHub materials](courses/CPTS-451/materials/README.md#discussion-prompts) |
+| Announcements | [GitHub materials](courses/CPTS-451/materials/README.md#announcements) |
+| Selected submissions | [GitHub materials](courses/CPTS-451/materials/README.md#selected-submissions) |
 
 </details>
 

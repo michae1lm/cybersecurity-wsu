@@ -14,6 +14,18 @@ Fall 2025 · [All course materials](../README.md) · [Portfolio home](../../READ
 
 ## Materials
 
+| Material | Link |
+| --- | --- |
+| Course Information | [GitHub materials](materials/README.md#overview-and-course-info) |
+| Lectures & Slides | [Canvas](https://wsu.instructure.com/courses/1865978/modules) |
+| Homeworks | [GitHub materials](materials/README.md#assignments) |
+| Quizzes | [Canvas](https://wsu.instructure.com/courses/1865978/quizzes) |
+| Midterms | [Practice Questions 1](exams/practicequestion1.pdf) · [Practice Exam 1 Solutions](exams/pracexam1-solution.pdf) · [Practice Exam 2](exams/practiceexam2.pdf) · [Practice Exam 2 Answer Key](exams/practiceexam2-key.pdf) |
+| Final Exams | [Practice Final Exam](exams/practice-exam-final.pdf) · [Practice Final Solutions](exams/pracfinalsolution.pdf) |
+| Announcements | [GitHub materials](materials/README.md#announcements) |
+
+## Canvas and original export
+
 | Category | Export entries | Open in Canvas | In the original ZIP |
 | --- | ---: | --- | --- |
 | Files | 49 | [Open files](https://wsu.instructure.com/courses/1865978/files) | `Files/` and `Extracted_Files/`, where present |

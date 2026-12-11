@@ -14,6 +14,20 @@ Summer 2026 · [All course materials](../README.md) · [Portfolio home](../../RE
 
 ## Materials
 
+| Material | Link |
+| --- | --- |
+| Course Information | [GitHub materials](materials/README.md#overview-and-course-info) |
+| Lectures & Slides | [Canvas](https://wsu.instructure.com/courses/1882445/modules) |
+| Homeworks | [GitHub materials](materials/README.md#assignments) |
+| Quizzes | [Canvas](https://wsu.instructure.com/courses/1882445/quizzes) |
+| Midterms | [Canvas](https://wsu.instructure.com/courses/1882445/assignments) (course access required) |
+| Final Exams | [Canvas](https://wsu.instructure.com/courses/1882445/assignments) (course access required) |
+| Announcements | [GitHub materials](materials/README.md#announcements) |
+
+CE 463 exam papers and examples are marked for use within the class and remain in Canvas.
+
+## Canvas and original export
+
 | Category | Export entries | Open in Canvas | In the original ZIP |
 | --- | ---: | --- | --- |
 | Files | 24 | [Open files](https://wsu.instructure.com/courses/1882445/files) | `Files/` and `Extracted_Files/`, where present |

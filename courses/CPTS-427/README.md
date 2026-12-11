@@ -1,5 +1,16 @@
 # CPTS 427 — Wireless and Distributed Systems Security
 
+## Materials
+
+| Material | Link |
+| --- | --- |
+| Course Information | See the syllabus location below |
+| Lectures & Slides | Not posted |
+| Homeworks | Not posted |
+| Quizzes | Not posted |
+| Midterms | Not posted |
+| Final Exams | Not posted |
+
 Fall 2026 · [All courses](../README.md) · [Portfolio home](../../README.md)
 
 This page is a public index to the private Canvas export. Counts are archive entries, not counts of distinct graded activities.

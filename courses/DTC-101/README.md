@@ -14,6 +14,21 @@ Summer 2026 · [All course materials](../README.md) · [Portfolio home](../../RE
 
 ## Materials
 
+| Material | Link |
+| --- | --- |
+| Course Information | [GitHub materials](materials/README.md#overview-and-course-info) |
+| Lectures & Slides | [GitHub materials](materials/README.md#lecture-files-and-handouts) |
+| Homeworks | [GitHub materials](materials/README.md#assignments) |
+| Quizzes | [Canvas](https://wsu.instructure.com/courses/1888581/quizzes) |
+| Midterms | Not posted |
+| Final Exams | Not posted |
+| Pages | [GitHub materials](materials/README.md#pages) |
+| Discussion prompts | [GitHub materials](materials/README.md#discussion-prompts) |
+| Announcements | [GitHub materials](materials/README.md#announcements) |
+| Selected submissions | [GitHub materials](materials/README.md#selected-submissions) |
+
+## Canvas and original export
+
 | Category | Export entries | Open in Canvas | In the original ZIP |
 | --- | ---: | --- | --- |
 | Files | 45 | [Open files](https://wsu.instructure.com/courses/1888581/files) | `Files/` and `Extracted_Files/`, where present |
