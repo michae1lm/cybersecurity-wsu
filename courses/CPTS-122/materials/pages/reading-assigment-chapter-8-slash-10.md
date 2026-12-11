@@ -19,3 +19,5 @@ PowerPoint Slides for the chapter cpphtp10_08.pptx     cpphtp10_10.pptx
 ####  
 
 </div>
+
+> Some original attachments have no verified public copy in this archive.

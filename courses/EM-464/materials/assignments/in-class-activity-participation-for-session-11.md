@@ -12,6 +12,8 @@ If you missed the "live" class session, watch the session recording (posted in t
 
 In addition, complete the following activity.  
 
-In-Class Activity - Session 11 - AR Case Study .pdf
+[In-Class Activity  - Session 11 - AR Case Study .pdf](../attachments/in-class-activity-session-11-ar-case-study.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/in-class-activity-session-11-ar-case-study.pdf)
 
 </div>
+
+> One original attachment has no verified public copy in this archive.

@@ -6,7 +6,7 @@
 
 Please fill in the attached template with your course plan. Now that you had an opportunity to talk to the academic advisors, you should be able to put together a tentative plan for your graduation.
 
-Course_Plan_Template.xlsx
+[Course_Plan_Template.xlsx](../attachments/course-plan-template.xlsx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-101/materials/attachments/course-plan-template.xlsx)
 
 I have filled in the first three rows of the course plan for obtaining a B.S. in Software Engineering from WSU.
 

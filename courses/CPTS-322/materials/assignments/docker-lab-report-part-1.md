@@ -130,3 +130,7 @@ Conclude your report with a short reflection (~6–8 sentences) addressing the f
 </table>
 
 </div>
+
+## Attachments
+
+- [Docker Lab Manual Part-1.pdf](../attachments/docker-lab-manual-part-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/docker-lab-manual-part-1.pdf)

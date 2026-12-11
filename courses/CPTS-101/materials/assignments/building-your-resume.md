@@ -68,3 +68,5 @@ Your submission will be assessed based on the following criteria:
 | **Adherence to Guidelines (2 marks)**         | Fully adheres to all assignment instructions and submission requirements.                                                      | Adheres to most instructions but misses one minor detail.                                                                  | Partially follows instructions; some major details are missing.                            | Fails to adhere to instructions; significant details are missing.   |           |
 
 </div>
+
+> One original attachment has no verified public copy in this archive.

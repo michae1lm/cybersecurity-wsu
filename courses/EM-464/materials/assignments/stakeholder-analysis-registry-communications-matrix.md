@@ -25,12 +25,12 @@ Add Academic Integrity Statement to worksheet tab labeled accordingly.  
 
 Title your submission: Team Name_Assignment3
 
-Stakeholder Analysis and Communication Plan Template.xlsx
+[Stakeholder Analysis and Communication Plan Template.xlsx](../attachments/stakeholder-analysis-and-communication-plan-template.xlsx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/stakeholder-analysis-and-communication-plan-template.xlsx)
 
 Example Stakeholder Analysis.xls
 
-Example Communication Plan.docx
+[Example Communication Plan.docx](../attachments/example-communication-plan.docx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/example-communication-plan.docx)
 
-Stakeholder Analysis Map.pdf  
+[Stakeholder Analysis Map.pdf](../attachments/stakeholder-analysis-map.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/stakeholder-analysis-map.pdf)
 
 </div>

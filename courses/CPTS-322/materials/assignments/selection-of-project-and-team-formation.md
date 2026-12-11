@@ -20,7 +20,7 @@ Please submit your **project and team information** using the link below. In you
 **Submit your information here:** Project Submission Form
 
 To review project abstracts and guidelines, please refer to:  
-Projects Description and Milestones.pdf
+[Projects Description and Milestones-1.pdf](../attachments/projects-description-and-milestones-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/projects-description-and-milestones-1.pdf)
 
 To connect with classmates, find teammates, and share project ideas, please use the discussion board:  
 Find Your Project Partner and Choose Your Topic

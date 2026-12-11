@@ -101,3 +101,11 @@
 
 - review.pdf (File)
 - MIPS_Digital_Logic_Practice_Questions.pdf (File)
+
+## Attachments
+
+- [Lecture_18_QTSPIM.pdf](../files/lecture-18-qtspim.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/files/lecture-18-qtspim.pdf)
+- [Sequential_Logic_Example.pdf](../attachments/sequential-logic-example.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/sequential-logic-example.pdf)
+- [MIPS_Digital_Logic_Practice_Questions.pdf](../attachments/mips-digital-logic-practice-questions.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/mips-digital-logic-practice-questions.pdf)
+
+> Some original attachments have no verified public copy in this archive.

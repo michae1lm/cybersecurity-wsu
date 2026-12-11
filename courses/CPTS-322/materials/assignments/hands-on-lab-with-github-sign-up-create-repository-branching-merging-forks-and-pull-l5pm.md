@@ -175,3 +175,10 @@ You will complete three structured tasks using the provided instructional docume
 </div>
 
 </div>
+
+## Attachments
+
+- [1-Hands-On-Lab(Github Sign up and Create Repo).pdf](../attachments/1-hands-on-lab-github-sign-up-and-create-repo.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/1-hands-on-lab-github-sign-up-and-create-repo.pdf)
+- [2-Branching and Merging (Web UI).pdf](../attachments/2-branching-and-merging-web-ui.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/2-branching-and-merging-web-ui.pdf)
+
+> One original attachment has no verified public copy in this archive.

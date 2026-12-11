@@ -10,7 +10,7 @@ Dear Students,
 
 I am pleased to announce that, through a collaboration between the **NVIDIA Deep Learning Institute (DLI)** and the **WSU School of Electrical Engineering and Computer Science**, we will offer the hands-on workshop **Building AI Agents with Multimodal Models** for the first time at WSU Pullman.
 
-WSU_NVIDIA_Multimodal_AI_Workshop_Poster.pdf
+[WSU_NVIDIA_Multimodal_AI_Workshop_Poster.pdf](../attachments/wsu-nvidia-multimodal-ai-workshop-poster.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/wsu-nvidia-multimodal-ai-workshop-poster.pdf)
 
 ## Workshop Details
 

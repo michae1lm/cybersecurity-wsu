@@ -6,7 +6,7 @@
 
 ### Assignment: Understanding Traceability Matrix for the Online Bookstore System
 
-Traceability Matrix Mapping of Use Cases with User Stories, Functional Requirements and Test Plan for the Online Bookstore System.pdf
+[Traceability Matrix Mapping of Use Cases with User Stories, Functional Requirements and Tes_hc75.pdf](../attachments/traceability-matrix-mapping-of-use-cases-with-user-stories-functional-requirements-an.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/traceability-matrix-mapping-of-use-cases-with-user-stories-functional-requirements-an.pdf)
 
 **Instructions:**
 

@@ -9,3 +9,5 @@ You can solo or work with one of your classmates.
 DevSecOps_Assignment_3.pdf
 
 </div>
+
+> One original attachment has no verified public copy in this archive.

@@ -11,3 +11,9 @@ Follow the instructions included in  Team Performance Assessment.docx for condu
 Include Academic Integrity Statement 
 
 </div>
+
+## Attachments
+
+- [Team Performance Assessment.docx](../attachments/team-performance-assessment.docx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/team-performance-assessment.docx)
+
+> One original attachment has no verified public copy in this archive.

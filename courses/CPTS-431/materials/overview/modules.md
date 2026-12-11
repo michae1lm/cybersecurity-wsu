@@ -73,3 +73,10 @@
 
 - Final_Review_Slides.pptx (File)
 - 431_Review_Outline (1).pdf (File)
+
+## Attachments
+
+- [CPTS 431 Syllabus.pdf](../files/cpts-431-syllabus.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-431/materials/files/cpts-431-syllabus.pdf)
+- [course_reading_list_data_analytics (1).pdf](../attachments/course-reading-list-data-analytics-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-431/materials/attachments/course-reading-list-data-analytics-1.pdf)
+
+> Some original attachments have no verified public copy in this archive.

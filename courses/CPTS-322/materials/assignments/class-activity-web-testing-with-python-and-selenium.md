@@ -14,7 +14,7 @@ In this activity, you will verify your Selenium setup, run practice demos, and w
 
 Download the two files provided with this activity and save them in **the same folder**:
 
-- selenium_activity_runner.py
+- [selenium_activity_runner-1.py](../attachments/selenium-activity-runner-1.py) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/selenium-activity-runner-1.py)
 
 - CptS_322_Selenium_Python_Activity.html
 

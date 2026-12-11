@@ -4,7 +4,7 @@
 
 <div>
 
-CPTS_431_Assignment_2_SOC_Anomaly_Detection.pdf
+[CPTS_431_Assignment_2_SOC_Anomaly_Detection.pdf](../attachments/cpts-431-assignment-2-soc-anomaly-detection.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-431/materials/attachments/cpts-431-assignment-2-soc-anomaly-detection.pdf)
 
 Hi Everyone, please find attached assignment 2 instruction.
 

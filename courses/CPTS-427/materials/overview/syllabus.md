@@ -15,3 +15,5 @@ Jamieson Mansker: [email omitted]
     \[Wednesday - Sloan 341 - 11:30am-12:30pm\]  -\> zoom: LINK
 
     \[Friday - Sloan 341 - 11:30am-12:30pm\] -\> zoom: LINK
+
+> One original attachment has no verified public copy in this archive.

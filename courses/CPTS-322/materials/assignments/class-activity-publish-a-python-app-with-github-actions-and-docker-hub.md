@@ -6,7 +6,7 @@
 
 Follow **Steps of the Python CI/CD Lab Manual** to test a Flask application, publish its Docker image through GitHub Actions, and verify that the published image runs on your computer.
 
-Python_CI_CD_Docker_Lab_Manual-2.pdf
+[Python_CI_CD_Docker_Lab_Manual-2.pdf](../attachments/python-ci-cd-docker-lab-manual-2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/python-ci-cd-docker-lab-manual-2.pdf)
 
 ## What to do
 

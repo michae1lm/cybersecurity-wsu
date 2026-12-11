@@ -21,3 +21,5 @@ Please let me know if you have any issues.
 Parteek
 
 </div>
+
+> Some original attachments have no verified public copy in this archive.

@@ -15,3 +15,5 @@
 ### Assignments:
 
 - Homework 3-- Relational Algebra
+
+> Some original attachments have no verified public copy in this archive.

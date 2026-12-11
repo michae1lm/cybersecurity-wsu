@@ -19,3 +19,8 @@ Include Academic Integrity Statement  - to include each team member
 Title your submission: Team Name_Assignment2
 
 </div>
+
+## Attachments
+
+- [Project Charter Example - Drake Predictive Risk Scoring Project.pdf](../attachments/project-charter-example-drake-predictive-risk-scoring-project.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/project-charter-example-drake-predictive-risk-scoring-project.pdf)
+- [Project Charter Template.docx](../attachments/project-charter-template.docx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/project-charter-template.docx)

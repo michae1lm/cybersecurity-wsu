@@ -77,3 +77,5 @@ Use the following files to complete these tasks
 - **Note: Please include sufficient screenshots to allow for thorough verification of the complete implementation of all steps. This is very important to get full marks for each activity.**
 
 </div>
+
+> One original attachment has no verified public copy in this archive.

@@ -171,3 +171,37 @@
 ## Finals Week: Apr 28 - May 2
 
 - Project (Assignment)
+
+## Attachments
+
+- [syllabus.v1.1.pdf](../attachments/syllabus-v1-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/syllabus-v1-1.pdf)
+- [schedule.v1.4.pdf](../attachments/schedule-v1-4.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/schedule-v1-4.pdf)
+- [schedule.v1.3.pdf](../attachments/schedule-v1-3.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/schedule-v1-3.pdf)
+- [swan.pdf](../attachments/swan.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/swan.pdf)
+- [project_ideas.pdf](../attachments/project-ideas.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/project-ideas.pdf)
+- [project.pdf](../attachments/project.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/project.pdf)
+- [grading_rubric.pdf](../attachments/grading-rubric.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/grading-rubric.pdf)
+- [bingo_to-do.pdf](../attachments/bingo-to-do.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/bingo-to-do.pdf)
+- [lect2_1.8.25.pdf](../attachments/lect2-1-8-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect2-1-8-25.pdf)
+- [lect3_1.13.25.pdf](../attachments/lect3-1-13-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect3-1-13-25.pdf)
+- [lect4_1.15.25.pdf](../attachments/lect4-1-15-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect4-1-15-25.pdf)
+- [lect6_1.27.25.pdf](../attachments/lect6-1-27-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect6-1-27-25.pdf)
+- [lect7_1.29.25.pdf](../attachments/lect7-1-29-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect7-1-29-25.pdf)
+- [lect8_2.3.25.pdf](../attachments/lect8-2-3-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect8-2-3-25.pdf)
+- [lect9_2.5.25.pdf](../attachments/lect9-2-5-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect9-2-5-25.pdf)
+- [lect10_2.10.25.pdf](../attachments/lect10-2-10-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect10-2-10-25.pdf)
+- [exam1.pdf](../attachments/exam1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/exam1.pdf)
+- [lect11_2.19.25.pdf](../attachments/lect11-2-19-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect11-2-19-25.pdf)
+- [lect12_2.24.25.pdf](../attachments/lect12-2-24-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect12-2-24-25.pdf)
+- [lect13_2.26.25.pdf](../attachments/lect13-2-26-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect13-2-26-25.pdf)
+- [lect14_3.3.25.pdf](../attachments/lect14-3-3-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect14-3-3-25.pdf)
+- [lect15_3.5.25.pdf](../attachments/lect15-3-5-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect15-3-5-25.pdf)
+- [lect17_3.19.25.pdf](../attachments/lect17-3-19-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect17-3-19-25.pdf)
+- [exam2.pdf](../attachments/exam2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/exam2.pdf)
+- [lect18_3.26.25.pdf](../attachments/lect18-3-26-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect18-3-26-25.pdf)
+- [lect19_3.31.25.pdf](../attachments/lect19-3-31-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect19-3-31-25.pdf)
+- [lect21_4.7.25.pdf](../attachments/lect21-4-7-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect21-4-7-25.pdf)
+- [lect22_4.9.25.pdf](../attachments/lect22-4-9-25.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/lect22-4-9-25.pdf)
+- [exam3.pdf](../attachments/exam3.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/exam3.pdf)
+
+> Some original attachments have no verified public copy in this archive.

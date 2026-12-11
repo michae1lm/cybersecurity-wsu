@@ -15,3 +15,9 @@ Due prior to the next class session.  
 **Calculating NPV Handout-1.docx **
 
 </div>
+
+## Attachments
+
+- [Calculating NPV Handout-1.docx](../attachments/calculating-npv-handout-1.docx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/calculating-npv-handout-1.docx)
+
+> One original attachment has no verified public copy in this archive.

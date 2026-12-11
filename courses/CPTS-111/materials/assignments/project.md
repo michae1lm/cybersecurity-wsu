@@ -4,7 +4,7 @@
 
 <div>
 
-project.pdf
+[project.pdf](../attachments/project.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-111/materials/attachments/project.pdf)
 
 </div>
 

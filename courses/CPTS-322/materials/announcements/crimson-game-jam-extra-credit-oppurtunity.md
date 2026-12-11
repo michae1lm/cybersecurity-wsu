@@ -10,7 +10,7 @@ As discussed earlier, you can earn **1 extra-credit point** by participating the
 
 **Event kickoff** · Friday, November 13, 2026, at 5:00 p.m. in The Spark, Room G45. The Game Jam runs for 48 hours and welcomes students of all majors and experience levels. 
 
-Crimson_Game_Jam_2026_Poster.pdf
+[Crimson_Game_Jam_2026_Poster.pdf](../attachments/crimson-game-jam-2026-poster.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/crimson-game-jam-2026-poster.pdf)
 
 ### Individual reflection
 

@@ -12,6 +12,8 @@ If you missed the "live" class session, watch the session recording (posted in t
 
 In addition, complete the following which were In-Class group activities: 
 
-EM 464 Breakout Sessions Handout - 2 Breakouts.docx
+[EM 464 Breakout Sessions Handout - 2 Breakouts.docx](../attachments/em-464-breakout-sessions-handout-2-breakouts.docx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/em-464-breakout-sessions-handout-2-breakouts.docx)
 
 </div>
+
+> One original attachment has no verified public copy in this archive.

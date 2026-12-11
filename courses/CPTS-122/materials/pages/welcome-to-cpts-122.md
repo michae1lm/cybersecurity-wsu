@@ -21,3 +21,5 @@ Course Schedule
 Check each module page for the linked assignments and assessments, as well as material specific to that module.
 
 ## Assessments
+
+> One original attachment has no verified public copy in this archive.

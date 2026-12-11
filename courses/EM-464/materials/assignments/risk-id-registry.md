@@ -26,8 +26,10 @@ Title your submission: Team Name_RiskReg
 
 NOTE: The example is included for comparison and is not in the same format as the assignment template.
 
-Risk Analysis Template.xlsx
+[Risk Analysis Template.xlsx](../attachments/risk-analysis-template.xlsx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/risk-analysis-template.xlsx)
 
 Brewster Risk Register.xls
 
 </div>
+
+> One original attachment has no verified public copy in this archive.

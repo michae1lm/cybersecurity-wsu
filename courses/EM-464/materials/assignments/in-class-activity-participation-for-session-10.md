@@ -13,3 +13,9 @@ If you missed the "live" class session, watch the session recording (posted in t
 In addition, please complete the following activity: Session 10 In-Class Group Activity (1).pdf
 
 </div>
+
+## Attachments
+
+- [Session 10 In-Class Group Activity (1).pdf](../attachments/session-10-in-class-group-activity-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/session-10-in-class-group-activity-1.pdf)
+
+> One original attachment has no verified public copy in this archive.

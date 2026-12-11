@@ -13,3 +13,9 @@ If you missed the "live" class session, watch the session recording (posted in t
 In addition, complete the following : In-Class Activity - Session 12 v2.pdf
 
 </div>
+
+## Attachments
+
+- [In-Class Activity  - Session 12 v2.pdf](../attachments/in-class-activity-session-12-v2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/in-class-activity-session-12-v2.pdf)
+
+> One original attachment has no verified public copy in this archive.

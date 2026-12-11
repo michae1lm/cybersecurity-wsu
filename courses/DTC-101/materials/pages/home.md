@@ -40,3 +40,5 @@ This content will only display when Edit Mode is turned OFF. Do not delete this 
 ------------------------------------------------------------------------
 
 This content will only display when Edit Mode is turned OFF. Do not delete this placeholder text.
+
+> One original attachment has no verified public copy in this archive.

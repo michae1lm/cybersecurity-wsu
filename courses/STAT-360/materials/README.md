@@ -31,3 +31,15 @@ These links open the published files directly on GitHub. Text pages are converte
 - [Link for the simulation demo](announcements/link-for-the-simulation-demo.md)
 
 For anything not listed, use your original export or Canvas. Private records, classmates’ work, assessment materials, and unreviewed attachments are not copied here.
+
+## Downloadable attachments
+
+- [HW 9.pdf](attachments/hw-9.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/hw-9.pdf)
+- [HW1.pdf](attachments/hw1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/hw1.pdf)
+- [HW4.pdf](attachments/hw4.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/hw4.pdf)
+- [HW5.pdf](attachments/hw5.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/hw5.pdf)
+- [HW7.pdf](attachments/hw7.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/hw7.pdf)
+- [HW8.pdf](attachments/hw8.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/hw8.pdf)
+- [formula sheet.pdf](attachments/formula-sheet.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/formula-sheet.pdf)
+- [PracticeQuestion1.pdf](attachments/practicequestion1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/practicequestion1.pdf)
+- [RV intro.pdf](attachments/rv-intro.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/rv-intro.pdf)

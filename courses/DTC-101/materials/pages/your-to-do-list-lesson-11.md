@@ -12,3 +12,5 @@
 
 - Discussion 11: Introduction to Design Thinking
 - Curation Project
+
+> One original attachment has no verified public copy in this archive.

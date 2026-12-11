@@ -88,3 +88,8 @@
 - [Class Today](announcements/class-today.md)
 - [Lab 2](announcements/lab-2.md)
 - [Lab time ](announcements/lab-time.md)
+
+## Downloadable attachments
+
+- [Convert.txt](attachments/convert.txt) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/convert.txt)
+- [MorseTable.txt](attachments/morsetable.txt) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/morsetable.txt)

@@ -4,6 +4,6 @@
 
 <div>
 
-Homework_4.pdf
+[Homework_4.pdf](../attachments/homework-4.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/homework-4.pdf)
 
 </div>

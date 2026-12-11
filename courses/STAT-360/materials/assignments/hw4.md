@@ -4,6 +4,6 @@
 
 <div>
 
-HW4.pdf
+[HW4.pdf](../attachments/hw4.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/hw4.pdf)
 
 </div>

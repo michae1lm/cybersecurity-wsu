@@ -17,3 +17,9 @@ Please watch: How to Perform a SWOT analysis
 To achieve full points, complete the two activities which were part of the live class session: Session 2 Breakout Room Activities Handout.pdf
 
 </div>
+
+## Attachments
+
+- [Session 2 Breakout Room Activities Handout.pdf](../attachments/session-2-breakout-room-activities-handout.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/session-2-breakout-room-activities-handout.pdf)
+
+> One original attachment has no verified public copy in this archive.

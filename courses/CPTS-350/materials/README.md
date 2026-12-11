@@ -100,3 +100,23 @@
 - [You need to install PYEDA by the end of the first week](announcements/you-need-to-install-pyeda-by-the-end-of-the-first-week.md)
 
 Text copies are rendered from selected Canvas export files. Embedded media and unavailable attachments are not mirrored. No Canvas login is needed to read the files listed here.
+
+## Downloadable attachments
+
+- [3500918.pdf](attachments/3500918.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/3500918.pdf)
+- [Scan2026-08-24_153432ClaudeAI-4.pdf](attachments/scan2026-08-24-153432claudeai-4.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-08-24-153432claudeai-4.pdf)
+- [Scan2026-08-26_143023ClaudeAI-1.pdf](attachments/scan2026-08-26-143023claudeai-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-08-26-143023claudeai-1.pdf)
+- [Scan2026-08-28_144931ClaudeAI-1.pdf](attachments/scan2026-08-28-144931claudeai-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-08-28-144931claudeai-1.pdf)
+- [Scan2026-08-31_140230ClaudeAI.pdf](attachments/scan2026-08-31-140230claudeai.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-08-31-140230claudeai.pdf)
+- [Scan2026-09-02_141823ClaudeAI-4.pdf](attachments/scan2026-09-02-141823claudeai-4.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-09-02-141823claudeai-4.pdf)
+- [Scan2026-09-04_140108ClaudeAI-1.pdf](attachments/scan2026-09-04-140108claudeai-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-09-04-140108claudeai-1.pdf)
+- [Scan2026-09-09_141623ClaudeAI-1.pdf](attachments/scan2026-09-09-141623claudeai-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-09-09-141623claudeai-1.pdf)
+- [Scan2026-09-14_141505ClaudeAI-2.pdf](attachments/scan2026-09-14-141505claudeai-2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-09-14-141505claudeai-2.pdf)
+- [Scan2026-09-16_141612ClaudeAI.pdf](attachments/scan2026-09-16-141612claudeai.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-09-16-141612claudeai.pdf)
+- [Scan2026-09-18_142501ClaudeAI.pdf](attachments/scan2026-09-18-142501claudeai.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-09-18-142501claudeai.pdf)
+- [Scan2026-09-23_142900ClaudeAI.pdf](attachments/scan2026-09-23-142900claudeai.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-09-23-142900claudeai.pdf)
+- [Scan2026-09-28_141637ClaudeAI.pdf](attachments/scan2026-09-28-141637claudeai.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-09-28-141637claudeai.pdf)
+- [Scan2026-09-30_141952ClaudeAI.pdf](attachments/scan2026-09-30-141952claudeai.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-09-30-141952claudeai.pdf)
+- [Scan2026-10-12_141626ClaudeAI.pdf](attachments/scan2026-10-12-141626claudeai.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-10-12-141626claudeai.pdf)
+- [Scan2026-10-16_141523ClaudeAI-1.pdf](attachments/scan2026-10-16-141523claudeai-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-10-16-141523claudeai-1.pdf)
+- [Scan2026-10-16_141523ClaudeAI.pdf](attachments/scan2026-10-16-141523claudeai.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-10-16-141523claudeai.pdf)

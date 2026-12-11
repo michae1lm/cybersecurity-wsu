@@ -12,6 +12,8 @@ If you missed the "live" class session, watch the session recording (posted in t
 
 In addition, complete the stakeholder analysis described in the handout for this session.
 
-Session 6 Breakout Session.docx
+[Session 6 Breakout Session.docx](../attachments/session-6-breakout-session.docx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/session-6-breakout-session.docx)
 
 </div>
+
+> One original attachment has no verified public copy in this archive.

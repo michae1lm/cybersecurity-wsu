@@ -16,3 +16,5 @@
 ### Lesson Slides:
 
 - Week-6 - SQL Part II
+
+> One original attachment has no verified public copy in this archive.

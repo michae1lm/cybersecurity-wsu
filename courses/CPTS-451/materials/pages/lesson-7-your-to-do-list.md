@@ -15,3 +15,5 @@
 ### Assignments:
 
 - N/A
+
+> One original attachment has no verified public copy in this archive.

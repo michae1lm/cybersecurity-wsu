@@ -16,3 +16,5 @@
 ### Assignments:
 
 - Project Milestone 1
+
+> Some original attachments have no verified public copy in this archive.

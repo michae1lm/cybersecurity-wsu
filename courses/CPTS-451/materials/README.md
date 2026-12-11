@@ -107,3 +107,20 @@ These links open the published files directly on GitHub. Text pages are converte
 - [CptS451_HW6_Michael_Morris_](submissions/cpts451-hw6-michael-morris.md)
 
 For anything not listed, use your original export or Canvas. Private records, classmates’ work, assessment materials, and unreviewed attachments are not copied here.
+
+## Downloadable attachments
+
+- [CptS451_Online_parseJSON.py](attachments/cpts451-online-parsejson.py) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/cpts451-online-parsejson.py)
+- [CptS451_ProjectMilestone2.pdf](attachments/cpts451-projectmilestone2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/cpts451-projectmilestone2.pdf)
+- [CptS451Online_ProjectDesc.pdf](attachments/cpts451online-projectdesc.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/cpts451online-projectdesc.pdf)
+- [CptS451Online_ProjectMilestone1.pdf](files/cpts451online-projectmilestone1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/files/cpts451online-projectmilestone1.pdf)
+- [Homework1 – ER Model.pdf](files/homework1-er-model.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/files/homework1-er-model.pdf)
+- [Homework2 - ER2Relational.pdf](files/homework2-er2relational.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/files/homework2-er2relational.pdf)
+- [Homework3-RelationalAlgebra.pdf](files/homework3-relationalalgebra.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/files/homework3-relationalalgebra.pdf)
+- [Homework4 - SQLQueries.pdf](attachments/homework4-sqlqueries.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/homework4-sqlqueries.pdf)
+- [Homework5 - NormalForms.pdf](files/homework5-normalforms.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/files/homework5-normalforms.pdf)
+- [Homework6 - Indexing.pdf](files/homework6-indexing.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/files/homework6-indexing.pdf)
+- [HW2Solution.pdf](attachments/hw2solution.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/hw2solution.pdf)
+- [HW3Solution.pdf](attachments/hw3solution.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/hw3solution.pdf)
+- [parseAndInsert_Sample(1).py](attachments/parseandinsert-sample-1.py) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/parseandinsert-sample-1.py)
+- [ProjectER-Online.pdf](files/projecter-online.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/files/projecter-online.pdf)

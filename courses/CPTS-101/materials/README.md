@@ -63,3 +63,7 @@
 - [Ask the Instructor](discussions/ask-the-instructor.md)
 - [Best Practices for Presentation Design ](discussions/best-practices-for-presentation-design.md)
 - [Introduce Yourself](discussions/introduce-yourself.md)
+
+## Downloadable attachments
+
+- [Course_Plan_Template.xlsx](attachments/course-plan-template.xlsx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-101/materials/attachments/course-plan-template.xlsx)

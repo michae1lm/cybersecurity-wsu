@@ -12,3 +12,5 @@ take only a day to do.
 CptS350_HW5_Solution.pdf
 
 </div>
+
+> Some original attachments have no verified public copy in this archive.

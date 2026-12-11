@@ -212,3 +212,5 @@ Submit the following files:
 - A brief readme.txt explaining how to compile and run your program
 
 </div>
+
+> One original attachment has no verified public copy in this archive.

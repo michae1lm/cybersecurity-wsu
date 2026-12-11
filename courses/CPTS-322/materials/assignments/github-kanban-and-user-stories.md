@@ -123,3 +123,10 @@ You are required to complete the steps outlined in the following lab guides. Eac
 </table>
 
 </div>
+
+## Attachments
+
+- [Lab 2 Create an issue template in GitHub.pdf](../attachments/lab-2-create-an-issue-template-in-github.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/lab-2-create-an-issue-template-in-github.pdf)
+- [Lab 3 Assemble your Product Backlog using GitHub.pdf](../attachments/lab-3-assemble-your-product-backlog-using-github.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/lab-3-assemble-your-product-backlog-using-github.pdf)
+
+> Some original attachments have no verified public copy in this archive.

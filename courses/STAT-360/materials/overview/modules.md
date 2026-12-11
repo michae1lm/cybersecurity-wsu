@@ -62,3 +62,11 @@
 
 - PracticeQuestion1.pdf (File)
 - PracSolution.pdf (File)
+
+## Attachments
+
+- [formula sheet.pdf](../attachments/formula-sheet.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/formula-sheet.pdf)
+- [RV intro.pdf](../attachments/rv-intro.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/rv-intro.pdf)
+- [PracticeQuestion1.pdf](../attachments/practicequestion1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/practicequestion1.pdf)
+
+> Some original attachments have no verified public copy in this archive.

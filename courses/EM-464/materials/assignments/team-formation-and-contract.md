@@ -65,3 +65,5 @@ Each area of the contract should be explicit, leaving no room for confusion or d
 </tr>
 </tbody>
 </table>
+
+> One original attachment has no verified public copy in this archive.

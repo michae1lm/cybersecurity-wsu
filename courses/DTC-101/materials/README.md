@@ -113,3 +113,7 @@ These links open the published files directly on GitHub. Text pages are converte
 - [Reflection The Evolution of Encryption](submissions/reflection-the-evolution-of-encryption.md)
 
 For anything not listed, use your original export or Canvas. Private records, classmates’ work, assessment materials, and unreviewed attachments are not copied here.
+
+## Downloadable attachments
+
+- [Data Basics.pdf](files/data-basics.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/DTC-101/materials/files/data-basics.pdf)

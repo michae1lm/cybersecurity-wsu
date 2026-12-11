@@ -12,8 +12,10 @@ If you missed the "live" class session, watch the session recording (posted in t
 
 In addition, please complete the following in-class activities and submit them below.
 
-Roles Responsibilities Matching-1.pdf
+[Roles Responsibilities Matching-1.pdf](../attachments/roles-responsibilities-matching-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/roles-responsibilities-matching-1.pdf)
 
-Session 4 Breakout 2 - PM Competencies.docx
+[Session 4 Breakout 2 - PM Competencies.docx](../attachments/session-4-breakout-2-pm-competencies.docx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/session-4-breakout-2-pm-competencies.docx)
 
 </div>
+
+> One original attachment has no verified public copy in this archive.

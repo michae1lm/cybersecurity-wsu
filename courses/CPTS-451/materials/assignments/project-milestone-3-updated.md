@@ -19,7 +19,7 @@ Milestone-3 Deliverables: 
 
 Project files:
 
-- CptS451_Online_parseJSON.py
+- [CptS451_Online_parseJSON.py](../attachments/cpts451-online-parsejson.py) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/cpts451-online-parsejson.py)
 
 <!-- -->
 
@@ -31,6 +31,8 @@ Project files:
 
 <!-- -->
 
-- CptS451Online_ProjectDesc.pdf
+- [CptS451Online_ProjectDesc.pdf](../attachments/cpts451online-projectdesc.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/cpts451online-projectdesc.pdf)
 
 </div>
+
+> One original attachment has no verified public copy in this archive.

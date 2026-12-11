@@ -85,3 +85,8 @@
 
 - Lesson 12: Overview (Page)
 - Lesson 12: Your To Do List (Page)
+
+## Attachments
+
+- [CptS451Online_ProjectMilestone1.pdf](../files/cpts451online-projectmilestone1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/files/cpts451online-projectmilestone1.pdf)
+- [CptS451_Online_parseJSON.py](../attachments/cpts451-online-parsejson.py) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/cpts451-online-parsejson.py)

@@ -9,3 +9,5 @@ binary_trees.pdf
 algorithms_and_sorting.pdf
 
 trees.pdf
+
+> One original attachment has no verified public copy in this archive.

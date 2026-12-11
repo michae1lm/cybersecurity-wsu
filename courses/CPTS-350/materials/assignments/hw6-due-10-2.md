@@ -9,3 +9,5 @@
 CptS350_HW6_Solution.pdf
 
 </div>
+
+> Some original attachments have no verified public copy in this archive.

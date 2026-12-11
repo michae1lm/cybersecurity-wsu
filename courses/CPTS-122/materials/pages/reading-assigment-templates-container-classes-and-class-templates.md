@@ -29,3 +29,5 @@ Video Material
 </div>
 
 </div>
+
+> Some original attachments have no verified public copy in this archive.

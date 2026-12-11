@@ -15,3 +15,5 @@ In addition, complete the following exercise.  
 In-Class Makeup Activity.xlsx
 
 </div>
+
+> Some original attachments have no verified public copy in this archive.

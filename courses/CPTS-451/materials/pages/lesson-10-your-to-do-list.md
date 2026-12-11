@@ -18,3 +18,5 @@
 ### Activities:
 
 - Homework 5 -- Design Theory and Normal Forms
+
+> One original attachment has no verified public copy in this archive.

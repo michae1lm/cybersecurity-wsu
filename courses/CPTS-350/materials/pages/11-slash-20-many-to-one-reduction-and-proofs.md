@@ -7,3 +7,5 @@ Date: Nov 20, 2026 1:03 PM Pacific Time (US and Canada)
 
 Recording-1(510 MB)  
 [Class-only Zoom link omitted]
+
+> One original attachment has no verified public copy in this archive.

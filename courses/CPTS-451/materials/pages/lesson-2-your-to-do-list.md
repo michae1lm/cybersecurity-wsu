@@ -17,3 +17,5 @@
 ### Assignments:
 
 - Homework 1 -- ER Model
+
+> Some original attachments have no verified public copy in this archive.

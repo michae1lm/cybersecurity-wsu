@@ -16,3 +16,5 @@
 ### Assignment:
 
 - Homework 4--SQL Queries
+
+> One original attachment has no verified public copy in this archive.

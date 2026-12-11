@@ -149,3 +149,9 @@
 ## Project Management Resources
 
 - PMI Project Management Body of Knowledge eBook (Page)
+
+## Attachments
+
+- [Zoom Themes.pdf](../attachments/zoom-themes.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/zoom-themes.pdf)
+
+> Some original attachments have no verified public copy in this archive.

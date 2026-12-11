@@ -11,3 +11,5 @@ prob2 is at the level of google interview problem \#1.   20 minutes of coding.
 CptS350_HW7.pdf
 
 </div>
+
+> Some original attachments have no verified public copy in this archive.

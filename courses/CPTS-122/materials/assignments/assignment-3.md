@@ -410,3 +410,8 @@ Submit your assignment to the appropriate folder in Canvas: https://canvas.wsu.e
     }
 
 </div>
+
+## Attachments
+
+- [MorseTable.txt](../attachments/morsetable.txt) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/morsetable.txt)
+- [Convert.txt](../attachments/convert.txt) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/convert.txt)

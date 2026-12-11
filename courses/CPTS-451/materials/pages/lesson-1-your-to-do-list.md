@@ -18,3 +18,5 @@
 ### Assignments
 
 - None
+
+> Some original attachments have no verified public copy in this archive.

@@ -54,3 +54,16 @@
 - [Starting Assembly Language Programming from 09-12](announcements/starting-assembly-language-programming-from-09-12.md)
 - [Starting with QTSPIM for MIPS Programming](announcements/starting-with-qtspim-for-mips-programming.md)
 - [Your Support Resources for Lectures and Exams](announcements/your-support-resources-for-lectures-and-exams.md)
+
+## Downloadable attachments
+
+- [CPTS260_Syllabus.pdf](attachments/cpts260-syllabus.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/cpts260-syllabus.pdf)
+- [Homework 2.pdf](attachments/homework-2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/homework-2.pdf)
+- [Homework 6.pdf](attachments/homework-6.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/homework-6.pdf)
+- [Homework_1-1.pdf](attachments/homework-1-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/homework-1-1.pdf)
+- [Homework_4.pdf](attachments/homework-4.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/homework-4.pdf)
+- [HW3_CptS260-2.pdf](attachments/hw3-cpts260-2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/hw3-cpts260-2.pdf)
+- [HW5_Fall2025.pdf](attachments/hw5-fall2025.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/hw5-fall2025.pdf)
+- [Lecture_18_QTSPIM.pdf](files/lecture-18-qtspim.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/files/lecture-18-qtspim.pdf)
+- [MIPS_Digital_Logic_Practice_Questions.pdf](attachments/mips-digital-logic-practice-questions.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/mips-digital-logic-practice-questions.pdf)
+- [Sequential_Logic_Example.pdf](attachments/sequential-logic-example.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/sequential-logic-example.pdf)

@@ -10,7 +10,7 @@
 
 This assignment will guide you through performing all steps outlined in the Docker Lab Manual. You will install Docker, explore DockerHub, create and manage containers, and set up a full web application.
 
-Docker Lab Manual Part-2.pdf
+[Docker Lab Manual Part-2.pdf](../attachments/docker-lab-manual-part-2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/docker-lab-manual-part-2.pdf)
 
 Web Application Code: techworld-js-docker-demo-app.zip
 
@@ -88,3 +88,5 @@ For extra credit, create a custom Docker image based on a simple program of your
     - In your report, add an **Extra Credit** section describing each step, including Dockerfile creation, building the image, tagging, and pushing. Attach screenshots of each key step and a link to your Docker Hub repository showing the uploaded image.
 
 </div>
+
+> One original attachment has no verified public copy in this archive.

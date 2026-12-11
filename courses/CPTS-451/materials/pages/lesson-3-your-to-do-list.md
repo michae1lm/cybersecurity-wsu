@@ -18,3 +18,5 @@
 ### Assignments:
 
 - Homework 2-- Relational Model & ER2 Relational Translation
+
+> Some original attachments have no verified public copy in this archive.

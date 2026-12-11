@@ -4,6 +4,6 @@
 
 <div>
 
-Homework-1 Instructions (PDF)
+[Homework1 – ER Model.pdf](../files/homework1-er-model.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/files/homework1-er-model.pdf)
 
 </div>

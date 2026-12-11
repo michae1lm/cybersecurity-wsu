@@ -81,3 +81,7 @@
 ## Course Evaluation
 
 - Course Evaluation (Page)
+
+## Attachments
+
+- [Data Basics.pdf](../files/data-basics.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/DTC-101/materials/files/data-basics.pdf)

@@ -6,7 +6,7 @@
 
 Follow **all steps in Lab Manual 1** to complete the GitHub Actions lab in your own repository.
 
-Python_GitHub_Actions_Lab_Manual-1.pdf
+[Python_GitHub_Actions_Lab_Manual-1.pdf](../attachments/python-github-actions-lab-manual-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/python-github-actions-lab-manual-1.pdf)
 
 ## Instructions
 

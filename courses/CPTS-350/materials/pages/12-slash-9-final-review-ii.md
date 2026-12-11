@@ -9,3 +9,5 @@ Date: Dec 9, 2026 12:54 PM Pacific Time (US and Canada)
 
 Recording-1(475 MB)  
 [Class-only Zoom link omitted]
+
+> Some original attachments have no verified public copy in this archive.
