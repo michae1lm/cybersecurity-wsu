@@ -515,7 +515,11 @@ Upcoming course. No public course files yet.
 <details>
 <summary><strong>CySER Activities — non-credit</strong></summary>
 
-Cybersecurity research activity listed separately from semester coursework.
+**Spring 2027 undergraduate research · Faculty advisor: Dr. Swarn Priya**
+
+[A Sound Cryptographic Constant-Time Security Type System for Rust — Research Proposal (PDF)](research/cyser/constant-time-rust-research-proposal.pdf)
+
+My planned contribution is to model a small Rust-like language in Rocq and define rules for checking that secret values do not affect observable behavior under the project's model. The advisor leads the soundness proof.
 
 </details>
 
