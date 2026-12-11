@@ -2,7 +2,7 @@
 
 ### Read
 
-- The Design Thinking Process Guide (PDF)
+- [Design Thinking.pdf](../attachments/design-thinking.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/DTC-101/materials/attachments/design-thinking.pdf)
 
 ### Watch
 
@@ -12,5 +12,3 @@
 
 - Discussion 11: Introduction to Design Thinking
 - Curation Project
-
-> One original attachment has no verified public copy in this archive.

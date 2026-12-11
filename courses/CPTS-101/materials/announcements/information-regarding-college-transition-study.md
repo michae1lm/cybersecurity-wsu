@@ -15,12 +15,10 @@ This study aims to examine stress and well-being during the transition to colleg
 - Check out the attached flyer for more details, including eligibility, tasks, and contact information.
 - This is completely optional and if you're interested, you can contact the research team directly for further steps.
 
-College Transition Study Flyer.pdf
+[College Transition Study Flyer.pdf](../attachments/college-transition-study-flyer.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-101/materials/attachments/college-transition-study-flyer.pdf)
 
 Best regards,
 
 Parteek
 
 </div>
-
-> One original attachment has no verified public copy in this archive.

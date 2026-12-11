@@ -317,4 +317,6 @@ Achieved via `<stdlib.h>`
 
 - After `insert()`, list is not empty
 
-> One original attachment has no verified public copy in this archive.
+## Attachments
+
+- [linked_list.pptx](../attachments/linked-list.pptx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/linked-list.pptx)

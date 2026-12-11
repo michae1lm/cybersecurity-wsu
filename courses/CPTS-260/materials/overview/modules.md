@@ -107,5 +107,17 @@
 - [Lecture_18_QTSPIM.pdf](../files/lecture-18-qtspim.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/files/lecture-18-qtspim.pdf)
 - [Sequential_Logic_Example.pdf](../attachments/sequential-logic-example.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/sequential-logic-example.pdf)
 - [MIPS_Digital_Logic_Practice_Questions.pdf](../attachments/mips-digital-logic-practice-questions.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/mips-digital-logic-practice-questions.pdf)
+- [Lecture 2.pdf](../attachments/lecture-2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/lecture-2.pdf)
+- [Lecture_6_Arithemetic2.pdf](../attachments/lecture-6-arithemetic2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/lecture-6-arithemetic2.pdf)
+- [Lecture12_MIPS2.pdf](../attachments/lecture12-mips2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/lecture12-mips2.pdf)
+- [Lecture_14_MIPS4.pdf](../attachments/lecture-14-mips4.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/lecture-14-mips4.pdf)
+- [Lecture_15_MIPS5.pdf](../attachments/lecture-15-mips5.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/lecture-15-mips5.pdf)
+- [Midterm_Exam1_Review.pdf](../attachments/midterm-exam1-review.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/midterm-exam1-review.pdf)
+- [Lecture_19_Logic_Design1.pdf](../attachments/lecture-19-logic-design1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/lecture-19-logic-design1.pdf)
+- [Lecture_22_Sequential_Logic.pdf](../attachments/lecture-22-sequential-logic.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/lecture-22-sequential-logic.pdf)
+- [Lecture23_Single_Cycle_Processor_1.pdf](../attachments/lecture23-single-cycle-processor-1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/lecture23-single-cycle-processor-1.pdf)
+- [Structural_Hazards.pdf](../attachments/structural-hazards.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/structural-hazards.pdf)
+- [Single_Cycle_MIPS_Problem_Set.pdf](../attachments/single-cycle-mips-problem-set.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/single-cycle-mips-problem-set.pdf)
+- [review.pdf](../attachments/review.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-260/materials/attachments/review.pdf)
 
 > Some original attachments have no verified public copy in this archive.

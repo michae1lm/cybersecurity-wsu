@@ -259,5 +259,17 @@
 - [1-Hands-On-Lab(Github Sign up and Create Repo).pdf](../attachments/1-hands-on-lab-github-sign-up-and-create-repo.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/1-hands-on-lab-github-sign-up-and-create-repo.pdf)
 - [2-Branching and Merging (Web UI).pdf](../attachments/2-branching-and-merging-web-ui.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/2-branching-and-merging-web-ui.pdf)
 - [Projects Description and Milestones.pdf](../attachments/projects-description-and-milestones.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/projects-description-and-milestones.pdf)
+- [Introdcution to Software Engineering.pdf](../attachments/introdcution-to-software-engineering.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/introdcution-to-software-engineering.pdf)
+- [Week-1 Models.pdf](../attachments/week-1-models.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/week-1-models.pdf)
+- [Docker Introduction ver1.pdf](../attachments/docker-introduction-ver1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/docker-introduction-ver1.pdf)
+- [state diagram.pdf](../attachments/state-diagram.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/state-diagram.pdf)
+- [Component Diagram.pdf](../attachments/component-diagram.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/component-diagram.pdf)
+- [Introduction to Software Testing and JUnit.pdf](../attachments/introduction-to-software-testing-and-junit.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/introduction-to-software-testing-and-junit.pdf)
+- [Software Design Final.pdf](../attachments/software-design-final.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/software-design-final.pdf)
+- [V Model.pdf](../attachments/v-model.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/v-model.pdf)
+- [Course Overview.pdf](../attachments/course-overview.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/course-overview.pdf)
+- [Kanban.pdf](../attachments/kanban.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/kanban.pdf)
+- [Docker Compose, Docker File and Docker Volume.pdf](../attachments/docker-compose-docker-file-and-docker-volume.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/docker-compose-docker-file-and-docker-volume.pdf)
+- [Cost Estimates.pdf](../attachments/cost-estimates.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/cost-estimates.pdf)
 
 > Some original attachments have no verified public copy in this archive.

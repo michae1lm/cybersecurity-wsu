@@ -2,9 +2,9 @@
 
 Please read
 
-lists-slides-export.pdf
+[lists-slides-export.pdf](../attachments/lists-slides-export.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/lists-slides-export.pdf)
 
-stacks-and-queues-slides.pdf
+[stacks-and-queues-slides-export.pdf](../attachments/stacks-and-queues-slides-export.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/stacks-and-queues-slides-export.pdf)
 
 Video Material
 
@@ -42,4 +42,4 @@ Video Material
 
 </div>
 
-> Some original attachments have no verified public copy in this archive.
+> One original attachment has no verified public copy in this archive.

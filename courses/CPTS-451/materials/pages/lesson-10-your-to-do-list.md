@@ -13,10 +13,8 @@
 
 ### Lesson Slides:
 
-- Storage and Indexing
+- [Week-11 and12-CptS451_10_Storage_and_Indexing.pdf](../attachments/week-11-and12-cpts451-10-storage-and-indexing.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/week-11-and12-cpts451-10-storage-and-indexing.pdf)
 
 ### Activities:
 
 - Homework 5 -- Design Theory and Normal Forms
-
-> One original attachment has no verified public copy in this archive.

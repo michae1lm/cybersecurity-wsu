@@ -134,3 +134,5 @@ For anything not listed, use your original export or Canvas. Private records, cl
 - [Stakeholder Analysis Map.pdf](attachments/stakeholder-analysis-map.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/stakeholder-analysis-map.pdf)
 - [Team Performance Assessment.docx](attachments/team-performance-assessment.docx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/team-performance-assessment.docx)
 - [Zoom Themes.pdf](attachments/zoom-themes.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/zoom-themes.pdf)
+
+- [How to add a new background to Zoom.pdf](attachments/how-to-add-a-new-background-to-zoom.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/how-to-add-a-new-background-to-zoom.pdf)

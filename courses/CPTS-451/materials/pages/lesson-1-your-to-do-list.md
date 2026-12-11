@@ -19,4 +19,7 @@
 
 - None
 
-> Some original attachments have no verified public copy in this archive.
+## Attachments
+
+- [Week-1-CptS451_1_IntroductiontoDB.pdf](../attachments/week-1-cpts451-1-introductiontodb.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/week-1-cpts451-1-introductiontodb.pdf)
+- [Week-1-CptS451_2_ERModel.pdf](../attachments/week-1-cpts451-2-ermodel.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/week-1-cpts451-2-ermodel.pdf)

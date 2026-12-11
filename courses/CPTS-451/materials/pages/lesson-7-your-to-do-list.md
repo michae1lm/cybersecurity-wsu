@@ -10,10 +10,8 @@
 
 ### Lesson Slides:
 
-- Week-8 -SQL Constraints and Triggers 
+- [Week-7-CptS451_7_SQL_ConstraintsandTriggers.pdf](../attachments/week-7-cpts451-7-sql-constraintsandtriggers.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/week-7-cpts451-7-sql-constraintsandtriggers.pdf)
 
 ### Assignments:
 
 - N/A
-
-> One original attachment has no verified public copy in this archive.

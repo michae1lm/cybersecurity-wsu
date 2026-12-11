@@ -7,7 +7,7 @@
 ### Lesson Slides:
 
 - Week 9 - SQL Views and Indexes
-- SQL_Views.pdf
+- [Week-9-CptS451_8_SQL_Views.pdf](../attachments/week-9-cpts451-8-sql-views.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/week-9-cpts451-8-sql-views.pdf)
 
 ### Watch:
 
@@ -16,5 +16,3 @@
 ### Assignment:
 
 - Homework 4--SQL Queries
-
-> One original attachment has no verified public copy in this archive.

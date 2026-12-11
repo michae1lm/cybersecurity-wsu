@@ -63,4 +63,6 @@
 - Introduction to Sorting Notes (Page)
 - Algorithm Analysis Notes (Page)
 
-> One original attachment has no verified public copy in this archive.
+## Attachments
+
+- [chap1-slides.pdf](../attachments/chap1-slides.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/chap1-slides.pdf)

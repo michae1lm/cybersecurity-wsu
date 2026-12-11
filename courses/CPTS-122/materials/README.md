@@ -93,3 +93,11 @@
 
 - [Convert.txt](attachments/convert.txt) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/convert.txt)
 - [MorseTable.txt](attachments/morsetable.txt) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/morsetable.txt)
+
+- [linked_list.pptx](attachments/linked-list.pptx) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/linked-list.pptx)
+- [chap1-slides.pdf](attachments/chap1-slides.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/chap1-slides.pdf)
+- [chapter2-slides-export.pdf](attachments/chapter2-slides-export.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/chapter2-slides-export.pdf)
+- [lists-slides-export.pdf](attachments/lists-slides-export.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/lists-slides-export.pdf)
+- [oo_topics.pdf](attachments/oo-topics.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/oo-topics.pdf)
+- [stacks-and-queues-slides-export.pdf](attachments/stacks-and-queues-slides-export.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/stacks-and-queues-slides-export.pdf)
+- [Using Visual Studio.pdf](attachments/using-visual-studio.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-122/materials/attachments/using-visual-studio.pdf)

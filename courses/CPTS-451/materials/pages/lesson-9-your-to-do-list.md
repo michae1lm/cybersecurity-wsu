@@ -15,10 +15,8 @@
 
 ### Lesson Slides:
 
-- Design Theory
+- [Week-10and11-CptS451_9_DesignTheory.pdf](../attachments/week-10and11-cpts451-9-designtheory.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/week-10and11-cpts451-9-designtheory.pdf)
 
 ### Assignment:
 
 - Project Milestone 2
-
-> One original attachment has no verified public copy in this archive.

@@ -117,3 +117,5 @@ For anything not listed, use your original export or Canvas. Private records, cl
 ## Downloadable attachments
 
 - [Data Basics.pdf](files/data-basics.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/DTC-101/materials/files/data-basics.pdf)
+
+- [Design Thinking.pdf](attachments/design-thinking.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/DTC-101/materials/attachments/design-thinking.pdf)

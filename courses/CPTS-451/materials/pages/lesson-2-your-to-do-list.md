@@ -12,10 +12,12 @@
 
 ### Lesson Slides:
 
-- Week-2 - RelationalModel  
+- [Week-2-CptS451_3_RelationalModel.pdf](../attachments/week-2-cpts451-3-relationalmodel.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/week-2-cpts451-3-relationalmodel.pdf)
 
 ### Assignments:
 
 - Homework 1 -- ER Model
 
-> Some original attachments have no verified public copy in this archive.
+## Attachments
+
+- [Week-1-CptS451_0_CourseDetails.pdf](../attachments/week-1-cpts451-0-coursedetails.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/week-1-cpts451-0-coursedetails.pdf)

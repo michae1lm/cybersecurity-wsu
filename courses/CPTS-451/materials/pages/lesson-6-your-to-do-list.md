@@ -15,6 +15,4 @@
 
 ### Lesson Slides:
 
-- Week-6 - SQL Part II
-
-> One original attachment has no verified public copy in this archive.
+- [Week-6-CptS451_6_SQL_part2.pdf](../attachments/week-6-cpts451-6-sql-part2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-451/materials/attachments/week-6-cpts451-6-sql-part2.pdf)

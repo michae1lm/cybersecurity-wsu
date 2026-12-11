@@ -153,5 +153,6 @@
 ## Attachments
 
 - [Zoom Themes.pdf](../attachments/zoom-themes.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/zoom-themes.pdf)
+- [How to add a new background to Zoom.pdf](../attachments/how-to-add-a-new-background-to-zoom.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/EM-464/materials/attachments/how-to-add-a-new-background-to-zoom.pdf)
 
-> Some original attachments have no verified public copy in this archive.
+> One original attachment has no verified public copy in this archive.

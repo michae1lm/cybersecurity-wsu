@@ -68,5 +68,16 @@
 - [formula sheet.pdf](../attachments/formula-sheet.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/formula-sheet.pdf)
 - [RV intro.pdf](../attachments/rv-intro.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/rv-intro.pdf)
 - [PracticeQuestion1.pdf](../attachments/practicequestion1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/practicequestion1.pdf)
+- [PracticeExam2.pdf](../attachments/practiceexam2.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/practiceexam2.pdf)
+- [CH1.pdf](../attachments/ch1.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/ch1.pdf)
+- [CH2_print.pdf](../attachments/ch2-print.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/ch2-print.pdf)
+- [CH3_print.pdf](../attachments/ch3-print.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/ch3-print.pdf)
+- [CH4_print.pdf](../attachments/ch4-print.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/ch4-print.pdf)
+- [CH5_print.pdf](../attachments/ch5-print.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/ch5-print.pdf)
+- [CH7_print.pdf](../attachments/ch7-print.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/ch7-print.pdf)
+- [CH8_print.pdf](../attachments/ch8-print.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/ch8-print.pdf)
+- [CH8Part2_print.pdf](../attachments/ch8part2-print.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/ch8part2-print.pdf)
+- [CH9_print.pdf](../attachments/ch9-print.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/ch9-print.pdf)
+- [CH12_print.pdf](../attachments/ch12-print.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/STAT-360/materials/attachments/ch12-print.pdf)
 
 > Some original attachments have no verified public copy in this archive.
