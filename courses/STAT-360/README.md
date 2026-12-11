@@ -2,6 +2,8 @@
 
 Fall 2025 · [All course materials](../README.md) · [Portfolio home](../../README.md)
 
+**[Open the 13 published course materials](materials/README.md)** — individual links open files on GitHub.
+
 ## Overview and course info
 
 | Resource | Open in Canvas | In the original ZIP |
@@ -22,4 +24,4 @@ Fall 2025 · [All course materials](../README.md) · [Portfolio home](../../READ
 | Submissions | 20 | [Open assignments to view your submissions](https://wsu.instructure.com/courses/1865978/assignments) | `Submissions/`; in Canvas, open the assignment to see your own submission |
 | Quizzes | 2 | [Open quizzes](https://wsu.instructure.com/courses/1865978/quizzes) | `Quizzes/` |
 
-Counts reflect ZIP entries, not unique activities. The file count combines the regular files and attachments folders. Canvas access depends on your WSU account and course access; some tabs may be hidden. Original exports, grades, and submissions are not hosted in this public repository.
+Counts reflect ZIP entries, not unique activities. The file count combines the regular files and attachments folders. Canvas access depends on your WSU account and course access; some tabs may be hidden. The full export and grade records are not hosted here; see the published materials link above for the available copies.
