@@ -17,20 +17,6 @@ Course information, study materials, and exams from my WSU Pullman cybersecurity
 > [!NOTE]
 > This is my personal portfolio, not an official WSU resource. It features selected coursework, public projects, and my contributions to team repositories.
 
-## Coursework dashboard
-
-[Browse all course materials by term](courses/README.md), including syllabi, modules, homework, and study materials. Published files open directly on GitHub, with no Canvas login.
-
-### CE 463 exams and my answers
-
-| Exam | Blank paper | My answers |
-| --- | --- | --- |
-| Exam 1 | [PDF](courses/CE-463/exams/exam-1.pdf) | [PDF](courses/CE-463/exams/exam-1-my-answers.pdf) |
-| Exam 2 | [Word document](courses/CE-463/exams/exam-2.docx) | [PDF](courses/CE-463/exams/exam-2-my-answers.pdf) |
-| Final exam | [PDF](courses/CE-463/exams/final-exam.pdf) | [PDF](courses/CE-463/exams/final-exam-my-answers.pdf) |
-
-[Open the full CE 463 materials table](courses/CE-463/README.md). For practice exams and answer keys, see [STAT 360](courses/STAT-360/README.md#materials), [CPTS 322](courses/CPTS-322/README.md#materials), and [CPTS 431](courses/CPTS-431/README.md#materials).
-
 ## Table of contents
 
 - [Course catalog](#course-catalog)
