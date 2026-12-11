@@ -1,0 +1,23 @@
+# Use Code
+
+**Posted:** 2026-11-02 12:42
+
+<div>
+
+name: Label New Issues as "To Do"  
+on:  
+  issues:  
+    types: \[opened\]  
+permissions:  
+  issues: write  # Explicitly grants write permission to manage issues  
+jobs:  
+  label_issue:  
+    runs-on: ubuntu-latest  
+    steps:  
+      - name: Label new issue as "To Do"  
+        uses: actions-ecosystem/action-add-labels@v1  
+        with:  
+          github_token: \${{ secrets.GITHUB_TOKEN }}  
+          labels: "To Do"
+
+</div>

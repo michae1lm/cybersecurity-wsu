@@ -1,0 +1,13 @@
+# Project Proposal
+
+**Due:** 2026-11-17 23:59
+
+<div>
+
+**You should form 3-6 person project groups.** I recommend using your study groups, but it's fine to split up groups or combine groups, so long as everyone involved has a 3-6 person project group to join. Two people cannot leave a four person group to join with a third friend from another group, unless the remaining two people in their study group have a valid project group of their own to form. Everyone in a study group is responsible to ensure everyone in their group has a plan if the group is split up. So long as this condition is met, splitting and combining study groups is fine.
+
+**Each student in a project group must submit their own proposal, as a pdf here on canvas**, after the group has had a chance to meet for at least two hours to plan their project. Your proposal should give your name, and then list names of everyone else in your project group. It should provide a title, and overview that is shared among every proposal in your group. Your group should **write a ~250 word overview project description that every student submits a copy of**, in their own proposal. This overview should give a sense of how your project will exercise and illustrate programming-languages ideas we've discussed in class. Finally, when you meet, you should discuss how to break the project into modular components and assign these so each member of the group has at least one component they are responsible for writing. You should discuss the API for these modules or components, at least roughly. Your **project proposal should be at most a 1 page pdf** and should **dedicate the remaining space to the details of your component(s) of the project**, how you plan to interface with your group mates to ensure you can finish by the last week of class, and how your component(s) and their interfaces illustrate ideas from class. Feel free to include some stubs of code that illustrate the signatures of functions you're writing, but ensure to use code sparingly as illustration and focus on explaining your execution plan to me clearly.
+
+**In substance you should pick any project that will be fun, interesting, and will illustrate concepts we've discussed in class.** It can be from-scratch, or can build on existing code or leverage open-source libraries, but the new developments must be clear and modular. **You must plan to use Rust or Racket for your project.** Your final report will require a retrospective analysis of how your project makes use of ideas from class, so you should plan a project that will exercise ideas from class and give you plenty of substance to say about what you've learned.
+
+</div>

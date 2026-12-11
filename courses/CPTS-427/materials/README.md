@@ -1,0 +1,12 @@
+# CPTS 427 public course materials
+
+[Course home](../README.md) · [All courses](../../README.md)
+
+- [Course information (1)](#course-information)
+- [Original review guide](review-guide.md)
+
+## Course information
+
+- [Syllabus](overview/syllabus.md)
+
+Text copies are rendered from selected Canvas export files. Embedded media and unavailable attachments are not mirrored. No Canvas login is needed to read the files listed here.

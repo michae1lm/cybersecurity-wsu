@@ -19,7 +19,7 @@ Course information, study materials, and exams from my WSU Pullman cybersecurity
 
 ## Coursework dashboard
 
-[Browse all course materials by term](courses/README.md), including syllabi, modules, homework, and published study materials.
+[Browse all course materials by term](courses/README.md), including syllabi, modules, homework, and study materials. Published files open directly on GitHub, with no Canvas login.
 
 ### CE 463 exams and my answers
 
@@ -77,12 +77,12 @@ No public coursework materials are linked for this class.
 
 | Material | Link |
 | --- | --- |
-| Course Information | Not posted |
-| Lectures & Slides | Not posted |
-| Homeworks | Not posted |
-| Quizzes | Not posted |
-| Midterms | Not posted |
-| Final Exams | Not posted |
+| Course Information | No public copy in this repository |
+| Lectures & Slides | No public copy in this repository |
+| Homeworks | No public copy in this repository |
+| Quizzes | No public copy in this repository |
+| Midterms | No public copy in this repository |
+| Final Exams | No public copy in this repository |
 
 </details>
 
@@ -95,12 +95,12 @@ No public coursework materials are linked for this class.
 
 | Material | Link |
 | --- | --- |
-| Course Information | Not posted |
-| Lectures & Slides | Not posted |
-| Homeworks | Not posted |
-| Quizzes | Not posted |
-| Midterms | Not posted |
-| Final Exams | Not posted |
+| Course Information | No public copy in this repository |
+| Lectures & Slides | No public copy in this repository |
+| Homeworks | No public copy in this repository |
+| Quizzes | No public copy in this repository |
+| Midterms | No public copy in this repository |
+| Final Exams | No public copy in this repository |
 
 </details>
 
@@ -113,12 +113,12 @@ No public coursework materials are linked for this class.
 
 | Material | Link |
 | --- | --- |
-| Course Information | Not posted |
-| Lectures & Slides | Not posted |
-| Homeworks | Not posted |
-| Quizzes | Not posted |
-| Midterms | Not posted |
-| Final Exams | Not posted |
+| Course Information | No public copy in this repository |
+| Lectures & Slides | No public copy in this repository |
+| Homeworks | No public copy in this repository |
+| Quizzes | No public copy in this repository |
+| Midterms | No public copy in this repository |
+| Final Exams | No public copy in this repository |
 
 </details>
 
@@ -131,12 +131,12 @@ No public coursework materials are linked for this class.
 
 | Material | Link |
 | --- | --- |
-| Course Information | Not posted |
-| Lectures & Slides | Not posted |
-| Homeworks | Not posted |
-| Quizzes | Not posted |
-| Midterms | Not posted |
-| Final Exams | Not posted |
+| Course Information | No public copy in this repository |
+| Lectures & Slides | No public copy in this repository |
+| Homeworks | No public copy in this repository |
+| Quizzes | No public copy in this repository |
+| Midterms | No public copy in this repository |
+| Final Exams | No public copy in this repository |
 
 </details>
 
@@ -149,12 +149,12 @@ No public coursework materials are linked for this class.
 
 | Material | Link |
 | --- | --- |
-| Course Information | Not posted |
-| Lectures & Slides | Not posted |
-| Homeworks | Not posted |
-| Quizzes | Not posted |
-| Midterms | Not posted |
-| Final Exams | Not posted |
+| Course Information | No public copy in this repository |
+| Lectures & Slides | No public copy in this repository |
+| Homeworks | No public copy in this repository |
+| Quizzes | No public copy in this repository |
+| Midterms | No public copy in this repository |
+| Final Exams | No public copy in this repository |
 
 </details>
 
@@ -165,14 +165,17 @@ No public coursework materials are linked for this class.
 
 
 
+
 | Material | Link |
 | --- | --- |
-| Course Information | [Course index](courses/CPTS-322/README.md) |
-| Lectures & Slides | Not posted |
-| Homeworks | Not posted |
-| Quizzes | [Practice Class Quiz 2](courses/CPTS-322/exams/practice-class-quiz-2.pdf) |
-| Midterms | Not posted |
-| Final Exams | Not posted |
+| Course Information | [Syllabus](courses/CPTS-322/materials/overview/syllabus.md) · [Modules overview](courses/CPTS-322/materials/overview/modules.md) |
+| Lectures & Slides | [Course pages](courses/CPTS-322/materials/README.md#lectures-and-course-pages) |
+| Homeworks | [Published assignments](courses/CPTS-322/materials/README.md#homework-and-assignments) |
+| Quizzes | [Instructor practice quiz](courses/CPTS-322/exams/practice-class-quiz-2.pdf) |
+| Midterms | [Original midterm review](courses/CPTS-322/materials/review-guide.md#midterm-review) |
+| Final Exams | [Original final review](courses/CPTS-322/materials/review-guide.md#final-review) |
+| Announcements | [Announcements](courses/CPTS-322/materials/README.md#announcements) |
+| Discussion prompts | [Discussion prompts](courses/CPTS-322/materials/README.md#discussion-prompts) |
 
 </details>
 
@@ -183,14 +186,16 @@ No public coursework materials are linked for this class.
 
 No public coursework materials are linked for this class.
 
+
 | Material | Link |
 | --- | --- |
-| Course Information | [Course index](courses/CPTS-350/README.md) |
-| Lectures & Slides | Not posted |
-| Homeworks | Not posted |
-| Quizzes | Not posted |
-| Midterms | Not posted |
-| Final Exams | Not posted |
+| Course Information | [Syllabus](courses/CPTS-350/materials/overview/syllabus.md) · [Modules overview](courses/CPTS-350/materials/overview/modules.md) |
+| Lectures & Slides | [Course pages](courses/CPTS-350/materials/README.md#lectures-and-course-pages) |
+| Homeworks | [Published assignments](courses/CPTS-350/materials/README.md#homework-and-assignments) |
+| Quizzes | [Original quiz practice](courses/CPTS-350/materials/review-guide.md#quiz-practice) |
+| Midterms | [Original midterm review](courses/CPTS-350/materials/review-guide.md#midterm-review) |
+| Final Exams | [Original final review](courses/CPTS-350/materials/review-guide.md#final-review) |
+| Announcements | [Announcements](courses/CPTS-350/materials/README.md#announcements) |
 
 </details>
 
@@ -201,14 +206,16 @@ No public coursework materials are linked for this class.
 
 
 
+
 | Material | Link |
 | --- | --- |
-| Course Information | [Course index](courses/CPTS-355/README.md) |
-| Lectures & Slides | Not posted |
-| Homeworks | Not posted |
-| Quizzes | Not posted |
-| Midterms | Not posted |
-| Final Exams | Not posted |
+| Course Information | [Syllabus](courses/CPTS-355/materials/overview/syllabus.md) · [Modules overview](courses/CPTS-355/materials/overview/modules.md) |
+| Lectures & Slides | No public lecture copy |
+| Homeworks | [Published assignments](courses/CPTS-355/materials/README.md#homework-and-assignments) |
+| Quizzes | [Original quiz practice](courses/CPTS-355/materials/review-guide.md#quiz-practice) |
+| Midterms | [Original midterm review](courses/CPTS-355/materials/review-guide.md#midterm-review) |
+| Final Exams | [Original final review](courses/CPTS-355/materials/review-guide.md#final-review) |
+| Announcements | [Announcements](courses/CPTS-355/materials/README.md#announcements) |
 
 </details>
 
@@ -219,14 +226,15 @@ No public coursework materials are linked for this class.
 
 No public coursework materials are linked for this class.
 
+
 | Material | Link |
 | --- | --- |
-| Course Information | [Course index](courses/CPTS-427/README.md) |
-| Lectures & Slides | Not posted |
-| Homeworks | Not posted |
-| Quizzes | Not posted |
-| Midterms | Not posted |
-| Final Exams | Not posted |
+| Course Information | [Syllabus](courses/CPTS-427/materials/overview/syllabus.md) |
+| Lectures & Slides | No public lecture copy |
+| Homeworks | No public handout |
+| Quizzes | [Original quiz practice](courses/CPTS-427/materials/review-guide.md#quiz-practice) |
+| Midterms | [Original midterm review](courses/CPTS-427/materials/review-guide.md#midterm-review) |
+| Final Exams | [Original final review](courses/CPTS-427/materials/review-guide.md#final-review) |
 
 </details>
 
@@ -237,14 +245,15 @@ No public coursework materials are linked for this class.
 
 
 
+
 | Material | Link |
 | --- | --- |
-| Course Information | [Course index](courses/CPTS-428/README.md) |
-| Lectures & Slides | Not posted |
-| Homeworks | Not posted |
-| Quizzes | Not posted |
-| Midterms | Not posted |
-| Final Exams | Not posted |
+| Course Information | [Syllabus](courses/CPTS-428/materials/overview/syllabus.md) |
+| Lectures & Slides | No public lecture copy |
+| Homeworks | No public handout |
+| Quizzes | [Original quiz practice](courses/CPTS-428/materials/review-guide.md#quiz-practice) |
+| Midterms | [Original midterm review](courses/CPTS-428/materials/review-guide.md#midterm-review) |
+| Final Exams | [Original final review](courses/CPTS-428/materials/review-guide.md#final-review) |
 
 </details>
 
@@ -255,14 +264,15 @@ No public coursework materials are linked for this class.
 
 No public coursework materials are linked for this class.
 
+
 | Material | Link |
 | --- | --- |
-| Course Information | [Course index](courses/CPTS-431/README.md) |
-| Lectures & Slides | Not posted |
-| Homeworks | Not posted |
-| Quizzes | Not posted |
-| Midterms | [Practice Midterm Exam](courses/CPTS-431/exams/cpts-431-practice-midterm-exam.pdf) |
-| Final Exams | Not posted |
+| Course Information | [Syllabus](courses/CPTS-431/materials/overview/syllabus.md) · [Modules overview](courses/CPTS-431/materials/overview/modules.md) |
+| Lectures & Slides | [Selected slide text](courses/CPTS-431/materials/README.md#lectures-and-slides) |
+| Homeworks | [Published assignments](courses/CPTS-431/materials/README.md#homework-and-assignments) |
+| Quizzes | [Original quiz practice](courses/CPTS-431/materials/review-guide.md#quiz-practice) |
+| Midterms | [Instructor practice midterm](courses/CPTS-431/exams/cpts-431-practice-midterm-exam.pdf) |
+| Final Exams | [Original final review](courses/CPTS-431/materials/review-guide.md#final-review) |
 
 </details>
 
@@ -275,12 +285,12 @@ No public coursework materials are linked for this class.
 
 | Material | Link |
 | --- | --- |
-| Course Information | Not posted |
-| Lectures & Slides | Not posted |
-| Homeworks | Not posted |
-| Quizzes | Not posted |
-| Midterms | Not posted |
-| Final Exams | Not posted |
+| Course Information | No public copy in this repository |
+| Lectures & Slides | No public copy in this repository |
+| Homeworks | No public copy in this repository |
+| Quizzes | No public copy in this repository |
+| Midterms | No public copy in this repository |
+| Final Exams | No public copy in this repository |
 
 </details>
 
@@ -291,18 +301,91 @@ No public coursework materials are linked for this class.
 
 
 
+
 | Material | Link |
 | --- | --- |
 | Course Information | [GitHub materials](courses/CPTS-451/materials/README.md#overview-and-course-info) |
 | Lectures & Slides | [GitHub materials](courses/CPTS-451/materials/README.md#lecture-files-and-handouts) |
 | Homeworks | [GitHub materials](courses/CPTS-451/materials/README.md#assignments) |
-| Quizzes | [Canvas](https://wsu.instructure.com/courses/1912732/quizzes) |
+| Quizzes | Not in public archive |
 | Midterms | Not posted |
 | Final Exams | Not posted |
 | Pages | [GitHub materials](courses/CPTS-451/materials/README.md#pages) |
 | Discussion prompts | [GitHub materials](courses/CPTS-451/materials/README.md#discussion-prompts) |
 | Announcements | [GitHub materials](courses/CPTS-451/materials/README.md#announcements) |
 | Selected submissions | [GitHub materials](courses/CPTS-451/materials/README.md#selected-submissions) |
+
+</details>
+
+<details>
+<summary><strong>STAT 360 — Probability and Statistics</strong></summary>
+
+[Full course page](courses/STAT-360/README.md)
+
+| Material | Link |
+| --- | --- |
+| Course Information | [GitHub materials](courses/STAT-360/materials/README.md#overview-and-course-info) |
+| Lectures & Slides | Not in public archive |
+| Homeworks | [GitHub materials](courses/STAT-360/materials/README.md#assignments) |
+| Quizzes | Not in public archive |
+| Midterms | [Practice Questions 1](courses/STAT-360/exams/practicequestion1.pdf) · [Practice Exam 1 Solutions](courses/STAT-360/exams/pracexam1-solution.pdf) · [Practice Exam 2](courses/STAT-360/exams/practiceexam2.pdf) · [Practice Exam 2 Answer Key](courses/STAT-360/exams/practiceexam2-key.pdf) |
+| Final Exams | [Practice Final Exam](courses/STAT-360/exams/practice-exam-final.pdf) · [Practice Final Solutions](courses/STAT-360/exams/pracfinalsolution.pdf) |
+| Announcements | [GitHub materials](courses/STAT-360/materials/README.md#announcements) |
+
+</details>
+
+<details>
+<summary><strong>CE 463 — Engineering Administration</strong></summary>
+
+[Full course page](courses/CE-463/README.md)
+
+| Material | Link |
+| --- | --- |
+| Course Information | [GitHub materials](courses/CE-463/materials/README.md#overview-and-course-info) |
+| Lectures & Slides | Not in public archive |
+| Homeworks | [GitHub materials](courses/CE-463/materials/README.md#assignments) |
+| Quizzes | Not in public archive |
+| Midterms | [Exam 1 and Exam 2 papers and answers](courses/CE-463/README.md#exams-and-my-answers) |
+| Final Exams | [Final exam paper and answers](courses/CE-463/README.md#exams-and-my-answers) |
+| Announcements | [GitHub materials](courses/CE-463/materials/README.md#announcements) |
+
+</details>
+
+<details>
+<summary><strong>DTC 101 — Digital Technology and Culture</strong></summary>
+
+[Full course page](courses/DTC-101/README.md)
+
+| Material | Link |
+| --- | --- |
+| Course Information | [GitHub materials](courses/DTC-101/materials/README.md#overview-and-course-info) |
+| Lectures & Slides | [GitHub materials](courses/DTC-101/materials/README.md#lecture-files-and-handouts) |
+| Homeworks | [GitHub materials](courses/DTC-101/materials/README.md#assignments) |
+| Quizzes | Not in public archive |
+| Midterms | Not posted |
+| Final Exams | Not posted |
+| Pages | [GitHub materials](courses/DTC-101/materials/README.md#pages) |
+| Discussion prompts | [GitHub materials](courses/DTC-101/materials/README.md#discussion-prompts) |
+| Announcements | [GitHub materials](courses/DTC-101/materials/README.md#announcements) |
+| Selected submissions | [GitHub materials](courses/DTC-101/materials/README.md#selected-submissions) |
+
+</details>
+
+<details>
+<summary><strong>EM 464 — Project Management Foundations</strong></summary>
+
+[Full course page](courses/EM-464/README.md)
+
+| Material | Link |
+| --- | --- |
+| Course Information | [GitHub materials](courses/EM-464/materials/README.md#overview-and-course-info) |
+| Lectures & Slides | [GitHub materials](courses/EM-464/materials/README.md#pages) |
+| Homeworks | [GitHub materials](courses/EM-464/materials/README.md#assignments) |
+| Quizzes | Not in public archive |
+| Midterms | Not posted |
+| Final Exams | Not posted |
+| Pages | [GitHub materials](courses/EM-464/materials/README.md#pages) |
+| Discussion prompts | [GitHub materials](courses/EM-464/materials/README.md#discussion-prompts) |
 
 </details>
 

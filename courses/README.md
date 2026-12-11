@@ -13,7 +13,7 @@
 | CPTS 428 | [Software Security and Reverse Engineering](CPTS-428/README.md) |
 | CPTS 431 | [Security Analytics and DevSecOps](CPTS-431/README.md) |
 
-These indexes cover the course ZIPs provided. The full Canvas exports are not mirrored here. The Fall 2025 and Summer 2026 courses have individual links to published copies of selected materials. They include private records, instructor materials, assessment files, and, in some cases, security lab artifacts. Private records and classmates’ content are not mirrored. Selected practice exams and CE 463 exam files are linked on the relevant course pages.
+The course links below and above open public GitHub pages. Each course page links to published files or clearly marks unavailable material. Review guides are labeled separately from instructor exams. Full Canvas exports, private records, and unreviewed files are not mirrored.
 
 ## Fall 2025 and Summer 2026
 

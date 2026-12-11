@@ -6,11 +6,11 @@ Summer 2026 · [All course materials](../README.md) · [Portfolio home](../../RE
 
 ## Overview and course info
 
-| Resource | Open in Canvas | In the original ZIP |
+| Resource | Access | In the original ZIP |
 | --- | --- | --- |
-| Course overview | [Course home](https://wsu.instructure.com/courses/1888581) | `index.html` |
-| Syllabus | [Syllabus](https://wsu.instructure.com/courses/1888581/assignments/syllabus) | `Syllabus.html` |
-| Modules | [Modules](https://wsu.instructure.com/courses/1888581/modules) | `Modules.html` |
+| Course overview | Not in public archive | `index.html` |
+| Syllabus | Not in public archive | `Syllabus.html` |
+| Modules | Not in public archive | `Modules.html` |
 
 ## Materials
 
@@ -19,7 +19,7 @@ Summer 2026 · [All course materials](../README.md) · [Portfolio home](../../RE
 | Course Information | [GitHub materials](materials/README.md#overview-and-course-info) |
 | Lectures & Slides | [GitHub materials](materials/README.md#lecture-files-and-handouts) |
 | Homeworks | [GitHub materials](materials/README.md#assignments) |
-| Quizzes | [Canvas](https://wsu.instructure.com/courses/1888581/quizzes) |
+| Quizzes | Not in public archive |
 | Midterms | Not posted |
 | Final Exams | Not posted |
 | Pages | [GitHub materials](materials/README.md#pages) |
@@ -27,16 +27,16 @@ Summer 2026 · [All course materials](../README.md) · [Portfolio home](../../RE
 | Announcements | [GitHub materials](materials/README.md#announcements) |
 | Selected submissions | [GitHub materials](materials/README.md#selected-submissions) |
 
-## Canvas and original export
+## Original export inventory
 
-| Category | Export entries | Open in Canvas | In the original ZIP |
+| Category | Export entries | Access | In the original ZIP |
 | --- | ---: | --- | --- |
-| Files | 45 | [Open files](https://wsu.instructure.com/courses/1888581/files) | `Files/` and `Extracted_Files/`, where present |
-| Pages | 43 | [Open pages](https://wsu.instructure.com/courses/1888581/pages) | `Pages/` |
-| Assignments | 20 | [Open assignments](https://wsu.instructure.com/courses/1888581/assignments) | `Assignments/` |
-| Discussions | 43 | [Open discussions](https://wsu.instructure.com/courses/1888581/discussion_topics) | `Discussions/` |
-| Announcements | 5 | [Open announcements](https://wsu.instructure.com/courses/1888581/announcements) | `Announcements/` |
-| Submissions | 32 | [Open assignments to view your submissions](https://wsu.instructure.com/courses/1888581/assignments) | `Submissions/`; in Canvas, open the assignment to see your own submission |
-| Quizzes | 0 | [Open quizzes](https://wsu.instructure.com/courses/1888581/quizzes) | No separate entries in this export |
+| Files | 45 | Not in public archive | `Files/` and `Extracted_Files/`, where present |
+| Pages | 43 | Not in public archive | `Pages/` |
+| Assignments | 20 | Not in public archive | `Assignments/` |
+| Discussions | 43 | Not in public archive | `Discussions/` |
+| Announcements | 5 | Not in public archive | `Announcements/` |
+| Submissions | 32 | Not in public archive | `Submissions/`; in Canvas, open the assignment to see your own submission |
+| Quizzes | 0 | Not in public archive | No separate entries in this export |
 
-Counts reflect ZIP entries, not unique activities. The file count combines the regular files and attachments folders. Canvas access depends on your WSU account and course access; some tabs may be hidden. The full export and grade records are not hosted here; see the published materials link above for the available copies.
+Counts reflect ZIP entries, not unique activities. The file count combines the regular files and attachments folders. The full export and grade records are not hosted here; see the published materials link above for the available copies.
