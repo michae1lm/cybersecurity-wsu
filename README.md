@@ -52,7 +52,6 @@ Course information, study materials, and exams from my WSU Pullman cybersecurity
 | [CPTS 428](courses/CPTS-428/README.md) | Software Security and Reverse Engineering | Fall 2026 |
 | [CPTS 431](courses/CPTS-431/README.md) | Security Analytics and DevSecOps | Fall 2026 |
 | [CPTS 455](#course-cpts-455) | Computer Networks and Security | Fall 2026 |
-| [ENGLISH 402](#course-english-402) | Technical and Professional Writing | Fall 2026 |
 | [CPTS 425](#course-cpts-425) | Cyber Forensics and Anti-Forensics | Spring 2027 (upcoming) |
 | [CPTS 426](#course-cpts-426) | Hardware, Security, and Reverse Engineering | Spring 2027 (upcoming) |
 | [CPTS 429](#course-cpts-429) | Virtualization and Cyber Operations | Spring 2027 (upcoming) |
@@ -451,16 +450,6 @@ No public course files in this repository yet.
 
 </details>
 
-<a name="course-english-402"></a>
-
-<details>
-<summary><strong>ENGLISH 402 — Technical and Professional Writing</strong></summary>
-
-**Semester:** Fall 2026  
-No public course files in this repository yet.
-
-</details>
-
 <a name="course-cpts-425"></a>
 
 <details>
@@ -557,7 +546,6 @@ Cybersecurity research activity listed separately from semester coursework.
 
 - CPTS 322, 350, 355 — Software engineering, algorithms, and programming language design
 - CPTS 427, 428, 431, 455 — Wireless and distributed security, software security, security analytics and DevSecOps, and network security
-- ENGLISH 402 — Technical and Professional Writing
 
 </details>
 
