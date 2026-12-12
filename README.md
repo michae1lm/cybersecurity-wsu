@@ -18,7 +18,7 @@ Course information, study materials, and exams from my WSU Pullman cybersecurity
 ---
 
 > [!NOTE]
-> This is my personal portfolio, not an official WSU resource. It features selected coursework, public projects, and my contributions to team repositories.
+> IF YOU HAVE ANY QUESTIONS YOU CAN REACH ME AT THE SOURCES ABOVE
 
 ## Table of contents
 
