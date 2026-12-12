@@ -18,7 +18,7 @@ Course information, study materials, and exams from my WSU Pullman cybersecurity
 ---
 
 > [!NOTE]
-> IF YOU HAVE ANY QUESTIONS YOU CAN REACH ME AT THE SOURCES ABOVE
+> IF YOU HAVE ANY QUESTIONS / NEED MORE INFO. FEEL FREE TO REACH OUT USING THE SOURCES ABOVE
 
 ## Table of contents
 
