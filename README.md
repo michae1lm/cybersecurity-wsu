@@ -225,7 +225,7 @@ No public coursework materials are linked for this class.
 | Material | Link |
 | --- | --- |
 | Course Information | [Syllabus](courses/CPTS-322/materials/overview/syllabus.md) · [Modules overview](courses/CPTS-322/materials/overview/modules.md) |
-| Lectures & Slides | [Course pages](courses/CPTS-322/materials/README.md#lectures-and-course-pages) |
+| Lectures & Slides | [Weeks 1–14 slides](courses/CPTS-322/materials/README.md#lecture-slides-by-week) · [Course pages](courses/CPTS-322/materials/README.md#lectures-and-course-pages) |
 | Homeworks | [Published assignments](courses/CPTS-322/materials/README.md#homework-and-assignments) |
 | Quizzes | [Instructor practice quiz](courses/CPTS-322/exams/practice-class-quiz-2.pdf) |
 | Midterms | [Original midterm review](courses/CPTS-322/materials/review-guide.md#midterm-review) |

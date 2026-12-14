@@ -1,5 +1,7 @@
 # Modules
 
+[Open all lecture slides by week](../README.md#lecture-slides-by-week)
+
 ## Presentations and Videos
 
 - Introdcution to Software Engineering.pdf (File)

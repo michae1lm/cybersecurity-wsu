@@ -4,6 +4,7 @@
 
 - [Course information (2)](#course-information)
 - [Homework and assignments (66)](#homework-and-assignments)
+- [Lecture slides by week](#lecture-slides-by-week)
 - [Lectures and course pages (17)](#lectures-and-course-pages)
 - [Announcements (37)](#announcements)
 - [Discussion prompts (3)](#discussion-prompts)
@@ -82,6 +83,38 @@
 - [UML Diagrams for Your Project](assignments/uml-diagrams-for-your-project.md)
 - [Understanding Docker, Containers, Images, and Docker Hub](assignments/understanding-docker-containers-images-and-docker-hub.md)
 - [Understanding Traceability Matrix for the Online Bookstore System](assignments/understanding-traceability-matrix-for-the-online-bookstore-system.md)
+
+## Lecture slides by week
+
+| Week | Open PDF | Download |
+| --- | --- | --- |
+| 1 | [Course Overview](attachments/course-overview.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/course-overview.pdf) |
+| 1 | [Introduction to Software Engineering](attachments/introdcution-to-software-engineering.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/introdcution-to-software-engineering.pdf) |
+| 1 | [Notable Software Failures](attachments/notable-software-failures.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/notable-software-failures.pdf) |
+| 1–2 | [Software Process Models](attachments/week-1-models.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/week-1-models.pdf) |
+| 2 | [Git and GitHub 1](attachments/git-and-github-1.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/git-and-github-1.pdf) |
+| 2 | [Git and GitHub 2](attachments/git-and-github-2.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/git-and-github-2.pdf) |
+| 3, 8–9 | [Agile and DevOps](attachments/agile-and-devops.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/agile-and-devops.pdf) |
+| 3 | [User Stories and Gherkin Syntax](attachments/user-stories-and-gherkin.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/user-stories-and-gherkin.pdf) |
+| 4 | [Functional and Non-functional Requirements](attachments/functional-and-non-functional-requirements.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/functional-and-non-functional-requirements.pdf) · [PowerPoint](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/functional-and-non-functional-requirements.pptx) |
+| 4 | [Kanban](attachments/kanban.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/kanban.pdf) |
+| 4–5 | [Use Case Diagram](attachments/use-case-diagram.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/use-case-diagram.pdf) |
+| 5 | [Communication Diagram](attachments/communication-diagram.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/communication-diagram.pdf) |
+| 5–6 | [Class Diagram](attachments/class-diagram.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/class-diagram.pdf) |
+| 6 | [Sequence Diagram](attachments/sequence-diagram.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/sequence-diagram.pdf) |
+| 7 | [Activity Diagram](attachments/activity-diagram.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/activity-diagram.pdf) |
+| 7 | [State Diagram](attachments/state-diagram.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/state-diagram.pdf) |
+| 8 | [Component Diagram](attachments/component-diagram.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/component-diagram.pdf) |
+| 8 | [Session 1: Docker Introduction](attachments/session-1-docker-introduction.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/session-1-docker-introduction.pdf) |
+| 8–9 | [Docker Introduction](attachments/docker-introduction-ver1.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/docker-introduction-ver1.pdf) |
+| 9 | [Docker Compose, Dockerfile and Volumes](attachments/docker-compose-docker-file-and-docker-volume.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/docker-compose-docker-file-and-docker-volume.pdf) |
+| 10 | [Software Design: Cohesion and Coupling](attachments/software-design-final.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/software-design-final.pdf) |
+| 11–12 | [GitHub Actions for CI/CD](attachments/github-actions-ci-cd.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/github-actions-ci-cd.pdf) |
+| 13 | [Software Testing and JUnit](attachments/introduction-to-software-testing-and-junit.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/introduction-to-software-testing-and-junit.pdf) |
+| 13 | [V Model](attachments/v-model.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/v-model.pdf) |
+| 13 | [Code Coverage Testing](attachments/code-coverage-testing.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/code-coverage-testing.pdf) |
+| 14 | [Selenium](attachments/selenium.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/selenium.pdf) · [PowerPoint](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/selenium.pptx) |
+| 14 | [Cost Estimates](attachments/cost-estimates.pdf) | [PDF](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-322/materials/attachments/cost-estimates.pdf) |
 
 ## Lectures and course pages
 
