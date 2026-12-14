@@ -382,13 +382,15 @@ No public coursework materials are linked for this class.
 | Material | Link |
 | --- | --- |
 | Course Information | [Syllabus](courses/CPTS-428/materials/overview/syllabus.md) |
-| Lectures & Slides | No public lecture copy |
-| Homeworks | No public handout |
+| Lectures & Slides | [Lecture slides by week](courses/CPTS-428/materials/canvas-fall-2026/README.md#lectures-and-slides) |
+| Homeworks | [Assignments and labs](courses/CPTS-428/materials/canvas-fall-2026/README.md#assignments-and-labs) |
 | Quizzes | [Original quiz practice](courses/CPTS-428/materials/review-guide.md#quiz-practice) |
 | Midterms | [Original midterm review](courses/CPTS-428/materials/review-guide.md#midterm-review) |
-| Final Exams | [Original final review](courses/CPTS-428/materials/review-guide.md#final-review) |
+| Final Exams | [Sample exam and answer key](courses/CPTS-428/materials/canvas-fall-2026/README.md#final-exam-resources) / [Original final review](courses/CPTS-428/materials/review-guide.md#final-review) |
 
 [Course resource inventory](courses/CPTS-428/materials/resource-inventory.md) · [CTF techniques and study notes](courses/CPTS-428/materials/ctf-techniques.md)
+
+[Complete CPTS 428 archive](courses/CPTS-428/materials/canvas-fall-2026/README.md) | [CTF study notes](courses/CPTS-428/materials/ctf-techniques.md)
 
 </details>
 

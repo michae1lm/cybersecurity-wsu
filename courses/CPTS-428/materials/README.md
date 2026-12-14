@@ -18,3 +18,7 @@ Text copies are rendered from selected Canvas export files. Embedded media and u
 ## Resource inventory
 
 - [Lecture, lab, project and sample exam inventory](resource-inventory.md)
+
+## Fall 2026 Canvas archive
+
+- [All supplied course resources](canvas-fall-2026/README.md)

@@ -1,0 +1,138 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lab 1: Static Reverse Engineering</title><link rel="stylesheet" href="../styles.css"></head><body><h1>Lab 1: Static Reverse Engineering</h1><p><strong>Due:</strong> 2026-09-06 23:59</p><div><h2 style="text-align: center;">Lab 1 — Static Reverse Engineering</h2>
+<p>Your first look inside a binary you did not write and have no source for.</p>
+<hr>
+<h3>Before you start</h3>
+<p>Work through Environment Setup, posted with this lab, then run <code>setup-check.sh</code>. Ghidra must open and the check must pass with no failures. If you are on Apple Silicon or Windows, start early: the guide sets up a Linux VM, and that part is a download, not a five-minute job.</p>
+<h3>Your target</h3>
+<p>Download <code>crackme</code> from Canvas. It asks for a password and tells you whether it is right:</p>
+<pre style="background: #f5f5f5; padding: 10px; overflow-x: auto; white-space: pre; border: 1px solid #dddddd;">$ ./crackme
+Password: hunter2
+Denied.</pre>
+<h3>What to do</h3>
+<ol>
+<li>Run it, then look at it from the outside. <code>file</code>, <code>strings</code>, <code>ltrace</code>.</li>
+<li>Load it into Ghidra and let auto-analysis finish. Find <code>main</code>, then find the function that decides accept or deny. You do not need to understand every instruction Ghidra shows you. Most of what you are looking at is startup and library code that has nothing to do with the check.</li>
+<li>Read the check. The program transforms your input and compares the result against something. Work out what the transformation is. Rename functions and variables in Ghidra as you go. A listing with meaningful names is enormously easier to reason about than one full of <code>FUN_00101a30</code>.</li>
+<li>Recover a password that is accepted. Do it by understanding the check, not by brute force.</li>
+<li>Confirm it. Running the binary with your password prints the flag, in the form <code>COUG{...}</code>. That flag is what row L1 verifies.</li>
+</ol>
+<p>You are not expected to patch the binary. Recovering the password by reasoning about the code is the exercise.</p>
+<h3>Write-up</h3>
+<p>Answer the three questions. Two to three pages is plenty; clarity beats length.</p>
+<ol>
+<li><strong>What exactly happens at the machine level? Trace the path from your input to the accept/deny decision. Where is the comparison, and what is being compared? Include the relevant decompiled snippet with your names applied, not raw Ghidra output.</strong></li>
+<li><strong>What is the root cause? The defect here is not a memory error. Name the design error precisely, and say what it costs an attacker to defeat it.</strong></li>
+<li><strong>What is the correct fix, and what would an attacker try next? Describe how this check <em>should</em> be built: say what changes, where each part ends up running, and what the program still has to trust once you are done. Then assume your fix has shipped, and say what the attacker does about it.</strong></li>
+</ol>
+<h3>If you are in 528</h3>
+<p>Also do the hardened variant, <code>crackme-hard</code>, on Canvas. It carries one anti-analysis measure: it resists being run under a debugger.</p>
+<p>Defeat it and recover its flag as well. Add a section to your write-up:</p>
+<p><strong>what the measure was, how you identified it,&nbsp; and what it would cost an attacker who had not seen it before.&nbsp;</strong></p>
+<h3>Submit on Canvas</h3>
+<p>A single PDF containing:</p>
+<ul>
+<li>both flags (528) or your flag (428), on the first page</li>
+<li>the write-up</li>
+<li>the AI Use Appendix</li>
+</ul>
+<h3>How this lab is graded</h3>
+<table style="border-collapse: collapse; width: 100%;" border="1" cellpadding="6">
+<thead>
+<tr>
+<th>Row</th>
+<th>What we are looking for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1 · Artifact works</td>
+<td>Your flag is checked automatically.</td>
+</tr>
+<tr>
+<td>L2 · Mechanism</td>
+<td>What happened at the machine level, in correct terminology, at the right level of abstraction.</td>
+</tr>
+<tr>
+<td>L3 · Root cause</td>
+<td>The specific programming or design error. Name the defect, not the symptom.</td>
+</tr>
+<tr>
+<td>L4 · The fix, and what an attacker tries next</td>
+<td>A correct mitigation <em>and</em> at least one way it could still be bypassed, or one thing it does not cover.</td>
+</tr>
+</tbody>
+</table>
+<h3>Using AI</h3>
+<p>End your write-up with a short AI Use Appendix: which tools you used, what for, and what you changed. A few sentences is enough. An accurate disclosure is never penalized; a missing or false one is an academic integrity matter.</p>
+<p>You are responsible for everything you submit and must be able to explain any part of it on request.</p>
+<hr>
+<h3>Environment Setup</h3>
+<h4>What you are building</h4>
+<p>A Linux environment where you can disassemble and inspect binaries. You will use it every week for the rest of the semester, so it is worth getting right once.</p>
+<p>This guide covers what Lab 1 needs. Later labs bring their own tools, and their own instructions, when the time comes.<br><br>### A note on hardware This course analyzes x86-64 binaries. If your laptop is an Apple Silicon Mac (M1–M4), read Part 1C carefully. The straightforward path does not work and the workaround matters. You need roughly 60 GB of free disk and 8 GB of RAM to dedicate to a VM (16 GB total is comfortable).</p>
+<hr>
+<h4>Part 1 — A Linux environment</h4>
+<p>Pick the path that matches your machine. The goal in all three cases is the same: a shell on x86-64 Ubuntu 24.04 LTS (or Debian 12).</p>
+<h5>1A · Windows</h5>
+<p>Two options. WSL2 is easier; a VM is more faithful.</p>
+<p>WSL2 (recommended to start):</p>
+<pre style="background: #f5f5f5; padding: 10px; overflow-x: auto; white-space: pre; border: 1px solid #dddddd;">wsl --install -d Ubuntu-24.04</pre>
+<p>Then open Ubuntu from the Start menu. WSL2 is fine for Ghidra and gdb. It is <em>not</em> suitable for the malware analysis unit in November. You will need a real, isolated VM by then, so consider setting one up now.</p>
+<p>VirtualBox or VMware Workstation (free for personal use): download the Ubuntu 24.04 desktop ISO, create a VM with 4 CPUs, 8 GB RAM, 60 GB disk, and install normally.</p>
+<h5>1B · Intel Mac or Linux desktop</h5>
+<p>Install VirtualBox or VMware Fusion (free for personal use), then Ubuntu 24.04 as above. If you already run Linux natively, you are done, but still use a VM for the November malware unit.</p>
+<h5>1C · Apple Silicon Mac (M1–M4)</h5>
+<p>Your CPU is ARM; most of the binaries in this course are x86-64. This is manageable, but you need to understand one distinction or you will waste a week on it.</p>
+<p>Virtualization is fast, emulation is slow. A VM on your Mac runs ARM64 Linux at near-native speed. Running x86-64 requires emulation, which is slower. The trick is that you rarely need whole-system emulation. You need to emulate one binary at a time, which is cheap.</p>
+<p>Set up an ARM64 Linux VM. Install <a href="https://mac.getutm.app/">UTM</a>, choose Virtualize (not Emulate), and install the ARM64 Ubuntu 24.04 ISO. This runs fast. Then add user-mode emulation:</p>
+<pre style="background: #f5f5f5; padding: 10px; overflow-x: auto; white-space: pre; border: 1px solid #dddddd;">sudo apt install -y qemu-user qemu-user-static gdb-multiarch libc6-amd64-cross</pre>
+<p>That gives you everything:</p>
+<ul>
+<li>Ghidra runs natively. It is a Java application and disassembles x86-64 perfectly well on ARM. All of the static analysis in this course is unaffected.</li>
+<li>To run an x86-64 binary: <code>qemu-x86_64 -L /usr/x86_64-linux-gnu ./binary</code>. The <code>-L</code> points the emulator at the x86-64 libraries you just installed. Without it you get <code>Could not open '/lib64/ld-linux-x86-64.so.2'</code>, which looks like a broken download and is not one.</li>
+<li>To debug one: <code>qemu-x86_64 -L /usr/x86_64-linux-gnu -g 1234 ./binary</code> in one terminal, then in another: ``<code> gdb-multiarch ./binary -ex 'set architecture i386:x86-64' -ex 'target remote :1234' </code>`` Note that some pwndbg conveniences do not work over a gdbstub. Plain gdb-multiarch always does.</li>
+<li>Where a lab ships source (Lab 3, fuzzing), just compile it for ARM64 and work natively at full speed. Memory-safety bugs in C are not architecture-specific.</li>
+</ul>
+<p>Whole-system emulation, UTM in <em>Emulate</em> mode with an x86-64 ISO, also works and gives you a completely ordinary x86-64 Linux. It is roughly 5–10× slower. Use it if the above feels like too much moving parts; you will not be at a disadvantage in this course.</p>
+<p>Do not try to make ARM-native Ghidra <em>debug</em> x86-64 binaries directly. That is not a configuration problem you can solve, and it is the usual way a week disappears.</p>
+<hr>
+<h4>Part 2 — Core tools</h4>
+<p>Run these inside your Linux environment.</p>
+<h5>2.1 Base packages</h5>
+<pre style="background: #f5f5f5; padding: 10px; overflow-x: auto; white-space: pre; border: 1px solid #dddddd;">sudo apt update &amp;&amp; sudo apt install -y \
+    build-essential gdb git python3 python3-pip python3-venv \
+    file binutils xxd ltrace curl unzip openjdk-21-jdk</pre>
+<h5>2.2 Ghidra</h5>
+<p>The decompiler you will live in for the first half of the semester.</p>
+<pre style="background: #f5f5f5; padding: 10px; overflow-x: auto; white-space: pre; border: 1px solid #dddddd;">cd ~ &amp;&amp; curl -L -o ghidra.zip \
+  https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.1.3_build/ghidra_12.1.3_PUBLIC_20260817.zip
+unzip -q ghidra.zip &amp;&amp; rm ghidra.zip</pre>
+<p>Ghidra releases often, and the file name carries the version and build date. If that URL 404s, take the newest <code>ghidra_*_PUBLIC_*.zip</code> from the <a href="https://github.com/NationalSecurityAgency/ghidra/releases">releases page</a> instead. Any 12.x is fine.</p>
+<p>Then add it to your PATH. This finds whatever version you unzipped, so you do not have to type it:</p>
+<pre style="background: #f5f5f5; padding: 10px; overflow-x: auto; white-space: pre; border: 1px solid #dddddd;">echo "export GHIDRA_INSTALL_DIR=$(ls -d ~/ghidra_*_PUBLIC | head -1)" &gt;&gt; ~/.bashrc
+echo 'export PATH="$PATH:$GHIDRA_INSTALL_DIR:$GHIDRA_INSTALL_DIR/support"' &gt;&gt; ~/.bashrc
+source ~/.bashrc
+ghidraRun</pre>
+<p>Ghidra needs a graphical display. On WSL2 this works out of the box on Windows 11; on a VM, use the desktop. If <code>ghidraRun</code> opens a window, you are done.</p>
+<h5>2.3 pwndbg</h5>
+<p>Optional for 428: Lab 1 is static analysis and you can finish it without ever running a debugger. Install it if you are in 528. The hardened variant notices when it is being watched, and you will want a comfortable debugger when it does. Plain gdb is usable. pwndbg makes it pleasant.</p>
+<pre style="background: #f5f5f5; padding: 10px; overflow-x: auto; white-space: pre; border: 1px solid #dddddd;">git clone https://github.com/pwndbg/pwndbg ~/pwndbg
+cd ~/pwndbg &amp;&amp; ./setup.sh</pre>
+<hr>
+<h4>Part 3 — Check your work</h4>
+<p>Put <code>setup-check.sh</code>, posted with this lab, into your Linux environment and run it:</p>
+<pre style="background: #f5f5f5; padding: 10px; overflow-x: auto; white-space: pre; border: 1px solid #dddddd;">bash setup-check.sh</pre>
+<p>It prints a table of every tool with PASS or FAIL and tells you when your environment is ready. It installs nothing and changes nothing on your system.</p>
+<p>When you ask for help, run it and paste the output:</p>
+<pre style="background: #f5f5f5; padding: 10px; overflow-x: auto; white-space: pre; border: 1px solid #dddddd;">bash setup-check.sh &gt; setup-result.txt 2&gt;&amp;1</pre>
+<p>That file answers the first five questions we would otherwise have to ask you, and it is the fastest route to an answer in office hours.</p>
+<hr><hr>
+<h3>Getting help</h3>
+<p>In order:</p>
+<ol>
+<li>Re-read the error. Setup errors are usually literal: a missing package, a wrong path, no space left on the device.</li>
+<li>Run the check script and read which line failed.</li>
+<li>Post on the Canvas Discussion Board with the script output and the exact command you ran. Somebody else has hit the same thing, and answering there helps them too.</li>
+<li>Come to office hours. Yuqi Zheng, MWF 9:00–10:00 am, EME B26 or Zoom. Bring the exact command you ran and its exact output, or the <code>setup-result.txt</code> from the check script.</li>
+</ol>
+<p><br><br><a class="instructure_file_link inline_disabled" title="crackme-2" href="../Extracted_Files/crackme" target="_blank" data-canvas-previewable="false" data-api-endpoint="https://wsu.instructure.com/api/v1/courses/1894804/files/152520405" data-api-returntype="File">crackme</a><br><a class="instructure_file_link inline_disabled" title="crackme-hard" href="../Extracted_Files/crackme-hard" target="_blank" data-canvas-previewable="false" data-api-endpoint="https://wsu.instructure.com/api/v1/courses/1894804/files/152520374" data-api-returntype="File">crackme-hard</a><br><a class="instructure_file_link inline_disabled" title="setup-check.sh" href="../Extracted_Files/setup-check.sh" target="_blank" data-canvas-previewable="false" data-api-endpoint="https://wsu.instructure.com/api/v1/courses/1894804/files/152520392" data-api-returntype="File">setup-check.sh</a></p></div><h3>Rubric</h3><table><thead><tr><th>Criterion</th><th>Points</th><th>Rating tiers</th></tr></thead><tbody><tr><td><strong>Flag</strong><div>The COUG{...} flag from the binary, on the first page of your PDF.</div></td><td>20</td><td><div><strong>20</strong>: Correct — Correct COUG{...} flag.</div><div><strong>0</strong>: Missing or wrong — Incorrect or missing flag.</div></td></tr><tr><td><strong>What the program does</strong><div>1. Where the input is read. 2. The transformation it applies. 3. What it is compared against, and by which function. 4. A decompiled snippet with your own names, narrated.</div></td><td>20</td><td><div><strong>20</strong>: Complete — All four, correct and clearly explained.</div><div><strong>14</strong>: One gap — One of the four missing or vague, or the snippet is unnarrated.</div><div><strong>7</strong>: Attempted — Several missing, or raw decompiler output with no analysis.</div><div><strong>0</strong>: Absent — No relevant answer.</div></td></tr><tr><td><strong>Root cause</strong><div>1. Names the design error, not a symptom. 2. Why the value being checked is recoverable. 3. Why a stronger transformation does not change that. 4. Specific to this program, not generic.</div></td><td>20</td><td><div><strong>20</strong>: Complete — All four, correct and clearly explained.</div><div><strong>14</strong>: One gap — Names the defect but misses one of the four.</div><div><strong>7</strong>: Attempted — Names a symptom, not the design error.</div><div><strong>0</strong>: Absent — No relevant answer.</div></td></tr><tr><td><strong>Fix and the next attack</strong><div>1. A fix that is actually a fix. 2. Where each part runs. 3. What is still trusted afterwards. 4. What the attacker does once the fix ships.</div></td><td>20</td><td><div><strong>20</strong>: Complete — All four, correct and clearly explained.</div><div><strong>14</strong>: One gap — A fix with no adaptive step, or one that does not say where things run.</div><div><strong>7</strong>: Attempted — A fix that does not change what the program has to trust.</div><div><strong>0</strong>: Absent — No relevant answer.</div></td></tr><tr><td><strong>Hardened variant (528 only)</strong><div>528 only. 428 students receive full marks for this row. 1. The second flag. 2. What the measure was. 3. How you found it. 4. How you dealt with it, and what it would cost somebody who had not seen it.</div></td><td>20</td><td><div><strong>20</strong>: Complete — All four, correct and clearly explained.</div><div><strong>14</strong>: One gap — Has the flag but is thin on how you found it or what it costs.</div><div><strong>7</strong>: Attempted — Flag only, or a description that does not match the binary.</div><div><strong>0</strong>: Absent — No second flag.</div></td></tr></tbody></table></body></html>

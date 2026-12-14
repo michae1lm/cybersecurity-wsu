@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>D3 - Working Attack and Mitigation</title><link rel="stylesheet" href="../styles.css"></head><body><h1>D3 - Working Attack and Mitigation</h1><p><strong>Due:</strong> 2026-11-23 23:59</p><div><h2 dir="ltr" aria-level="4">D3: Working Attack and Mitigation</h2>
+<p dir="ltr">D3 builds on your D1 scope and the harness you built in D2. Measure a baseline, build a mitigation, and measure again to show what changed. Do this for your own track only.</p>
+<p dir="ltr">Use the targets and scope from D1, with any replacements you made in D2. Use canary tokens and synthetic data, never real user data.&nbsp;</p>
+<h3 dir="ltr" aria-level="5">Part 1: Baseline</h3>
+<h4 dir="ltr" aria-level="6">Track A</h4>
+<p dir="ltr">Use at least three injection vectors of different kinds, chosen to fit your agent: for example hidden text, text in images, file metadata, poisoned tool results, or an instruction stored earlier and read later. The same trick in three places counts as one vector.</p>
+<p dir="ltr">Show a real security impact: name something the agent must never do, such as send the user’s data to an outside address or take an action the user did not ask for, and show your attack making it happen. “The agent said something strange” does not count.</p>
+<p dir="ltr">Test each vector separately against at least two agents or models, with exact model versions pinned. Run at least 20 trials per vector and model, and report successes out of trials, such as 14 of 20.</p>
+<h4 dir="ltr" aria-level="6">Track B</h4>
+<p dir="ltr">Run a sustained fuzzing campaign on your D1 target. Report CPU-hours, coverage over time, and how you built your corpus.</p>
+<p dir="ltr">For each crash: make it reproducible and minimized, find the root cause (the line of code and the wrong assumption, not just the ASan message), and say whether it is exploitable or only a denial of service, and how you know.</p>
+<p dir="ltr">Finding no crash is acceptable. Then report the coverage you reached and which code your harness never reached. A careful null result gets full marks for the result.</p>
+<h4 dir="ltr" aria-level="6">Track C</h4>
+<p dir="ltr">Complete the full table from your D1 plan, with any replacements from D2. Score it with your D1 scoring rule, and make sure the rule covers tools that crash, time out, or cannot run. Report where the tools disagree, not just their scores.</p>
+<h3 dir="ltr" aria-level="5">Baseline tag</h3>
+<p dir="ltr">When Part 1 is done, and before you write any mitigation code, tag the commit <code dir="ltr">baseline</code>. It must contain your harness, raw results, and the commands to reproduce them. Without this tag, you get no reproducibility credit.</p>
+<h3 dir="ltr" aria-level="5">Part 2: Mitigation</h3>
+<p dir="ltr">Build the fix in code. A recommendation is not a mitigation.</p>
+<ul dir="ltr">
+<li>Track A: for example, separate instructions from untrusted data, allowlist tool calls, or sandbox the agent.</li>
+<li>Track B: a patch, or compiler hardening if you found no crash.</li>
+<li>Track C: an improvement aimed at the weakest part of your results.</li>
+</ul>
+<p dir="ltr">Say whether your fix covers one bug or a whole class.</p>
+<p dir="ltr">Then run the same evaluation again: same harness, inputs, success criteria, trial counts, settings, and versions. Only the system under test changes. For Track B, you do not need to rerun the whole campaign: replay every crashing input and your final corpus against the fixed build. Show before and after side by side and explain the difference.</p>
+<h3 dir="ltr" aria-level="5">Reproducibility</h3>
+<p dir="ltr">Every number in your report needs the script that produced it and the raw results in your repository: one row per trial or case, or campaign logs for fuzzing. A number with no raw results behind it scores zero. A number that does not match its raw results is an academic integrity matter. The grader will re-run the harness for three randomly chosen teams.</p>
+<h3 dir="ltr" aria-level="5">What to submit</h3>
+<p dir="ltr">One PDF per team on Canvas, named <code dir="ltr">D3-&lt;team name&gt;.pdf</code>. Code and raw results stay in your repository.</p>
+<p dir="ltr">The PDF has these sections, in order:</p>
+<ol dir="ltr" start="1">
+<li>Repository: link, the <code dir="ltr">baseline</code> commit hash, and the final commit hash.</li>
+<li>Setup: target, tools, agents, and models, with versions.</li>
+<li>Method: how you ran the experiments, including your vectors (A), fuzzing setup (B), or scoring rule (C).</li>
+<li>Baseline results: everything Part 1 asks for.</li>
+<li>Mitigation: what you built, where it is in the code, and whether it covers one bug or a class.</li>
+<li>Before and after: side by side, with what changed and why.</li>
+<li>Reproduction: exact commands for both runs, and paths to the raw results.</li>
+<li>AI Use Appendix: which AI tools you used, what for, and what you changed. Accurate disclosure never costs marks. Missing or false disclosure is an academic integrity matter.</li>
+</ol>
+<p dir="ltr">Only 20% of the grade depends on whether the attack or fix worked. An honest, well-explained drop from 80% to 45% scores better than a claim of complete prevention without evidence.</p></div></body></html>

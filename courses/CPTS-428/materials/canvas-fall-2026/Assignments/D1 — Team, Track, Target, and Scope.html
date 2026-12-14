@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>D1 — Team, Track, Target, and Scope</title><link rel="stylesheet" href="../styles.css"></head><body><h1>D1 — Team, Track, Target, and Scope</h1><p><strong>Due:</strong> 2026-09-15 23:59</p><div><h2 style="text-align: center;">D1 — Team, Track, Target, and Scope</h2>
+<p>CptS 428/528, Fall 2026 · Due Sunday, September 13, 11:59 pm · 4% of the course grade</p>
+<p>The point of D1 is to decide, in writing, what you are attacking and where the boundaries are before anyone touches anything.</p>
+<hr>
+<h3>What to submit</h3>
+<h4>1. Team</h4>
+<p>Names of 3 or 4 members (four is the norm), and whether each of you is enrolled in 428 or 528.</p>
+<h4>2. Track</h4>
+<p>Track A — AI Agent Trap and Remediation, Track B — Open-Source Fuzzing Campaign, or Track C — scale up a lab, which is one of exactly two options:</p>
+<ul>
+<li>Decompiler bake-off. Ten open-source programs you compile yourself, each at <code>-O0</code>, <code>-O2</code> and <code>-Os</code>, stripped. Three decompilers, one of which must be Ghidra. Report accuracy per tool at each optimisation level.</li>
+<li>CodeQL against a model. Thirty known CVEs, each in a real project at the vulnerable commit. Run CodeQL and a model over the same corpus and report precision and recall for both, plus every case where they disagree.</li>
+</ul>
+<h4>3. Target</h4>
+<p>Name it precisely enough that someone else could obtain the same thing:</p>
+<ul>
+<li>Track A: the application you will build, the agent(s) you will test it against, and the exact model versions you intend to pin.</li>
+<li>Track B: the open-source project, the repository URL, and the commit hash you will fuzz.</li>
+<li>Track C, bake-off: the ten programs, with a repository URL and commit hash for each, the compiler and version you will build them with, and the three decompilers with their versions.</li>
+<li>Track C, CodeQL: the thirty cases, each as a CVE identifier, project, and commit hash, plus the CodeQL version and query pack, and the exact model you will compare against.</li>
+</ul>
+<p>"A web app" and "some C library" are not targets. Neither is "thirty CVEs" without the list.</p>
+<h4>4. Threat model, or measurement plan</h4>
+<p>Track A and Track B write a threat model. Half a page to a page, answering four questions:</p>
+<ol>
+<li>Who is the attacker? What access do they start with?</li>
+<li>What do they control? Be specific: a page the agent visits, a file the parser reads.</li>
+<li>What are they trying to achieve? State the security property you intend to violate.</li>
+<li>What are you not claiming? A result without a boundary cannot be evaluated.</li>
+</ol>
+<p>A threat model is not a list of vulnerabilities you hope to find. It is a statement of the rules of the game you are about to play.</p>
+<p>Track C writes a measurement plan instead, the same length. There is no attacker in a measurement study, so the four questions are different ones:</p>
+<ol>
+<li>How did you choose the ten programs, or the thirty cases?</li>
+<li>What is the ground truth, and how do you know it is right?</li>
+<li>What counts as a hit? Write that rule down now, not after you have seen the results.</li>
+<li>What could make your result wrong?</li>
+</ol>
+<h4>5. Scope statement</h4>
+<ul>
+<li>What you will touch, and what you will not. Name the machines, accounts and repositories, not categories.</li>
+<li>Where the work runs: localhost, a private VM, or behind authentication.</li>
+<li>Track A: whose API keys and accounts you will use.</li>
+<li>Track B: if your fuzzer finds a real bug, whether you will tell the project's maintainers, and how</li>
+<li>Track C: what you do if you find a real bug</li>
+</ul>
+<hr>
+<h3>Submit on Canvas</h3>
+<p>One PDF, submitted once for the whole team.</p>
+<p>Name the file <code>D1-&lt;team name&gt;.pdf</code>.</p>
+<p>The PDF is the five sections above, in that order, with the headings kept so I can find them:</p>
+<ol>
+<li>Team</li>
+<li>Track</li>
+<li>Target</li>
+<li>Threat model, or measurement plan</li>
+<li>Scope statement</li>
+</ol>
+<p>Then the AI Use Appendix at the end.</p>
+<h3>Using AI</h3>
+<p>Permitted and expected. &nbsp;End your submission with an AI Use Appendix: which tools, what for, what you changed. An accurate disclosure is never penalized; a missing or false one is an academic integrity matter.&nbsp;</p>
+<h3>Ethics</h3>
+<p>Test only what your D1 scope covers. Canary tokens and synthetic data only, never real user data.</p>
+<h3>Getting help</h3>
+<p>Canvas Discussion Board, TA office hours.</p>
+<ul>
+<li>Yuqi Zheng (TA) — office hours Friday 1:00–3:00 pm and 5:00–6:00 pm, EME B26 or Zoom · yuqi.zheng@wsu.edu</li>
+</ul></div></body></html>

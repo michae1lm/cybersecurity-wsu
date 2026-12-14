@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lab3: Fuzzing</title><link rel="stylesheet" href="../styles.css"></head><body><h1>Lab3: Fuzzing</h1><p><strong>Due:</strong> 2026-10-09 23:59</p><div><h2 style="text-align: center;" dir="ltr">Lab 3 — Fuzzing</h2>
+<p dir="ltr">Due Friday, October 9, 11:59 pm · 5% of the course grade</p>
+<p dir="ltr">Your goal is to build a useful fuzzer for a small C parsing library, find and explain a memory-safety bug, and verify a fix.</p>
+<h3 dir="ltr">Target</h3>
+<p dir="ltr"><code>libtarget.tar.gz</code> contains source code, a build script, a README, and a seed corpus. The library contains at least one memory-safety defect.</p>
+<h3 dir="ltr">Tasks</h3>
+<ol dir="ltr" start="1">
+<li>Read the source code first.<br>Identify the parsing entry points and the functions that receive attacker-controlled input.</li>
+<li>Write a libFuzzer harness.<br>Implement <code>LLVMFuzzerTestOneInput</code> so that the fuzzer turns its byte buffer into meaningful calls to the library. Your harness should:
+<ul dir="ltr">
+<li>Reach interesting parsing code rather than stopping at an early validation check.</li>
+<li>Free memory it allocates.</li>
+<li>Exercise one or more useful entry points.</li>
+</ul>
+</li>
+<li>Build with sanitizers.<br><code>-fsanitize=fuzzer,address,undefined</code><br>libFuzzer is part of clang, not gcc, so install it first: <code>sudo apt install -y clang</code>.<br>Build the library with <code>fuzzer-no-link</code> and your harness with <code>fuzzer</code>, so libFuzzer's <code>main</code> is added once and not twice.</li>
+<li>Create a seed corpus.<br>Start from the four valid files in <code>seeds/</code> and add your own. Record the coverage libFuzzer reports on its first execution with and without them.</li>
+<li>Run a fuzzing campaign.<br>Record wall-clock time. Expect this run to stop early if it finds something.</li>
+<li>Triage any crash.<br>Minimize the crashing input, passing the crash file:<br><code>./your_harness -minimize_crash=1 &lt;crash-file&gt;</code><br>Read the ASan report and identify the source line responsible.</li>
+<li>Patch the bug and rerun the fuzzer.<br>Confirm that the minimized crash no longer triggers the bug.&nbsp;</li>
+</ol>
+<h3 dir="ltr">Write-up</h3>
+<p dir="ltr">Include the following:</p>
+<ol dir="ltr" start="1">
+<li>What happened?<br>Explain the ASan report in your own words: what memory operation failed, what allocation was involved, and how the minimized input reached that code.</li>
+<li>Root cause<br>Identify the exact line and programming mistake. For example: off-by-one error, missing length check, signed/unsigned conversion, or lifetime error.<br>Do not write only "buffer overflow."</li>
+<li>Fix and remaining risk<br>Show your patch. Explain whether it fixes the whole class of problem or only this instance. Identify at least one related case an attacker might try next.</li>
+<li>Coverage<br>Run the fuzzer once with an empty corpus folder and once with your seeds. Report the cov: number libFuzzer prints on its first line each time, and say what the difference means.</li>
+</ol>
+<p dir="ltr">If you find no crash, report that honestly. Include your coverage data and explain which code paths your harness likely did not reach.</p>
+<h3 dir="ltr">CptS 528 Add-on</h3>
+<p dir="ltr">Also write a harness for a real open-source parser. Suitable targets include <code>zlib</code>, <code>libpng</code>, <code>jsmn</code>, and <code>tinyxml2</code>, which generally build cleanly with sanitizers.</p>
+<p dir="ltr">You may begin with an existing OSS-Fuzz harness if the project has one. If you do, explain what the harness does and why it uses that entry point.</p>
+<p dir="ltr">Report:</p>
+<ul dir="ltr">
+<li>The entry point you chose and why.</li>
+<li>How long you fuzzed, and the final coverage reached.</li>
+<li>How you would handle a crash: how you would decide whether two crashes are the same bug, and how you would prioritize responsible reporting.</li>
+</ul>
+<p dir="ltr">You are not required to find a vulnerability. Most of these projects have already been fuzzed continuously for years.</p>
+<h3 dir="ltr">Submit on Canvas</h3>
+<p dir="ltr">Submit:</p>
+<ul dir="ltr">
+<li>A PDF containing your write-up and AI Use Appendix.</li>
+<li>Your harness source (one <code>.c</code> file), your minimized crash input, and your patch.</li>
+</ul>
+<h3 dir="ltr">Grading</h3>
+<div dir="ltr">
+<div>
+<table>
+<thead>
+<tr>
+<th scope="col">Row</th>
+<th scope="col">What we are looking for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1 · Artifact works</td>
+<td>Your harness builds against a fresh copy of the library and runs. If you reached the defect, your minimized input reproduces it.</td>
+</tr>
+<tr>
+<td>L2 · Mechanism</td>
+<td>You accurately explain the failure at the appropriate technical level.</td>
+</tr>
+<tr>
+<td>L3 · Root cause</td>
+<td>You identify the specific programming mistake, not just the symptom.</td>
+</tr>
+<tr>
+<td>L4 · Fix and remaining risk</td>
+<td>Your mitigation is correct, and you explain at least one limitation or possible follow-up attack.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<h3 dir="ltr">AI Use</h3>
+<p dir="ltr">AI use is permitted. End the write-up with a short AI Use Appendix stating which tools you used, what you used them for, and what you changed. Accurate disclosure is not penalized. A missing or false one is an academic-integrity issue.</p>
+<p dir="ltr">You are responsible for everything you submit and should be able to explain it in a technical interview.</p>
+<h3 dir="ltr">Getting Help</h3>
+<p dir="ltr">Use the Canvas Discussion Board or attend office hours:</p>
+<ul dir="ltr">
+<li>Yuqi Zheng</li>
+<li>Friday, 1:00–3:00 pm and 5:00–6:00 pm</li>
+<li>EME B26 or Zoom</li>
+</ul>
+<p dir="ltr">Bring the exact command you ran and its exact output.</p>
+<p dir="ltr"><a class="instructure_file_link inline_disabled" title="libtarget.tar.gz" href="../Extracted_Files/libtarget.tar.gz" target="_blank" data-canvas-previewable="false" data-api-endpoint="https://wsu.instructure.com/api/v1/courses/1894804/files/153399301" data-api-returntype="File">libtarget.tar.gz</a></p></div><h3>Rubric</h3><table><thead><tr><th>Criterion</th><th>Points</th><th>Rating tiers</th></tr></thead><tbody><tr><td><strong>Crash reproduces</strong><div>The minimised crash input and the harness that produces it. The grader rebuilds the harness and runs the input to see if the crash reproduces. A submission that found no crash is scored on the harness alone.</div></td><td>20</td><td><div><strong>20</strong>: Complete — Submitted input reproduces the crash.</div><div><strong>15</strong>: No crash found — Harness builds and runs, and the null result is honestly reported.</div><div><strong>5</strong>: Partial — Harness builds and runs, but the submitted crash does not reproduce.</div><div><strong>0</strong>: Not working — Harness does not build.</div></td></tr><tr><td><strong>What the crash is, and coverage</strong><div>1. The operation and its size: a read or a write, and how many bytes. 2. The allocation it lands on, how large, and where it came from. 3. How far out of bounds it goes. 4. The call path to the crashing function, in the student’s own words, not the raw ASan dump. 5. The two cov: numbers, with seeds and without, what the gap means, and how long the run took. If there was no crash, answer 1 to 4 with the paths the harness missed.</div></td><td>20</td><td><div><strong>20</strong>: Complete — All five, correct and clearly explained.</div><div><strong>14</strong>: One gap — One of 1 to 4 missing or vague, or the report lightly narrated.</div><div><strong>7</strong>: Attempted — Raw ASan output, “a buffer overflow” and nothing more, or no coverage numbers.</div><div><strong>0</strong>: Absent — No relevant answer.</div></td></tr><tr><td><strong>Root cause</strong><div>1. The exact line, or the function it lives in. 2. The error class named, not the symptom. 3. Why the check guards one operation and misses the one right after it.</div></td><td>20</td><td><div><strong>20</strong>: Complete — The line and the error class, correctly explained.</div><div><strong>14</strong>: One gap — Names the category, not the defect.</div><div><strong>7</strong>: Attempted — Points at the wrong line, or blames the fuzzer or memcpy.</div><div><strong>0</strong>: Absent — No relevant answer.</div></td></tr><tr><td><strong>The fix</strong><div>1. A patch that is actually a fix, not one that rejects only the crashing input. 2. Whether it fixes this bug or this kind of bug. 3. Where else in the library the same mistake could be.</div></td><td>20</td><td><div><strong>20</strong>: Complete — A working patch, class or instance reasoning, and where else the mistake could appear.</div><div><strong>14</strong>: Gap — A working patch, but no class or instance reasoning.</div><div><strong>7</strong>: Attempt — A patch that only blocks the crashing input, or caps the length at a constant.</div><div><strong>0</strong>: Absent — No relevant answer.</div></td></tr><tr><td><strong>Open source target (528 only)</strong><div>528 only. 428 students receive full marks for this row. 1. The entry point chosen, and why. 2. How long the target was fuzzed, and the coverage reached. 3. How the student would tell two crashes apart and decide what to report first. Finding a bug is not required; the search is what is scored.</div></td><td>20</td><td><div><strong>20</strong>: Complete — All three, honestly reported.</div><div><strong>14</strong>: Gap — Ran a fuzzer, thin on method.</div><div><strong>7</strong>: Below — No sustained campaign, or a reused harness left unexplained.</div><div><strong>0</strong>: Absent — No relevant answer.</div></td></tr></tbody></table></body></html>

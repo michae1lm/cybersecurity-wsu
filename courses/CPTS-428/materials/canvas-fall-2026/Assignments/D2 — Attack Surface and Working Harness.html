@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>D2 — Attack Surface and Working Harness</title><link rel="stylesheet" href="../styles.css"></head><body><h1>D2 — Attack Surface and Working Harness</h1><p><strong>Due:</strong> 2026-10-26 23:59</p><div><p style="text-align: center;" dir="ltr"><span style="font-size: 18pt;">D2 — Attack Surface and Working Harness</span></p>
+<p dir="ltr">D2 focuses on building <span>the </span><span>infrastructure </span><span>to run experiments and </span><span>measure results.</span></p>
+<ol dir="ltr" start="1">
+<li><strong>Attack surface analysis</strong></li>
+</ol>
+<p dir="ltr">One page. What is the attack surface, or for Track C the programs or cases? One row each; a table is fine. Clarity beats length.</p>
+<ul dir="ltr">
+<li>Track A: Identify every channel through which content reaches the agent, including page text, hidden elements, images, document metadata, tool results, and content stored from earlier turns. For each channel, explain whether the agent sees the content and what would be needed to introduce instructions through it.</li>
+<li>Track B: Identify every entry point that parses untrusted input. Explain which are reachable from <span>the API you plan to harness and which require </span><span>you </span><span>to satisfy </span><span>guards or other conditions </span><span>first.</span></li>
+<li>
+<div data-line="3" data-line-type="context" data-line-index="2">Track C: List all programs or test cases and their build status. For any that failed to build, explain what you replaced them with.</div>
+</li>
+</ul>
+<ol dir="ltr" start="2">
+<li><strong>Working harness</strong></li>
+</ol>
+<p dir="ltr">A harness is the code around the thing you are testing. It feeds inputs in, collects what comes out, and writes <span>down the result. It is what </span><span>turns "we tried </span><span>it" into "we ran it N </span><span>times and here </span><span>is the number." Build a </span><span>harness that:</span></p>
+<ul dir="ltr">
+<li>Runs end to end from a clean checkout of your repository.</li>
+<li>Produces a numerical result, even if it is zero.</li>
+</ul>
+<p>Track C:<span> The harness runs each tool on all your programs or test cases and generates one row per case–tool pair.</span></p>
+<p dir="ltr">The grader will clone <span>your repository </span><span>and run your </span><span>harness. Pin your dependencies </span><span>and make sure </span><span>it works outside your own </span><span>laptop's </span><span>environment.</span></p>
+<p dir="ltr"><span>Build the harness before you have results. Its purpose is to produce them.</span></p>
+<ol dir="ltr" start="3">
+<li><strong>What to submit</strong></li>
+</ol>
+<p dir="ltr"><span>A PDF </span><span>containing:</span></p>
+<ul dir="ltr">
+<li>Your analysis from section 1.</li>
+<li>A link to your repository.</li>
+<li>The exact commands <span>to run your harness.</span></li>
+<li><span>An AI </span><span>Use Appendix at </span><span>the end.</span></li>
+</ul>
+<p dir="ltr"><span>The harness and </span><span>the commands </span><span>must be in the repository, not </span><span>only in the PDF.</span></p>
+<p dir="ltr">If your repository is private, add the TA as a collaborator before the deadline: <strong>refaat31</strong>. GitHub invitations have to be <span>accepted, so do this early </span><span>rather than on </span><span>the due date. A repository the </span><span>grader cannot </span><span>clone counts as not </span><span>reproducible.</span></p>
+<ol dir="ltr" start="4">
+<li><strong>Grading</strong></li>
+</ol>
+<p dir="ltr"><span>D2 is </span><span>assessed using </span><span>three rubric rows:</span></p>
+<ul dir="ltr">
+<li>P1: Methodology, from your written analysis.</li>
+<li>P2: Reproducibility, from cloning your repository and re-running the harness.</li>
+<li>P5: Communication, from <span>the written </span><span>analysis.</span></li>
+</ul>
+<p dir="ltr">P3 and P4 are not assessed at this checkpoint. You are not expected to have results yet.</p>
+<p dir="ltr">Common problems <span>include relying on one </span><span>person's local environment and unpinned </span><span>dependencies. </span><span>Pay particular attention to reproducibility.</span></p>
+<ol dir="ltr" start="5">
+<li><strong>AI use</strong></li>
+</ol>
+<p dir="ltr"><span>AI use </span><span>is permitted. For Track A, </span><span>AI systems are </span><span>also the subject of testing.</span></p>
+<p dir="ltr">In your AI Use Appendix, state which tools you used, what you used <span>them for, and what you </span><span>changed. </span><span>Accurate disclosure is never </span><span>penalized. </span><span>Missing or false disclosure is an </span><span>academic </span><span>integrity matter.</span></p>
+<ol dir="ltr" start="6">
+<li><strong>Ethics</strong></li>
+</ol>
+<p dir="ltr">Test only within <span>your approved D1 scope. Use </span><span>synthetic data, never </span><span>real user data.</span></p>
+<ol dir="ltr" start="7">
+<li><strong>Getting help</strong></li>
+</ol>
+<p dir="ltr">Use <span>the Canvas </span><span>Discussion Board or attend office </span><span>hours:</span></p>
+<ul dir="ltr">
+<li>Refaat Alamgir: Friday, 4:00–6:00 pm, EME B26 or Zoom.</li>
+<li>Xu Lin: Monday and Wednesday, <span>4:00–5:30 pm, </span><span>EME B45 </span><span>or Zoom.</span></li>
+</ul>
+</div></body></html>
