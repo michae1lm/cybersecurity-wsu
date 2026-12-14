@@ -1,24 +1,19 @@
-# CPTS 428 public course materials
+# CPTS 428 course materials
 
 [Course home](../README.md) · [All courses](../../README.md)
 
-- [Course information (1)](#course-information)
-- [Original review guide](review-guide.md)
+| Resource | Open |
+| --- | --- |
+| Syllabus | [Course information](overview/syllabus.md) |
+| PDFs | [PDF library — all 43 PDFs](pdf-library.md) |
+| Lectures | [Slides by week](canvas-fall-2026/Modules/README.md) |
+| Final exam | [Sample exam and answer key](canvas-fall-2026/README.md#final-exam-resources) |
+| Assignments | [Handouts and labs](canvas-fall-2026/Assignments/README.md) |
+| Lab attachments | [Original lab files](canvas-fall-2026/Extracted_Files/README.md) |
+| Submissions | [Lab reports and TicketTrap](canvas-fall-2026/Submissions/README.md) |
+| Study guides | [Original review](review-guide.md) · [CTF techniques](ctf-techniques.md) |
+| Complete archive | [All course resources](canvas-fall-2026/README.md) |
 
-## Course information
+Select a PDF filename to open the document in GitHub’s built-in PDF viewer. Use **Raw / download** to access the original file. GitHub README pages do not support embedding a live PDF viewer directly.
 
-- [Syllabus](overview/syllabus.md)
-
-Text copies are rendered from selected Canvas export files. Embedded media and unavailable attachments are not mirrored. No Canvas login is needed to read the files listed here.
-
-## CTF
-
-- [CTF techniques and study notes](ctf-techniques.md)
-
-## Resource inventory
-
-- [Lecture, lab, project and sample exam inventory](resource-inventory.md)
-
-## Fall 2026 Canvas archive
-
-- [All supplied course resources](canvas-fall-2026/README.md)
+[Resource inventory](resource-inventory.md).

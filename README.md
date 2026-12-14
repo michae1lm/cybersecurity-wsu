@@ -374,23 +374,22 @@ No public coursework materials are linked for this class.
 <details>
 <summary><strong>CPTS 428 — Software Security and Reverse Engineering</strong></summary>
 
-**Topics:** Secure code review, static analysis, and defensive software assurance.
-
-
-
+**Topics:** Software security, reverse engineering, web security, memory safety, fuzzing, and AI agent security.
 
 | Material | Link |
 | --- | --- |
 | Course Information | [Syllabus](courses/CPTS-428/materials/overview/syllabus.md) |
-| Lectures & Slides | [Lecture slides by week](courses/CPTS-428/materials/canvas-fall-2026/README.md#lectures-and-slides) |
-| Homeworks | [Assignments and labs](courses/CPTS-428/materials/canvas-fall-2026/README.md#assignments-and-labs) |
+| All PDFs | [PDF library — view or download 43 PDFs](courses/CPTS-428/materials/pdf-library.md) |
+| Lectures & Slides | [Lecture slides by week](courses/CPTS-428/materials/canvas-fall-2026/Modules/README.md) |
+| Homeworks | [Assignments and labs](courses/CPTS-428/materials/canvas-fall-2026/Assignments/README.md) |
+| Lab Files | [Lab attachments](courses/CPTS-428/materials/canvas-fall-2026/Extracted_Files/README.md) |
+| Lab Reports & Projects | [Submitted work](courses/CPTS-428/materials/canvas-fall-2026/Submissions/README.md) |
 | Quizzes | [Original quiz practice](courses/CPTS-428/materials/review-guide.md#quiz-practice) |
 | Midterms | [Original midterm review](courses/CPTS-428/materials/review-guide.md#midterm-review) |
-| Final Exams | [Sample exam and answer key](courses/CPTS-428/materials/canvas-fall-2026/README.md#final-exam-resources) / [Original final review](courses/CPTS-428/materials/review-guide.md#final-review) |
+| Final Exams | [Sample exam and answer key](courses/CPTS-428/materials/canvas-fall-2026/README.md#final-exam-resources) · [Original final review](courses/CPTS-428/materials/review-guide.md#final-review) |
+| CTF | [19 challenge techniques](courses/CPTS-428/materials/ctf-techniques.md) |
 
-[Course resource inventory](courses/CPTS-428/materials/resource-inventory.md) · [CTF techniques and study notes](courses/CPTS-428/materials/ctf-techniques.md)
-
-[Complete CPTS 428 archive](courses/CPTS-428/materials/canvas-fall-2026/README.md) | [CTF study notes](courses/CPTS-428/materials/ctf-techniques.md)
+[Complete archive](courses/CPTS-428/materials/canvas-fall-2026/README.md) · [Course home](courses/CPTS-428/README.md) · [Resource inventory](courses/CPTS-428/materials/resource-inventory.md)
 
 </details>
 
@@ -613,4 +612,3 @@ I’m joining WSU’s CySER program as an undergraduate researcher in Spring 202
 - [**Systems Programming Group Project**](https://github.com/michae1lm/CS_360-group-project) — My team built a C++ utility that reads Ubuntu system logs in batch or monitors them live. The project uses file I/O, child processes, signals, and pipes to detect error spikes and produce reports.
 - [**Yelp Database Management System**](https://github.com/michae1lm/Yelp-Database-Management-System) — This course project applied relational database concepts to Yelp data. The project focused on organizing the data into a relational schema and querying it with SQL.
 - [**AWS Cloud Detection and Automated Response**](https://github.com/michae1lm/AWS-Cloud-Detection-Automated-Response) — I built an offline lab that parses synthetic AWS CloudTrail events and flags changes worth investigating. It generates response recommendations without deploying resources or changing a live AWS account.
-

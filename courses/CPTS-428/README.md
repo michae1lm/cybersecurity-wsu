@@ -2,31 +2,27 @@
 
 Fall 2026 · [All courses](../README.md) · [Main dashboard](../../README.md)
 
-## Materials
+## Course materials
 
-| Material | Link |
+| Material | Open |
 | --- | --- |
-| Course Information | [Syllabus](materials/overview/syllabus.md) |
-| Lectures & Slides | [Lecture slides by week](materials/canvas-fall-2026/README.md#lectures-and-slides) |
-| Homeworks | [Assignments and labs](materials/canvas-fall-2026/README.md#assignments-and-labs) |
+| Course information | [Syllabus](materials/overview/syllabus.md) |
+| All PDFs | [PDF library — 43 documents](materials/pdf-library.md) |
+| Lectures & slides | [Lecture slides by week](materials/canvas-fall-2026/Modules/README.md) |
+| Assignments & labs | [Assignment handouts](materials/canvas-fall-2026/Assignments/README.md) |
+| Lab attachments | [Original lab files](materials/canvas-fall-2026/Extracted_Files/README.md) |
+| Lab reports & project | [Submitted work](materials/canvas-fall-2026/Submissions/README.md) |
 | Quizzes | [Original quiz practice](materials/review-guide.md#quiz-practice) |
 | Midterms | [Original midterm review](materials/review-guide.md#midterm-review) |
-| Final Exams | [Sample exam and answer key](materials/canvas-fall-2026/README.md#final-exam-resources) / [Original final review](materials/review-guide.md#final-review) |
+| Final exams | [Sample exam and answer key](materials/canvas-fall-2026/README.md#final-exam-resources) · [Original final review](materials/review-guide.md#final-review) |
+| CTF | [All 19 challenge techniques](materials/ctf-techniques.md) |
 
-[Browse every public file for this course](materials/README.md). Original review guides are study aids, not official exams.
+[Complete Canvas archive](materials/canvas-fall-2026/README.md) · [Resource inventory](materials/resource-inventory.md)
 
-## Public project
+Select a PDF filename to open the document in GitHub’s built-in PDF viewer. Use **Raw / download** to access the original file. GitHub README pages do not support embedding a live PDF viewer directly.
 
-[View the project on GitHub](https://github.com/amanverma-wsu/ticket-trap).
+## TicketTrap project
 
-## CTF and final preparation
+[Team repository](https://github.com/amanverma-wsu/ticket-trap) (access may be restricted) · [Project reports and presentation](materials/canvas-fall-2026/Submissions/README.md#tickettrap-project)
 
-- [CTF techniques and study notes](materials/ctf-techniques.md)
-
-[Full course resource inventory (original attachments not yet mirrored)](materials/resource-inventory.md)
-
-## Fall 2026 Canvas archive
-
-- [Browse all lecture PDFs, labs, project reports and sample final](materials/canvas-fall-2026/README.md)
-- [Lab attachments](materials/canvas-fall-2026/README.md#lab-attachments)
-- [Submitted lab reports and project documents](materials/canvas-fall-2026/README.md#submitted-lab-reports-and-tickettrap-project-documents)
+Original review guides are study aids, not official exams.
