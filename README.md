@@ -388,6 +388,8 @@ No public coursework materials are linked for this class.
 | Midterms | [Original midterm review](courses/CPTS-428/materials/review-guide.md#midterm-review) |
 | Final Exams | [Original final review](courses/CPTS-428/materials/review-guide.md#final-review) |
 
+[Course resource inventory](courses/CPTS-428/materials/resource-inventory.md) · [CTF techniques and study notes](courses/CPTS-428/materials/ctf-techniques.md)
+
 </details>
 
 <a name="course-cpts-429"></a>

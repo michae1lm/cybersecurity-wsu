@@ -14,3 +14,7 @@ Text copies are rendered from selected Canvas export files. Embedded media and u
 ## CTF
 
 - [CTF techniques and study notes](ctf-techniques.md)
+
+## Resource inventory
+
+- [Lecture, lab, project and sample exam inventory](resource-inventory.md)

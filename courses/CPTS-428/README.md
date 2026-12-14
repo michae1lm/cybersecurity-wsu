@@ -22,3 +22,5 @@ Fall 2026 · [All courses](../README.md) · [Main dashboard](../../README.md)
 ## CTF and final preparation
 
 - [CTF techniques and study notes](materials/ctf-techniques.md)
+
+[Full course resource inventory (original attachments not yet mirrored)](materials/resource-inventory.md)
