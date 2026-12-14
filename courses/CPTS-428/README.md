@@ -18,3 +18,7 @@ Fall 2026 · [All courses](../README.md) · [Main dashboard](../../README.md)
 ## Public project
 
 [View the project on GitHub](https://github.com/amanverma-wsu/ticket-trap).
+
+## CTF and final preparation
+
+- [CTF techniques and study notes](materials/ctf-techniques.md)
