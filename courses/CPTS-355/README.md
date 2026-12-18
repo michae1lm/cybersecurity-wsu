@@ -16,6 +16,12 @@ Fall 2026 · [All courses](../README.md) · [Main dashboard](../../README.md)
 
 [Browse every public file for this course](materials/README.md). Original review guides are study aids, not official exams.
 
+## Coding exams — Fall 2026
+
+- [Coding Exam 1 — C++ and Rust](exams/coding-exam-1.md)
+- [Coding Exam 2 — Racket](exams/coding-exam-2.md)
+- [Coding Exam 3 — Racket and Rust](exams/coding-exam-3.md)
+
 ## Public project
 
 [View the project on GitHub](https://github.com/travoloney/Palouse_Plunders).
