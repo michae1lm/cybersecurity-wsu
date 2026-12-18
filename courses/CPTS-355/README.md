@@ -22,6 +22,11 @@ Fall 2026 · [All courses](../README.md) · [Main dashboard](../../README.md)
 - [Coding Exam 2 — Racket](exams/coding-exam-2.md)
 - [Coding Exam 3 — Racket and Rust](exams/coding-exam-3.md)
 
+## Written exams and grades
+
+- [Exam 5 — Take-Home](exams/exam-5-take-home.md)
+- [Selected exam grades](exams/selected-exam-grades.md)
+
 ## Public project
 
 [View the project on GitHub](https://github.com/travoloney/Palouse_Plunders).
