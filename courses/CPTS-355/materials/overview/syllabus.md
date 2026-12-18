@@ -1,156 +1,63 @@
-# Syllabus — 2026-Fall-CPT_S-355-PULLM-1-01-02751-Programming Language Design
-
-<div>
-
-# CptS 355 — Programming Language Design
-
-<div>
+# CPTS 355 — Programming Language Design
 
 Washington State University · Fall 2026
 
-</div>
+Updated syllabus summary based on the end-of-term course website text supplied December 18, 2026. Original syllabus copyright Thomas Gilray, 2026.
 
-<div>
+## Course information
 
-**Instructor:** Thomas Gilray — EME B49
-
-**Teaching assistants:** Aidan Johnson and Joseph Buchholz
-
-**Office Hours:** 3-4pm Thursdays in Sloan 341 and TBD
-
-**Lectures:** Tuesdays and Thursdays, 4:20–5:35pm, in SEH 105
-
-**Contact:** · ·
-
-We are always glad to help, by email or by appointment. Please **always include all three** of these addresses when you write to us.
-
-</div>
-
-Programming Language Design is a tour of the surprisingly small set of ideas that nearly every programming language is assembled from. We will work in Python, Racket, Haskell, Rust, and C++, asking of each what it is built to make easy, what it gives up in exchange, and when that trade is the one you want. Rather than memorizing a language as a list of rules, we will build small interpreters of our own, so that scope, binding, closures, evaluation order, recursion, mutable state, and types become things you have studied closely or even implemented, rather than terms you have read. Alongside that comes just enough formal semantics (grammars and operational rules) to say precisely what a program *means*, and to see why two languages that look alike on the page can behave very differently when you run them. By the end you should be able to pick up an unfamiliar language quickly and reason about the tradeoffs its designers were making.
-
-  
-  
-**\>\> Visit our course website for updated Syllabus, Topic Schedule, and Readings \>\>**
-
-## Course details
-
-**Catalog description.** *Design concepts of high-level programming languages; survey of existing languages; experience using some languages.* 3 credits.
-
-**Prerequisite.** CPT_S 223 or CPT_S 233 with a C or better.
-
-**Resources.** There is no textbook for this course. Readings will come from freely available and custom materials, listed in the weekly schedule below. These are all free, and any of them may help:
-
-- *Structure and Interpretation of Computer Programs* (SICP), Abelson and Sussman — the easiest introduction to programming in Scheme; free in full from MIT Press, and as a PDF
-- *Programming Languages: Application and Interpretation* (PLAI), Shriram Krishnamurthi — interpreters and semantics, the closest to what we do here
-- *How to Design Programs*, 2nd ed. (HtDP), Felleisen, Findler, Flatt, and Krishnamurthi
-- *Learn You a Haskell for Great Good!* — a gentle way into typed functional programming
-- *Write You a Haskell*, Stephen Diehl — building a typed functional language from nothing
-- *The Rust Programming Language* and *Rust by Example* — the standard introductions
-- *Learning Rust With Entirely Too Many Linked Lists* — the clearest explanation of ownership and borrowing anywhere
-- *Crafting Interpreters*, Robert Nystrom — builds two complete interpreters for the same language, one simple and one fast
-- The Python 3 tutorial and language reference and The Racket Guide
-
-**Recommended.** These are not free and none is required. Each is excellent, and worth owning if you want to go further in depth on this material:
-
-- *Essentials of Programming Languages*, 3rd ed. (EOPL), Friedman and Wand (MIT Press, 2008, ISBN 978-0-262-06279-4) — the classic interpreter-first course text, and the deepest treatment of environments, closures, and continuations
-- *Lisp in Small Pieces*, Christian Queinnec (Cambridge, 2003, ISBN 978-0-521-54566-2) — eleven interpreters and two compilers for Scheme, each more sophisticated than the last
-- *Types and Programming Languages* (TAPL), Benjamin Pierce (MIT Press, 2002, ISBN 978-0-262-16209-8) — the standard reference on type systems, if the typing material grabs you
-- *A Tour of C++*, 3rd ed., Bjarne Stroustrup (Addison-Wesley, 2022, ISBN 0-13-681648-7) — covers C++20 in about 300 pages, the quickest route into modern C++
-
-**Software.** Everything we use is free and runs on every platform: Python 3.12+, Racket 8.x, Rust (installed with rustup), GHC for Haskell (installed with GHCup), and clang for C++.
-
-**Expected effort.** This is a 3-credit course, so plan on roughly six to nine hours per week outside of lecture, most of it spent writing and debugging code.
-
-  
-
-## Learning outcomes
-
-By the end of the term you should be able to:
-
-1.  Read and write idiomatic programs in an imperative/object-oriented language (for example, Python 3, C++, or Rust) and a functional one (for example, Racket or Haskell), and explain the differences in how each structures a solution.
-2.  Describe a language’s syntax with a grammar, and its behavior with operational rules, precisely enough that someone else could implement it.
-3.  Implement an interpreter for a small language, including environments, closures, recursion, and mutable state.
-4.  Explain and demonstrate the consequences of core design choices — scoping discipline, evaluation order, parameter passing, mutability, and static versus dynamic typing.
-5.  Learn an unfamiliar language quickly by recognizing which of these familiar mechanisms it is built from.
-
-  
+- Instructor: Thomas Gilray — EME B49
+- Teaching assistants: Aidan Johnson and Joseph Buchholz
+- Lectures: Tuesday/Thursday, 4:20–5:35 PM, SEH 105
+- Office hours: Tuesday 3–4 PM and Wednesday 9–10 AM, EME 105; Thursday 3–4 PM, Sloan 341; or by appointment.
+- Credits: 3; prerequisite: CPTS 223 or 233 with C or better.
+- Languages: Python 3, C++, Rust, Racket.
+- Expected effort: 6–9 hours weekly outside lecture.
 
 ## Grading
 
-| Weight | Component                                                     |
-|--------|---------------------------------------------------------------|
-| 50%    | Five written exams, in class at designated times — 10% each   |
-| 30%    | Three coding exams, proctored — 10% each                      |
-| 20%    | Study group: weekly meeting reports and a final group project |
-| +10%   | Coding exercises, released throughout the term                |
+| Component | Weight |
+| --- | ---: |
+| Written exams 1–5 | 50% (10% each) |
+| Proctored coding exams | 30% (best two of three, 15% each) |
+| Weekly study group reports | 10% |
+| Final group project | 10% |
+| Coding exercises | +10% bonus |
 
-The **five written exams** are taken in class at times posted on the schedule below. The **three coding exams** are proctored; scheduling details are forthcoming. Every exam, written or coding, is closed book, closed internet, and closed model, with one exception: you may bring a single page of notes, front and back, printed or handwritten. You are welcome to build those notes collaboratively within your study group, but each student must bring their own page. You may rewrite your page before each exam, and probably should as the material moves on.
+Grade thresholds may move down but not up: A/A− 90%, B/B− 80%, C/C− 70%, D 60%. Totals rounded to nearest tenth.
 
-The **coding exercises** are additive, so there are more points available in this course than a perfect grade requires. Treat them as bonus credit: completing them can make up for points lost elsewhere.
+## Weekly schedule
 
-### Study groups
+| Week | Dates | Topics and milestones |
+| --- | --- | --- |
+| 1 | Aug 25, 27 | Paradigms, recursive vs imperative control, Python |
+| 2 | Sep 1, 3 | Syntax, semantics, lexing, parsing, regex, grammars |
+| 3 | Sep 8, 10 | Interpretation, lexing with derivatives |
+| 4 | Sep 15, 17 | Exam 1 (Sep 15); recursive descent, C/C++, stack, heap, pointers |
+| 5 | Sep 22, 24 | C++ OOP, templates, STL, dispatch, virtual tables, interpreters |
+| 6 | Sep 29, Oct 1 | Memory bugs, RAII, regex interpreters |
+| 7 | Oct 6, 8 | C++, parsing, dispatch, Rust introduction; Exam 2 (Oct 8) |
+| 8 | Oct 13, 15 | Rust memory safety, ownership, borrowing, lifetimes, traits |
+| 9 | Oct 20, 22 | Reference counting, shared environments, Rust interpreters; [Coding Exam 1](../../exams/coding-exam-1.md) (Oct 22) |
+| 10 | Oct 27, 29 | Functional programming, S-expressions, Scheme; Exam 3 (Oct 29) |
+| 11 | Nov 3, 5 | Scheme/Racket, higher-order and first-class functions |
+| 12 | Nov 10, 12 | Scheme interpreters; [Coding Exam 2](../../exams/coding-exam-2.md) (Nov 12) |
+| 13 | Nov 17, 19 | Lambda calculus, macros, project proposal (Nov 17), Exam 4 (Nov 19) |
+| 14 | Nov 24, 26 | Thanksgiving break |
+| 15 | Dec 1, 3 | Lambda calculus, Scheme interpreters; [Coding Exam 3](../../exams/coding-exam-3.md) (Dec 3) |
+| 16 | Dec 8, 10 | Datalog, logic programming, Exam 5 release, project presentations and reports |
+| Finals | Dec 14–18 | [Take-home Exam 5](../../exams/exam-5-take-home.md), Dec 16 |
 
-You will spend the term working in a study group. **By Friday, August 28**, one member of each proposed group should email me the names of everyone in it, using the subject line **CptS 355 Group** and including the word **open** or **closed** to say whether I may add another student. Please do not register yourself as a closed group of one unless you are genuinely certain you want to work alone this term; if you are, include your unofficial transcript and a short note on why working alone is the right call for you. Anyone without a group by that Friday will be placed in one.
+The supplied syllabus lists Exam 5 due at 6:30 PM; consult the Canvas assignment for the authoritative submission deadline.
 
-Each group agrees on a fixed weekly time and keeps it for the rest of the term, meeting either in person or on Zoom. Each week one member rotates into the role of **scribe** and writes up a half page of thoughtful bulleted notes: who attended, what the group discussed, and what you learned. Those weekly reports are **10%** of your grade.
+## Policies
 
-The remaining **10%** is a **final project** carried out in your study group. You will have an opportunity to select a project related to your interests, with some flexibility in scope; a proposal deadline and further details will come with the assignment.
+In-class and proctored exams are closed book, internet and AI, except one double-sided page of notes. Exam 5 has separate instructions. Coding exercises are due by Dec 10. Study groups meet weekly and rotate scribes; final projects use groups of 3–6. Regrade requests are due within one week of posting. Collaboration and AI are permitted on out-of-class work other than exams subject to their instructions.
 
-### Letter grades
+## Reading resources
 
-Cut-offs can move down but never up: an A or A− will not require more than 90%, a B or B− more than 80%, a C or C− more than 70%, and a D more than 60%. Totals are rounded to the nearest tenth of a percent. A substantial curve on grade cut-offs is unlikely.
+SICP; PLAI; Foundations of Databases; How to Design Programs; Learn You a Haskell; Write You a Haskell; The Rust Programming Language; Rust by Example; Learning Rust With Entirely Too Many Linked Lists; Crafting Interpreters; A Whirlwind Tour of Python; Python documentation; Racket Guide; course lambda calculus notes.
 
-  
+Recommended books: Essentials of Programming Languages (3rd ed.), Lisp in Small Pieces, Types and Programming Languages, A Tour of C++ (3rd ed.).
 
-## Course policies
-
-**Coding exercises** are released throughout the term and submitted online. No individual exercise has its own deadline: any of them may be submitted for credit at any point through the last day of lecture, Thursday, December 10. They track exactly what the exams cover, though, so the release schedule is still the pace you want to keep.
-
-**Attendance** is not graded directly, but the five written exams are taken in class on the day they are scheduled, so those days are not optional. Come to the others too; this material is much easier to absorb in conversation than from a screenshot of someone else’s notes.
-
-**Exams** — written exams are taken in class on the scheduled day; coding exams are proctored at times announced during the term. Make-up exams are arranged in advance, for documented and university-approved absences. If something goes wrong the day of an exam, contact me as soon as you are able rather than after the fact.
-
-**Study group reports** are due each week and submitted by that week’s scribe.
-
-**Regrades** may be requested within one week of a grade being posted, by email to me or a TA, saying specifically which part you believe was misgraded.
-
-**Questions** are best asked in class or on the course discussion board, where the answer helps everyone. Email me or a TA for anything personal.
-
-  
-
-## Academic integrity
-
-Academic integrity is a cornerstone of the university. You are responsible for reading and understanding WSU’s Academic Integrity Policy, which is grounded in Washington state law (WAC 504-26-010(3) and WAC 504-26-404).
-
-In this course, cheating is almost entirely about one thing: **giving or getting unauthorized assistance on a proctored exam**, whether one of the five written exams or one of the three coding exams. That is where your grade is earned, and it is the one place where collaboration is off limits. Everything else is open. Studying together, working through the extra-credit coding exercises with whoever you like, and using whatever tools help you are all permitted without restriction; see Use of AI tools below. The only other way to run into trouble is misrepresenting your group’s work, such as reporting attendance at a study group meeting that did not happen; that is treated the same way. If you are ever unsure whether something crosses either line, ask me first.
-
-***If you cheat on an exam in this class you will fail the course.*** You will also be reported to the Center for Community Standards. You have the right to appeal my decision; while an appeal is pending you may not drop or withdraw from the course. To ask for a change in my decision, use the form on the Center for Community Standards website.
-
-  
-
-## Use of AI tools
-
-Primary assessment in this course is proctored: five written exams in class and three proctored coding exams. Apart from the one page of notes you bring, those are closed book, closed internet, and closed model, and they are where your grade actually comes from. Because of that, I have no reason to police how you prepare for them.
-
-So outside of the exams, you are encouraged to make delimited, thoughtful use of AI. You are permitted to treat an AI as you would a human classmate and use one arbitrarily on any out-of-class work — the extra-credit coding exercises, your study group meetings, and your group’s final project all included. Ask it to explain a concept, walk you through documentation, review code you wrote, or argue with you about a design choice. Collaboration with your classmates on the same work is equally unrestricted.
-
-How you use that freedom is your call, and the discipline you bring to it will matter more than any rule I could write here. A study partner who does the work for you leaves you with nothing to show in a proctored room. Use a model to reach understanding faster and to get yourself unstuck, not to alienate yourself from your own process of learning.
-
-  
-
-## University policies and student resources
-
-WSU maintains a University Syllabus covering the policies that apply to every course at the university: the Student Care Network, Lauren’s Promise, reasonable accommodations for disability, pregnancy and related conditions, religious accommodation, and campus safety procedures. You are responsible for reading and understanding it.
-
-If you need accommodations, reach out to the Access Center early in the term and then talk with me **at least two weeks before any exam**, so that everything is arranged in advance rather than during one.
-
-  
-
-## Schedule
-
-Topics and readings will be posted on the class website ahead of time. Check back once or twice a week to stay up to date:
-
-  
-**\>\> Visit our course website for updated Syllabus, Topic Schedule, and Readings \>\>**
-
-</div>
+No required textbook.
