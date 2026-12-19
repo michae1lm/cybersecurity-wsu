@@ -1,19 +1,37 @@
-# Syllabus — 2026-Fall-CPT_S-427-TRICI-1-01-08080-Cyber Security
+# CPTS 427 — Cyber Security of Wireless and Distributed Systems
 
-syllabus.pdf
+Washington State University · Fall 2026 · 3 credits · Instructor: Dr. Asma Jodeiri Akbarfam
 
-**Office Hours **
+[Original syllabus PDF](syllabus.pdf)
 
-**Dr J:**  
-Feel free to drop by on  Tuesdays 3:00--4:10 PM; Thursdays 10:00--11:30 AM and 3:00--4:10 PM; My office is CIC Building, office 201AE or join with zoom link for students in pullman.—I’d love to see you!  
-If those times don’t fit your schedule, just send me an email and we can find another time that works, either in person or over Zoom.
+## Course overview
 
-**TA Office Hours**
+Security of wireless communication and distributed computing, including vulnerabilities, defense mechanisms, availability, reliability, and integrity. Flipped classroom with pre-class preparation, quizzes, interactive labs, and a semester project. Prerequisite: CPTS 327 with C or better and admission to an eligible major or minor.
 
-Jamieson Mansker: [email omitted]
+## Grading
 
-    \[Wednesday - Sloan 341 - 11:30am-12:30pm\]  -\> zoom: LINK
+| Component | Points | Weight |
+| --- | ---: | ---: |
+| Pre-class learning and quizzes | 100 | 10% |
+| In-class activities / submissions | 200 | 20% |
+| Midterm exam | 200 | 20% |
+| Project milestone 1 | 100 | 10% |
+| Project milestone 2 | 150 | 15% |
+| Project milestone 3 | 250 | 25% |
+| **Total** | **1,000** | **100%** |
 
-    \[Friday - Sloan 341 - 11:30am-12:30pm\] -\> zoom: LINK
+The syllabus lists A at 92% and above; A− 90–91.99%; B+ 88–89.99%; B 82–87.99%; B− 80–81.99%; C+ 78–79.99%; C 72–77.99%; C− 70–71.99%; D 60–69.99%; F below 60%. This is the official syllabus scheme, not a student's grades or a prediction of Canvas calculations.
 
-> One original attachment has no verified public copy in this archive.
+## Project
+
+Teams of 4–5 select research/theoretical, simulation/experimental, or practical/implementation-based projects. Three deliverables: proposal; progress report, supporting artifacts and presentation; final conference-style report, applicable code/evidence and presentation. Syllabus calls for a 6–8-page IEEE/ACM paper and 10–15-minute slides; use actual milestone instructions for final requirements.
+
+## References
+
+- Beard and Stallings, *Wireless Communication Networks and Systems*
+- Coulouris, Dollimore, Kindberg and Blair, *Distributed Systems: Concepts and Design*
+- Dotson, *Practical Cloud Security*
+
+Wireshark and additional course tools are used in labs. See the [module schedule](../canvas-fall-2026/Modules.md), [project materials](../canvas-fall-2026/Project/README.md), and [Canvas archive](../canvas-fall-2026/README.md).
+
+Source: Fall 2026 syllabus PDF in the December 11 Canvas export. Contact details and private links omitted.

@@ -355,19 +355,19 @@ Upcoming course. No public course files yet.
 <details>
 <summary><strong>CPTS 427 — Cybersecurity of Wireless and Distributed Systems</strong></summary>
 
-**Topics:** Wireless trust boundaries, distributed ordering and replication, and secure system design.
+**Topics:** Wireless and cellular networks, cryptography, distributed systems, replication, cloud security and intrusion detection.
 
-No public coursework materials are linked for this class.
-
+[Course home](courses/CPTS-427/README.md) · [Fall 2026 archive](courses/CPTS-427/materials/canvas-fall-2026/README.md)
 
 | Material | Link |
 | --- | --- |
-| Course Information | [Syllabus](courses/CPTS-427/materials/overview/syllabus.md) |
-| Lectures & Slides | No public lecture copy |
-| Homeworks | No public handout |
-| Quizzes | [Original quiz practice](courses/CPTS-427/materials/review-guide.md#quiz-practice) |
-| Midterms | [Original midterm review](courses/CPTS-427/materials/review-guide.md#midterm-review) |
-| Final Exams | [Original final review](courses/CPTS-427/materials/review-guide.md#final-review) |
+| Course Information | [Syllabus](courses/CPTS-427/materials/overview/syllabus.md) · [Modules](courses/CPTS-427/materials/canvas-fall-2026/Modules.md) |
+| Lectures & Slides | [Lesson pages](courses/CPTS-427/materials/canvas-fall-2026/Pages/README.md) · [Slide catalog](courses/CPTS-427/materials/canvas-fall-2026/Lecture-Resources/README.md) |
+| Homeworks | [Assignments](courses/CPTS-427/materials/canvas-fall-2026/Assignments/README.md) · [Lab handouts](courses/CPTS-427/materials/canvas-fall-2026/Lab-Handouts/README.md) |
+| Quizzes | [Quiz schedule](courses/CPTS-427/materials/canvas-fall-2026/Quizzes/README.md) · [Original practice](courses/CPTS-427/materials/review-guide.md#quiz-practice) |
+| Midterm | [Exam questions](courses/CPTS-427/materials/canvas-fall-2026/Exams/README.md) |
+| Final Assessment | [Team Cache intrusion detector](courses/CPTS-427/materials/canvas-fall-2026/Project/README.md) |
+| Study Guides | [Detailed learning guide (Markdown)](courses/CPTS-427/materials/detailed-learning-guide.md) · [PDF](courses/CPTS-427/materials/detailed-learning-guide.pdf) |
 
 </details>
 

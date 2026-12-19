@@ -1,0 +1,64 @@
+# Original attachment catalog
+
+These source files were present in the Fall 2026 Canvas export. For copyrighted publisher decks, instructor answer keys, templates, and other unmirrored attachments, consult the original course.
+
+- `wireless.pdf`
+- `wireless (3)-1.pdf`
+- `wireless-week2-2.pdf`
+- `wpa2_setup_guide-1.pdf`
+- `wireless (8).pdf`
+- `wireless (9)-1.pdf`
+- `Final_Project_Milestone1_Submission_Template.docx`
+- `wireless (10).pdf`
+- `packet_tracer_lab.pdf`
+- `cell.docx`
+- `Lecture10_Mac_TCP_Echo_Lab.pdf`
+- `wireless (13).pdf`
+- `wireless (15).pdf`
+- `wireless (12).pdf`
+- `wireless_19_1_student-1.pdf`
+- `wireless (23).pdf`
+- `wireless (43)-1.pdf`
+- `distributed_tx_sim_extended (1)-1.py`
+- `wireless (25).pdf`
+- `wireless (26).pdf`
+- `wireless_week3.1.pdf`
+- `wireless_9_9.pdf`
+- `class_project.docx`
+- `main-1.tex`
+- `class_project-1.docx`
+- `main.tex`
+- `Ch1-1.pptx`
+- `Ch2.pptx`
+- `03 - Communications Networks.pptx`
+- `Ch 4.pptx`
+- `Ch 5.pptx`
+- `08 - CHAP11 (1).pptx`
+- `09 - CHAP12.pptx`
+- `gsm-1.pdf`
+- `Chapter 1 slides.ppt`
+- `Chapter 2 slides.ppt`
+- `ssrn-3440802.pdf`
+- `Jeopardy_Wireless_Security.pdf`
+- `Wireless Midterm1 Review _ Blooket.pdf`
+- `13 - Chapter 3 slides.ppt`
+- `14 - Chapter 5 slides.ppt`
+- `15 - Chapter 6 slides.ppt`
+- `17 - Chapter 9 slides.ppt`
+- `18 - Chapter 11 slides.ppt`
+- `19 - Chapter 13 slides.ppt`
+- `20 - Chapter 15 slides.ppt`
+- `Chapter 16 slides.ppt`
+- `22 - Chapter 17 slides.ppt`
+- `26 - Chapter 18 slides.ppt`
+- `Chapter 19 slides.ppt`
+- `Chapter 20 slides.ppt`
+- `Chapter 21 slides.ppt`
+- `Chapter1_Principles_and_Concepts.pptx`
+- `Chapter2_Data_Asset_Management_and_Protection-2.pptx`
+- `Chapter3_Cloud_Asset_Management_and_Protection.pptx`
+- `spectre.pdf`
+- `Chapter4_IAM.pptx`
+- `Chapter_5_Vulnerability_Management.pptx`
+- `Chapter7_Incident_Response_Cloud_Security.pptx`
+- `syllabus (7)-1.pdf`

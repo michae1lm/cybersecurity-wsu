@@ -1,0 +1,16 @@
+# Announcements
+
+- [Cybersecurity Speaker Series](cybersecurity-speaker-series.md)
+- [Exam](exam.md)
+- [First In-Class Assignment Extended](first-in-class-assignment-extended.md)
+- [Looking Forward to Seeing You in Pullman Today!](looking-forward-to-seeing-you-in-pullman-today.md)
+- [Midterm Review Material](midterm-review-material.md)
+- [Milestone 2- Team contributions](milestone-2-team-contributions.md)
+- [Milestone 2: Project Progress Presentations – October 20, 22, and 27](milestone-2-project-progress-presentations-october-20-22-and-27.md)
+- [Milestone 3 – Final Group Project Presentations](milestone-3-final-group-project-presentations.md)
+- [No class Nov 3 & Nov 5](no-class-nov-3-nov-5.md)
+- [Our first session](our-first-session.md)
+- [Pullman Class Participation Starting Next Week](pullman-class-participation-starting-next-week.md)
+- [Quiz Deadline](quiz-deadline.md)
+- [Quiz Deadline Extended](quiz-deadline-extended.md)
+- [Upcoming Class Schedule](upcoming-class-schedule.md)
