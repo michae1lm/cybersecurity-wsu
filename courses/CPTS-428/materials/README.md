@@ -5,9 +5,9 @@
 | Resource | Open |
 | --- | --- |
 | Syllabus | [Course information](overview/syllabus.md) |
-| PDFs | [PDF library — all 43 PDFs](pdf-library.md) |
+| PDFs | [PDF library — all 44 PDFs](pdf-library.md) |
 | Lectures | [Slides by week](canvas-fall-2026/Modules/README.md) |
-| Final exam | [Sample exam and answer key](canvas-fall-2026/README.md#final-exam-resources) |
+| Final exam | [Fall 2026 final exam (PDF)](../exams/cpts-428-fall-2026-final-scan.pdf) · [Download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-428/exams/cpts-428-fall-2026-final-scan.pdf) — partial: question booklet pp. 1–8 and short-answer prompts D1–D4 · [Sample exam and answer key](canvas-fall-2026/README.md#final-exam-resources) |
 | Assignments | [Handouts and labs](canvas-fall-2026/Assignments/README.md) |
 | Lab attachments | [Original lab files](canvas-fall-2026/Extracted_Files/README.md) |
 | Submissions | [Lab reports and TicketTrap](canvas-fall-2026/Submissions/README.md) |

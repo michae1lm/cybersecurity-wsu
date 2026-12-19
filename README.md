@@ -270,7 +270,7 @@ No public coursework materials are linked for this class.
 | Homeworks | [Published assignments](courses/CPTS-350/materials/README.md#homework-and-assignments) |
 | Quizzes | [Original quiz practice](courses/CPTS-350/materials/review-guide.md#quiz-practice) |
 | Midterms | [Original midterm review](courses/CPTS-350/materials/review-guide.md#midterm-review) |
-| Final Exams | [Original final review](courses/CPTS-350/materials/review-guide.md#final-review) |
+| Final Exams | [Fall 2026 final exam (PDF)](courses/CPTS-350/exams/cpts-350-fall-2026-final-scan.pdf) · [Download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-350/exams/cpts-350-fall-2026-final-scan.pdf) — 2 pages, questions 1–12 · [Original final review](courses/CPTS-350/materials/review-guide.md#final-review) |
 | Announcements | [Announcements](courses/CPTS-350/materials/README.md#announcements) |
 
 </details>
@@ -379,14 +379,14 @@ Upcoming course. No public course files yet.
 | Material | Link |
 | --- | --- |
 | Course Information | [Syllabus](courses/CPTS-428/materials/overview/syllabus.md) |
-| All PDFs | [PDF library — view or download 43 PDFs](courses/CPTS-428/materials/pdf-library.md) |
+| All PDFs | [PDF library — view or download 44 PDFs](courses/CPTS-428/materials/pdf-library.md) |
 | Lectures & Slides | [Lecture slides by week](courses/CPTS-428/materials/canvas-fall-2026/Modules/README.md) |
 | Homeworks | [Assignments and labs](courses/CPTS-428/materials/canvas-fall-2026/Assignments/README.md) |
 | Lab Files | [Lab attachments](courses/CPTS-428/materials/canvas-fall-2026/Extracted_Files/README.md) |
 | Lab Reports & Projects | [Submitted work](courses/CPTS-428/materials/canvas-fall-2026/Submissions/README.md) |
 | Quizzes | [Original quiz practice](courses/CPTS-428/materials/review-guide.md#quiz-practice) |
 | Midterms | [Original midterm review](courses/CPTS-428/materials/review-guide.md#midterm-review) |
-| Final Exams | [Sample exam and answer key](courses/CPTS-428/materials/canvas-fall-2026/README.md#final-exam-resources) · [Original final review](courses/CPTS-428/materials/review-guide.md#final-review) |
+| Final Exams | [Fall 2026 final exam (PDF)](courses/CPTS-428/exams/cpts-428-fall-2026-final-scan.pdf) · [Download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-428/exams/cpts-428-fall-2026-final-scan.pdf) — partial: question booklet pp. 1–8 and short-answer prompts D1–D4 · [Sample exam and answer key](courses/CPTS-428/materials/canvas-fall-2026/README.md#final-exam-resources) · [Original final review](courses/CPTS-428/materials/review-guide.md#final-review) |
 | CTF | [19 challenge techniques](courses/CPTS-428/materials/ctf-techniques.md) |
 
 [Complete archive](courses/CPTS-428/materials/canvas-fall-2026/README.md) · [Course home](courses/CPTS-428/README.md) · [Resource inventory](courses/CPTS-428/materials/resource-inventory.md)
@@ -418,7 +418,7 @@ No public coursework materials are linked for this class.
 | Homeworks | [Published assignments](courses/CPTS-431/materials/README.md#homework-and-assignments) |
 | Quizzes | [Original quiz practice](courses/CPTS-431/materials/review-guide.md#quiz-practice) |
 | Midterms | [Instructor practice midterm](courses/CPTS-431/exams/cpts-431-practice-midterm-exam.pdf) |
-| Final Exams | [Original final review](courses/CPTS-431/materials/review-guide.md#final-review) |
+| Final Exams | [Fall 2026 final exam (PDF)](courses/CPTS-431/exams/cpts-431-fall-2026-final-scan.pdf) · [Download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-431/exams/cpts-431-fall-2026-final-scan.pdf) — partial: pp. 2–7, questions 11–18 · [Original final review](courses/CPTS-431/materials/review-guide.md#final-review) |
 
 </details>
 

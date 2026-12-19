@@ -7,6 +7,7 @@
 - [Lectures and course pages (39)](#lectures-and-course-pages)
 - [Announcements (29)](#announcements)
 - [Original review guide](review-guide.md)
+- [Final exam](#final-exam)
 
 ## Course information
 
@@ -147,3 +148,7 @@ Text copies are rendered from selected Canvas export files. Embedded media and u
 - [Scan2026-12-04_154830ClaudeAI.pdf](attachments/scan2026-12-04-154830claudeai.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-12-04-154830claudeai.pdf)
 - [Scan2026-12-07_140127ClaudeAI.pdf](attachments/scan2026-12-07-140127claudeai.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-12-07-140127claudeai.pdf)
 - [Scan2026-12-09_140212ClaudeAI.pdf](attachments/scan2026-12-09-140212claudeai.pdf) · [Download](https://github.com/michae1lm/cybersecurity-wsu/raw/refs/heads/main/courses/CPTS-350/materials/attachments/scan2026-12-09-140212claudeai.pdf)
+
+## Final exam
+
+- [Fall 2026 final exam (PDF)](../exams/cpts-350-fall-2026-final-scan.pdf) · [Download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-350/exams/cpts-350-fall-2026-final-scan.pdf) — 2 pages, questions 1–12.

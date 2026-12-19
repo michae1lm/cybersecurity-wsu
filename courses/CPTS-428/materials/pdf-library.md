@@ -2,11 +2,13 @@
 
 [Course home](../README.md) · [Full archive](canvas-fall-2026/README.md) · [All PDFs](pdf-library.md)
 
-**43 PDFs** · Fall 2026
+**44 PDFs** · Fall 2026
 
 Select a PDF filename to open the document in GitHub’s built-in PDF viewer. Use **Raw / download** to access the original file. GitHub README pages do not support embedding a live PDF viewer directly.
 
 ## Final exam resources
+
+- [Fall 2026 final exam (PDF)](../exams/cpts-428-fall-2026-final-scan.pdf) · [Download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-428/exams/cpts-428-fall-2026-final-scan.pdf) — partial: question booklet pp. 1–8 and short-answer prompts D1–D4.
 
 - [sample-exam-Fall2026.pdf](canvas-fall-2026/Modules/Week%2016/sample-exam-Fall2026.pdf) · [Raw / download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-428/materials/canvas-fall-2026/Modules/Week%2016/sample-exam-Fall2026.pdf)
 - [sample-exam-Fall2026-answer-key.pdf](canvas-fall-2026/Modules/Week%2016/sample-exam-Fall2026-answer-key.pdf) · [Raw / download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-428/materials/canvas-fall-2026/Modules/Week%2016/sample-exam-Fall2026-answer-key.pdf)
