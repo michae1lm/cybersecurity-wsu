@@ -2,7 +2,7 @@
 
 ## Final Exam — Fall 2026
 
-Typed transcription of the available exam pages 2–7, questions 11–18. Page 1 was not supplied. Text or numbers obscured by the photograph are marked `[obscured]`; no answers are included. The course identification is based on the exam topics.
+Typed transcription of the available exam pages 2–7, questions 11–18. Page 1 was not supplied.
 
 ## Short Answer and Calculation (48 points)
 
