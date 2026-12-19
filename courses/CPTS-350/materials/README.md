@@ -151,4 +151,4 @@ Text copies are rendered from selected Canvas export files. Embedded media and u
 
 ## Final exam
 
-- [Fall 2026 final exam (PDF)](../exams/cpts-350-fall-2026-final-scan.pdf) · [Download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-350/exams/cpts-350-fall-2026-final-scan.pdf) — 2 pages, questions 1–12.
+- [Fall 2026 final exam (typed questions)](../exams/cpts-350-fall-2026-final-exam.md) · [PDF](../exams/cpts-350-fall-2026-final-exam.pdf) · [Download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-350/exams/cpts-350-fall-2026-final-exam.pdf) — questions 1–12.

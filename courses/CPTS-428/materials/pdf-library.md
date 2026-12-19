@@ -8,7 +8,7 @@ Select a PDF filename to open the document in GitHub’s built-in PDF viewer. Us
 
 ## Final exam resources
 
-- [Fall 2026 final exam (PDF)](../exams/cpts-428-fall-2026-final-scan.pdf) · [Download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-428/exams/cpts-428-fall-2026-final-scan.pdf) — partial: question booklet pp. 1–8 and short-answer prompts D1–D4.
+- [Fall 2026 final exam (typed questions)](../exams/cpts-428-fall-2026-final-exam.md) · [PDF](../exams/cpts-428-fall-2026-final-exam.pdf) · [Download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-428/exams/cpts-428-fall-2026-final-exam.pdf) — 30 multiple-choice questions, matching B1–B5 and short answers D1–D4 (incomplete).
 
 - [sample-exam-Fall2026.pdf](canvas-fall-2026/Modules/Week%2016/sample-exam-Fall2026.pdf) · [Raw / download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-428/materials/canvas-fall-2026/Modules/Week%2016/sample-exam-Fall2026.pdf)
 - [sample-exam-Fall2026-answer-key.pdf](canvas-fall-2026/Modules/Week%2016/sample-exam-Fall2026-answer-key.pdf) · [Raw / download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-428/materials/canvas-fall-2026/Modules/Week%2016/sample-exam-Fall2026-answer-key.pdf)

@@ -33,4 +33,4 @@ Text copies are rendered from selected Canvas export files. Embedded media and u
 
 ## Final exam
 
-- [Fall 2026 final exam (PDF)](../exams/cpts-431-fall-2026-final-scan.pdf) · [Download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-431/exams/cpts-431-fall-2026-final-scan.pdf) — partial: pp. 2–7, questions 11–18.
+- [Fall 2026 final exam (typed questions)](../exams/cpts-431-fall-2026-final-exam.md) · [PDF](../exams/cpts-431-fall-2026-final-exam.pdf) · [Download](https://raw.githubusercontent.com/michae1lm/cybersecurity-wsu/main/courses/CPTS-431/exams/cpts-431-fall-2026-final-exam.pdf) — questions 11–18 (incomplete).
