@@ -1,0 +1,2 @@
+# Quiz availability
+All 16 exported quiz-question JSON files contain empty arrays. No original question text can be recovered from these files. No answers or scores are included. A separate export of the question text is required.
